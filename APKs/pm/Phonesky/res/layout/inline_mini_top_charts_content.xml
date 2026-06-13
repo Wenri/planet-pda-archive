@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.inlineminitopcharts.view.InlineMiniTopChartsContentView android:id="@id/inline_mini_top_charts_content_view" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/content_data_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.google.android.finsky.peekabletab.PeekableTabLayout android:layout_gravity="top" android:id="@id/inline_mini_top_charts_content_tab_layout" android:layout_width="fill_parent" android:layout_height="@dimen/default_tab_layout_height" android:minHeight="@dimen/default_tab_layout_min_height" finsky:tabIndicatorHeight="@dimen/default_tab_indicator_height" finsky:tabMinWidth="0.0dip" finsky:tabMode="scrollable" finsky:tabPaddingEnd="@dimen/default_tab_horizontal_padding" finsky:tabPaddingStart="@dimen/default_tab_horizontal_padding" finsky:tabTextAppearance="@style/DefaultTabTextAppearance" />
+        <include android:id="@id/divider" layout="@layout/horizontal_divider" />
+        <com.google.android.finsky.viewpager.WrapContentHeightViewPager android:id="@id/inline_mini_top_charts_content_viewpager" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</com.google.android.finsky.stream.controllers.inlineminitopcharts.view.InlineMiniTopChartsContentView>

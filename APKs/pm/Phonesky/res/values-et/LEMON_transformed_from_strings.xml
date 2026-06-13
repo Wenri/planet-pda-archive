@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="LEMON_transformed_from_string" name="app_long_name">Google Play pood</item>
+    <item type="LEMON_transformed_from_string" name="app_name">Google Play</item>
+    <item type="LEMON_transformed_from_string" name="approval_title">Kinnitamine on nõutav</item>
+    <item type="LEMON_transformed_from_string" name="content_filters3_title">Vanemlik järelevalve</item>
+    <item type="LEMON_transformed_from_string" name="details_reviews">Arvustused</item>
+    <item type="LEMON_transformed_from_string" name="ephemeral_installer_title">Installimata avatav rak.</item>
+    <item type="LEMON_transformed_from_string" name="family_member_settings_title">Liikme seaded</item>
+    <item type="LEMON_transformed_from_string" name="instant_apps_excluded_apps_title">Linkide haldamine</item>
+    <item type="LEMON_transformed_from_string" name="instant_apps_settings_title">Google Play Instant</item>
+    <item type="LEMON_transformed_from_string" name="launcher_name">Play pood</item>
+    <item type="LEMON_transformed_from_string" name="menu_play_protect">Play Protect</item>
+    <item type="LEMON_transformed_from_string" name="my_downloads_menu">Minu rakendused</item>
+    <item type="LEMON_transformed_from_string" name="notification_settings_title">Märguandeseaded</item>
+    <item type="LEMON_transformed_from_string" name="offer_resolution_dialog_title">Ostuvalikud</item>
+    <item type="LEMON_transformed_from_string" name="payment_methods">Makseviisid</item>
+    <item type="LEMON_transformed_from_string" name="perm_access_app_discovery_service_desc">Võimaldab kasutajal vaadata selles rakenduses saadaolevaid rakendusi.</item>
+    <item type="LEMON_transformed_from_string" name="perm_access_app_discovery_service_label">Juurdepääs: Google Play App Discovery Service</item>
+    <item type="LEMON_transformed_from_string" name="perm_billing_desc">Võimaldab kasutajal osta Google Playst üksusi selle rakenduse kaudu.</item>
+    <item type="LEMON_transformed_from_string" name="perm_billing_label">Google Play arveldusteenus</item>
+    <item type="LEMON_transformed_from_string" name="perm_check_license_desc">Võib kontrollida Google Playst, kas teil on selle rakenduse litsents.</item>
+    <item type="LEMON_transformed_from_string" name="perm_check_license_label">Google Play litsentsikontroll</item>
+    <item type="LEMON_transformed_from_string" name="perm_p2p_app_install_desc">Võimaldab kasutajal installida Plays kinnitatud P2P-rakendusi.</item>
+    <item type="LEMON_transformed_from_string" name="perm_p2p_app_install_label">Google Play Peer To Peer App Install API</item>
+    <item type="LEMON_transformed_from_string" name="perm_play_install_referrer_api_desc">Võimaldab rakendusel tuua oma installimise suunaja teabe.</item>
+    <item type="LEMON_transformed_from_string" name="perm_play_install_referrer_api_label">Play Install Referrer API</item>
+    <item type="LEMON_transformed_from_string" name="permissions_title">Rakenduse load</item>
+    <item type="LEMON_transformed_from_string" name="preferences_license_title">Avatud lähtekoodi litsentsid</item>
+    <item type="LEMON_transformed_from_string" name="purchase_auth_dialog_label">Autentimise nõudmine</item>
+    <item type="LEMON_transformed_from_string" name="redeem_screen_title">Koodi lunastamine</item>
+    <item type="LEMON_transformed_from_string" name="review_acquisition_write_review">Kirjutage arvustus</item>
+    <item type="LEMON_transformed_from_string" name="review_dialog_title">Hinnake seda.</item>
+    <item type="LEMON_transformed_from_string" name="send_gift">Kingituse saatmine</item>
+    <item type="LEMON_transformed_from_string" name="settings">Seaded</item>
+    <item type="LEMON_transformed_from_string" name="setup_account_title">Konto seadistamise lõpuleviimine</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_apps_step_summary">Rakendused installitakse pärast seadistamist</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_apps_step_title">Vaadake üle lisarakendused</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_step_summary">"Kiirem maksmine Google'i toodetega"</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_step_title">Lisage makseviis</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_play_add_fop_title">Makseteabe määramine</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_select_apps_for_device_header">Rakenduste taastamine seadmest</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_select_device_header">Milline seade?</item>
+    <item type="LEMON_transformed_from_string" name="switch_family_instrument">Pere makseviisi valimine</item>
+    <item type="LEMON_transformed_from_string" name="update_subscription_instrument">Värskendage makseviisi</item>
+    <item type="LEMON_transformed_from_string" name="verify_app_chooser_label">Kinnitamine ja installimine</item>
+    <item type="LEMON_transformed_from_string" name="verify_app_install_scanning">Turvaprobleemide skannimine …</item>
+</resources>

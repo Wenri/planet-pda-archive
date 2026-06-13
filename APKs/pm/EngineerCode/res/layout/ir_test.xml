@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/singlebutton_view" style="@style/info_relative_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="10.0pt" android:textColor="#ffffffff" android:id="@id/singlebutton_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+    <Button android:textSize="50.0sp" android:id="@id/btn0" android:layout_width="105.0dip" android:layout_height="100.0dip" android:layout_marginTop="60.0dip" android:text="@string/key1" android:layout_below="@id/singlebutton_textview" />
+    <Button android:textSize="50.0sp" android:id="@id/btn1" android:layout_width="105.0dip" android:layout_height="100.0dip" android:layout_marginTop="60.0dip" android:text="@string/key2" android:layout_toRightOf="@id/btn0" android:layout_below="@id/singlebutton_textview" android:layout_centerHorizontal="true" />
+    <Button android:textSize="50.0sp" android:id="@id/btn2" android:layout_width="105.0dip" android:layout_height="100.0dip" android:layout_marginTop="60.0dip" android:text="@string/key3" android:layout_toRightOf="@id/btn1" android:layout_below="@id/singlebutton_textview" android:layout_centerHorizontal="true" />
+    <Button android:textSize="50.0sp" android:id="@id/btn3" android:layout_width="105.0dip" android:layout_height="100.0dip" android:layout_marginTop="30.0dip" android:text="@string/key4" android:layout_below="@id/btn0" />
+    <Button android:textSize="50.0sp" android:id="@id/btn4" android:layout_width="105.0dip" android:layout_height="100.0dip" android:layout_marginTop="30.0dip" android:text="@string/key5" android:layout_toRightOf="@id/btn3" android:layout_below="@id/btn0" android:layout_centerHorizontal="true" />
+    <Button android:textSize="50.0sp" android:id="@id/btn5" android:layout_width="105.0dip" android:layout_height="100.0dip" android:layout_marginTop="30.0dip" android:text="@string/key6" android:layout_toRightOf="@id/btn4" android:layout_below="@id/btn0" android:layout_centerHorizontal="true" />
+    <Button android:textSize="50.0sp" android:id="@id/btn6" android:layout_width="105.0dip" android:layout_height="100.0dip" android:layout_marginTop="30.0dip" android:text="@string/key7" android:layout_below="@id/btn3" />
+    <Button android:textSize="50.0sp" android:id="@id/btn7" android:layout_width="105.0dip" android:layout_height="100.0dip" android:layout_marginTop="30.0dip" android:text="@string/key8" android:layout_toRightOf="@id/btn6" android:layout_below="@id/btn3" android:layout_centerHorizontal="true" />
+    <Button android:textSize="50.0sp" android:id="@id/btn8" android:layout_width="105.0dip" android:layout_height="100.0dip" android:layout_marginTop="30.0dip" android:text="@string/key9" android:layout_toRightOf="@id/btn7" android:layout_below="@id/btn3" android:layout_centerHorizontal="true" />
+    <include layout="@layout/normal_bottom_bar" />
+</RelativeLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="abc_action_bar_embed_tabs">true</bool>
+    <bool name="abc_allow_stacked_button_bar">true</bool>
+    <bool name="abc_config_actionMenuItemAllCaps">true</bool>
+    <bool name="abc_config_closeDialogWhenTouchOutside">true</bool>
+    <bool name="abc_config_showMenuShortcutsWhenKeyboardPresent">false</bool>
+    <bool name="debug_mode">false</bool>
+    <bool name="device_is_pad">false</bool>
+    <bool name="force_enable">false</bool>
+    <bool name="init_sdk">false</bool>
+    <bool name="is_filter">true</bool>
+    <bool name="receive_mode_change">false</bool>
+    <bool name="record_loc_log">false</bool>
+    <bool name="show_tip">true</bool>
+    <bool name="show_tip_on_first">false</bool>
+    <bool name="use_countryGeo">true</bool>
+</resources>

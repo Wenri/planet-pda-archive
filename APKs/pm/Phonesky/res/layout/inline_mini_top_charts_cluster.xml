@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.inlineminitopcharts.view.InlineMiniTopChartsClusterView android:orientation="vertical" android:id="@id/inline_mini_top_charts_cluster" android:background="@drawable/play_white_with_highlight" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.uicomponents.clusterheader.view.ClusterHeaderViewStub android:id="@id/cluster_header" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <include layout="@layout/inline_mini_top_charts_header" />
+    <include layout="@layout/inline_mini_top_charts_content" />
+    <include android:id="@id/inline_mini_top_charts_footer_divider" layout="@layout/horizontal_divider" />
+    <com.google.android.finsky.uicomponents.button.view.LinkButtonViewStub android:layout_gravity="center" android:id="@id/inline_mini_top_charts_footer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/inline_mini_top_charts_footer_vmargin" android:layout_marginBottom="@dimen/inline_mini_top_charts_footer_vmargin" />
+</com.google.android.finsky.stream.controllers.inlineminitopcharts.view.InlineMiniTopChartsClusterView>

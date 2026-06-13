@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.loyaltysignuptierscluster.view.LoyaltySignupTierBenefitView android:orientation="vertical" android:id="@id/loyalty_sinup_tier_benefit_view" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.play.layout.PlayTextView android:id="@id/loyalty_sinup_tier_benefit_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/loyalty_signup_tier_card_benefit_margin_top" style="@style/LoyaltySignupTierCardBenefitTitle" />
+    <com.google.android.play.layout.PlayTextView android:id="@id/loyalty_sinup_tier_benefit_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/LoyaltySignupTierCardBenefitSubtitle" />
+</com.google.android.finsky.stream.controllers.loyaltysignuptierscluster.view.LoyaltySignupTierBenefitView>

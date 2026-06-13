@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.frameworkviews.MaxWidthLinearLayout android:orientation="vertical" android:paddingBottom="@dimen/subscription_pause_small_margin" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minWidth="@dimen/light_purchase_dialog_width" finsky:max_width="@dimen/light_purchase_dialog_width"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:scrollbarStyle="outsideOverlay" android:orientation="vertical" android:id="@id/scroll_content" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:fadeScrollbars="false">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/subscription_pause_large_margin" android:layout_marginBottom="@dimen/subscription_pause_medium_margin" android:src="@drawable/subscription_ask_to_pause_illustration" android:contentDescription="@null" />
+            <TextView android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/subscription_pause_large_margin" android:layout_marginRight="@dimen/subscription_pause_large_margin" android:layout_marginBottom="@dimen/subscription_pause_large_margin" style="@style/SubscriptionCancelSurveyTitle" />
+            <LinearLayout android:orientation="vertical" android:id="@id/description_container" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </ScrollView>
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/subscription_pause_small_margin" android:layout_marginRight="@dimen/subscription_pause_small_margin" layout="@layout/light_purchase_button_bar" />
+</com.google.android.finsky.frameworkviews.MaxWidthLinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/replay_dialog_container" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <android.support.design.widget.CoordinatorLayout android:id="@id/coordinator" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <View android:id="@id/touch_outside" android:layout_width="fill_parent" android:layout_height="fill_parent" android:soundEffectsEnabled="false" android:importantForAccessibility="no" />
+        <FrameLayout android:layout_gravity="center|top" android:id="@id/replay_bottom_sheet" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_behavior="@string/replay__bottom_sheet_behavior" style="?bottomSheetStyle" />
+    </android.support.design.widget.CoordinatorLayout>
+    <View android:layout_gravity="bottom" android:id="@id/replay_bottom_sheet_top_padding" android:background="?replayBottomSheetTopPaddingBackground" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/replay__replaydialog_bottom_sheet_dialog_top_padding" />
+    <View android:layout_gravity="bottom|center" android:id="@id/replay_bottom_sheet_handle" android:background="?replayBottomSheetHandleBackground" android:visibility="gone" android:layout_width="@dimen/replay__replaydialog_bottom_sheet_dialog_handle_width" android:layout_height="@dimen/replay__replaydialog_bottom_sheet_dialog_handle_height" />
+    <android.support.v7.widget.AppCompatImageButton android:layout_gravity="end|bottom|center" android:id="@id/replay_bottom_sheet_close" android:background="?actionBarItemBackground" android:visibility="gone" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_margin="4.0dip" android:contentDescription="@string/replay__replaydialog_close_button_content_description" android:alpha="0.0" app:srcCompat="@drawable/quantum_gm_ic_close_vd_theme_24" />
+</FrameLayout>

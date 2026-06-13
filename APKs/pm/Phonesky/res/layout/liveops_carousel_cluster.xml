@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.liveops.view.LiveOpsCarouselClusterView android:id="@id/flat_card_cluster_container" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/FlatCardCluster"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.uicomponents.clusterheader.view.ClusterHeaderViewStub android:id="@id/cluster_header" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <View android:id="@id/header_divider" android:background="@color/flat_card_stroke_color" android:layout_width="fill_parent" android:layout_height="@dimen/flat_cluster_card_to_card_vpadding" android:layout_below="@id/cluster_header" />
+    <com.google.android.finsky.horizontalrecyclerview.HorizontalClusterRecyclerView android:id="@id/cluster_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/header_divider" />
+</com.google.android.finsky.stream.controllers.liveops.view.LiveOpsCarouselClusterView>

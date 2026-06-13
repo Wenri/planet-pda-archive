@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/subscription_pause_large_margin" android:layout_marginRight="@dimen/subscription_pause_large_margin" android:layout_marginBottom="@dimen/subscription_pause_medium_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <com.caverock.androidsvg.SVGImageView android:layout_gravity="center" android:layout_width="@dimen/subscription_checkmark_icon_width" android:layout_height="@dimen/subscription_checkmark_icon_height" android:layout_marginLeft="@dimen/subscription_pause_small_margin" android:layout_marginRight="@dimen/subscription_pause_large_margin" android:contentDescription="@null" finsky:svg="@raw/ic_check_green" finsky:svg_fill="@color/subscription_light_text" />
+    <TextView android:id="@id/description" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="@dimen/subscription_text_line_spacing_extra" style="@style/SubscriptionCancelSurveyText" />
+</LinearLayout>

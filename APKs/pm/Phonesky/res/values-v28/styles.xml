@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.AppCompat" parent="@style/Base.V28.Theme.AppCompat" />
+    <style name="Base.Theme.AppCompat.Light" parent="@style/Base.V28.Theme.AppCompat.Light" />
+    <style name="SucPartnerCustomizationButton.Primary" parent="@android:style/Widget.Material.Button.Colored">
+        <item name="android:theme">@style/SucPartnerCustomizationButton.Primary</item>
+        <item name="android:buttonStyle">@style/SucPartnerCustomizationButton.Primary</item>
+        <item name="android:paddingLeft">@dimen/suc_customization_button_padding</item>
+        <item name="android:paddingRight">@dimen/suc_customization_button_padding</item>
+        <item name="android:textAllCaps">?sucFooterBarButtonAllCaps</item>
+        <item name="android:fontFamily">?sucFooterBarButtonFontFamily</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:buttonCornerRadius">?sucFooterBarButtonCornerRadius</item>
+    </style>
+    <style name="SucPartnerCustomizationButton.Secondary" parent="@android:style/Widget.Material.Button.Borderless.Colored">
+        <item name="android:theme">@style/SucPartnerCustomizationButton.Secondary</item>
+        <item name="android:buttonStyle">@style/SucPartnerCustomizationButton.Secondary</item>
+        <item name="android:paddingLeft">@dimen/suc_customization_button_padding</item>
+        <item name="android:paddingRight">@dimen/suc_customization_button_padding</item>
+        <item name="android:minWidth">0.0dip</item>
+        <item name="android:textAllCaps">?sucFooterBarButtonAllCaps</item>
+        <item name="android:fontFamily">?sucFooterBarButtonFontFamily</item>
+        <item name="android:colorControlHighlight">@color/suc_customization_button_highlight_ripple</item>
+        <item name="android:buttonCornerRadius">?sucFooterBarButtonCornerRadius</item>
+        <item name="sucFooterBarButtonColorControlHighlight">@color/suc_customization_button_highlight_ripple</item>
+    </style>
+    <style name="Base.V28.Theme.AppCompat" parent="@style/Base.V26.Theme.AppCompat">
+        <item name="dialogCornerRadius">?android:dialogCornerRadius</item>
+    </style>
+    <style name="Base.V28.Theme.AppCompat.Light" parent="@style/Base.V26.Theme.AppCompat.Light">
+        <item name="dialogCornerRadius">?android:dialogCornerRadius</item>
+    </style>
+</resources>

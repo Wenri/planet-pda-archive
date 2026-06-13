@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/loyalty_points_balance" android:title="@null" finsky:actionLayout="@layout/loyalty_points_balance_action_view" finsky:showAsAction="always" />
+    <item android:id="@id/points_history_button" android:title="@string/points_history" finsky:showAsAction="never" />
+    <item android:id="@id/level_benefits_button" android:title="@string/loyalty_level_benefits_menu" finsky:showAsAction="never" />
+    <item android:id="@id/loyalty_help_button" android:title="@string/loyalty_help_menu" finsky:showAsAction="never" />
+    <item android:id="@id/loyalty_tos_button" android:title="@string/loyalty_terms_of_service" finsky:showAsAction="never" />
+</menu>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="inline_details_show_decide_bar">false</bool>
+    <bool name="inline_details_show_description_module">false</bool>
+    <bool name="inline_details_show_screenshot_dividers">true</bool>
+    <bool name="liveops_card_full_wide_mode">true</bool>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/settings_notifications_device_header" android:key="category-device">
+        <SwitchPreference android:title="@string/auto_update_available_notification2" android:key="update-notifications" android:summary="@string/auto_update_available_notification_summary2" />
+        <SwitchPreference android:title="@string/auto_update_completion_notification2" android:key="update-completion-notifications" android:summary="@string/auto_update_completion_notification_summary2" />
+    </PreferenceCategory>
+    <PreferenceCategory android:key="category-account">
+        <SwitchPreference android:key="crm-setting-promotions" />
+        <SwitchPreference android:key="crm-setting-preregistration" />
+        <SwitchPreference android:key="crm-setting-family" />
+    </PreferenceCategory>
+</PreferenceScreen>

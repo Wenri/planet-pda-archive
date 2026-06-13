@@ -1,0 +1,120 @@
+21:11358 AOSP PhotoViewer
+11390:11361 Abseil
+22791:10695 Android Annotations Support Library
+33522:11362 Android Architecture Components
+44933:11362 Android Architecture Components Core Library
+56349:11362 Android Architecture Components Lifecycle Library
+67773:11362 Android Architecture Components Lifecycle Runtime Library
+79170:10695 Android Compat Support Library
+89902:10695 Android Compatibility Library v4
+100634:10695 Android Compatibility Library v7
+111375:10694 Android Constraint Layout Support Library
+122105:10695 Android Core UI Support Library
+132839:10691 Android Core Utils Support Library
+143570:10695 Android Custom Tabs Support Library
+154300:10695 Android Design Support Library
+165033:10695 Android Fragments Support Library
+175765:10693 Android Graphics Support Library
+186499:10691 Android Media Compat Support Library
+197227:10695 Android Multidex Support Library
+207961:10691 Android Transition Support Library
+218685:10695 AndroidX annotation library.
+229416:10695 AndroidX async layout inflater.
+240140:10695 AndroidX browser library
+250867:10695 AndroidX card view library.
+261598:10695 AndroidX document file library.
+272327:10695 AndroidX grid layout library.
+283057:10693 AndroidX interpolator library.
+293789:10695 AndroidX legacy core UI libraries.
+304530:10693 AndroidX local broadcast manager library.
+315253:10695 AndroidX pallete library.
+325976:10695 AndroidX print library.
+336713:10695 AndroidX sliding pane layout library.
+347451:10695 AndroidX swipe refresh layout library.
+358179:10691 AndroidX transition library.
+368913:10695 AndroidX versioned parcelable library.
+379633:11358 Apache Commons Codec
+391052:10693 Compatibility Libraries for Android asynclayoutinflater.
+401798:10693 Compatibility Libraries for Android collections.
+412550:10693 Compatibility Libraries for Android coordinatorlayout.
+423298:10693 Compatibility Libraries for Android cursoradapter.
+434043:10693 Compatibility Libraries for Android customview.
+444790:10693 Compatibility Libraries for Android drawerlayout.
+455537:10693 Compatibility Libraries for Android interpolator.
+466278:10693 Compatibility Libraries for Android loader.
+477034:10693 Compatibility Libraries for Android localbroadcastmanager.
+487787:10695 Compatibility Libraries for Android support-slices_core
+498533:10693 Compatibility Libraries for Android viewpager.
+509240:11358 Conscrypt
+520609:11358 Dagger
+531983:11357 Error Prone
+543363:11358 FasterXML Jackson2
+554737:11342 FlatBuffers
+566095:11358 Google Auto
+577481:11356 Google HTTP Java Client
+588852:11358 Guava JDK5
+600225:11362 Guava JDK7
+611598:11358 J2ObjC
+622968:11358 JSR 250
+634338:11365 JSR 330
+645715:11358 Keyczar
+657088:11358 LeakCanary
+668467:11357 LeakCanary No-op
+679835:11356 Lottie
+691227:11358 Material Components for Android
+702596:11358 OkHttp
+713963:11358 Okio
+725336:11358 OpenCensus
+736718:12992 Play Common Library
+749735:11357 Setup Compat library
+761117:11357 Setup Design library
+772489:11416 TensorFlow
+783914:11358 Tink
+795283:11358 Volley
+806672:11343 YouTube Android Player API
+818028:10695 activity
+828733:11358 agera
+840100:10219 ahat
+850337:11358 android_build
+861710:11361 androidsvg
+873091:12521 archive_patcher
+885635:10695 concurrent_futures
+896344:11358 conscrypt
+907723:10141 customtabsclient
+917880:11438 device_info
+929345:11358 firebase_jobdispatcher
+940715:11358 flexbox
+952087:11358 gRPC Java
+963458:11358 gemmlowp
+974844:11356 google_http_java_client
+986209:11358 gson
+997576:11357 haha
+1008953:11361 instrumentedzip
+1020326:11357 lullaby
+1031692:11341 main
+1043047:12834 mp4parser
+1055894:9217 p2putils
+1065126:11311 rxandroid2
+1076449:11344 rxjava2
+1087808:11358 safeparcel
+1099181:10695 savedstate
+1109895:10699 shortcutbadger
+1120610:16013 Android SDK
+1136634:81800 Cronet
+1218446:53698 Eigen 3
+1272164:57295 Firebase Common
+1329469:46817 Rhino
+1376305:1096 Animal Sniffer
+1377412:1084 Brotli
+1378530:1846 Checker Framework Annotations
+1380385:1119 JSON
+1381515:898 Nanopb
+1382441:1087 pull_back_layout_master
+1383538:869 trove
+1384431:1473 Auth client library
+1385918:12517 BoringSSL
+1398447:1602 JSR 305
+1400067:1732 Protobuf Nano
+1401814:2570 intrinsics
+1404394:4366 smali
+1408774:185 Ooura FFT

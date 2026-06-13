@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.protect.view.ProtectLearnMoreView android:id="@id/protect_cluster_header" android:paddingTop="@dimen/protect_card_default_margin" android:paddingBottom="@dimen/protect_card_default_margin" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/protect_about_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_about_text" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/ProtectClusterText" />
+    <TextView android:enabled="true" android:id="@id/protect_learn_more_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_learn_more_button" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/protect_about_text" style="@style/ProtectActionButton" />
+</com.google.android.finsky.protect.view.ProtectLearnMoreView>

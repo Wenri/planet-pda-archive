@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.writereview.view.WriteReviewView android:id="@id/write_review_container" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <android.support.design.appbar.AppBarLayout android:id="@id/write_review_toolbar_container" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include layout="@layout/write_review_toolbar" />
+    </android.support.design.appbar.AppBarLayout>
+    <ScrollView android:id="@id/write_review_scroll_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/play_search_toolbar_height">
+        <LinearLayout android:orientation="vertical" android:id="@id/write_review_page" android:paddingBottom="@dimen/write_review_page_padding_bottom" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <include layout="@layout/got_it_card" />
+            <include layout="@layout/developer_response" />
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+              xmlns:android="http://schemas.android.com/apk/res/android">
+                <include android:id="@id/star_rating_bar" android:layout_width="@dimen/review_acquisition_stars_rating_bar_width" android:layout_height="wrap_content" android:layout_marginTop="@dimen/write_review_rating_bar_margin_top" android:layout_marginBottom="@dimen/write_review_rating_bar_margin_bottom" layout="@layout/rating_bar_v2" />
+            </LinearLayout>
+            <com.google.android.finsky.writereview.view.ReviewTextView android:id="@id/review_text_container" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/write_review_review_margin_horizontal" android:layout_marginRight="@dimen/write_review_review_margin_horizontal" app:counterEnabled="true" app:counterMaxLength="@integer/write_review_text_max_character_count" app:counterOverflowTextAppearance="@style/ReviewTextErrorStyle" app:hintEnabled="false"
+              xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+                <EditText android:textSize="@dimen/write_review_review_text_size" android:id="@id/review_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/accessibility_min_touch_target" android:hint="@string/write_review_review_text_hint" android:lineSpacingExtra="@dimen/write_review_review_line_spacing" android:inputType="textFilter|textMultiLine" app:backgroundTint="@color/review_acquisition_stars_border_color" />
+            </com.google.android.finsky.writereview.view.ReviewTextView>
+            <com.google.android.finsky.writereview.view.VafQuestionsContainerView android:orientation="vertical" android:id="@id/vaf_questions_container" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <TextView android:textSize="@dimen/vaf_container_title_text_size" android:textColor="@color/play_primary_text" android:id="@id/vaf_questions_container_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/vaf_container_title_margin_horizontal" android:layout_marginTop="@dimen/vaf_container_title_margin_top" android:layout_marginRight="@dimen/vaf_container_title_margin_horizontal" android:layout_marginBottom="@dimen/vaf_container_title_margin_bottom" android:text="@string/vaf_container_title" android:lineSpacingExtra="@dimen/vaf_container_title_line_spacing" />
+                <FrameLayout android:gravity="center" android:layout_gravity="center" android:id="@id/loading_spinner_container" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <ProgressBar android:layout_gravity="center" android:id="@id/loading_spinner" android:layout_width="50.0dip" android:layout_height="50.0dip" android:indeterminate="true" />
+                </FrameLayout>
+                <com.google.android.finsky.recyclerview.ReviewQuestionsRecyclerView android:id="@id/vaf_questions" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <com.google.android.play.widget.ScalingPageIndicator android:layout_gravity="bottom|center" android:orientation="horizontal" android:id="@id/vaf_questions_page_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/vaf_page_indicator_margin_top" />
+            </com.google.android.finsky.writereview.view.VafQuestionsContainerView>
+            <include layout="@layout/write_review_tooltip" />
+        </LinearLayout>
+    </ScrollView>
+</com.google.android.finsky.writereview.view.WriteReviewView>

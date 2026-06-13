@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditText android:layout_gravity="start" android:id="@id/input_field" android:layout_width="fill_parent" android:layout_height="wrap_content" android:textAlignment="viewStart" />
+    <com.google.android.play.layout.PlayTextView android:id="@id/character_counter" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.google.android.play.layout.PlayTextView android:id="@id/error_text" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

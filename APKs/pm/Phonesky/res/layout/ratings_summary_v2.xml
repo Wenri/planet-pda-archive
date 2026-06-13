@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ratings_summary_box" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <com.google.android.play.layout.StarRatingBar android:id="@id/summary_rating_bar" android:layout_width="wrap_content" android:layout_height="wrap_content" finsky:gap="@dimen/review_rating_star_gap" finsky:star_color="@color/phonesky_apps_primary" style="@style/PlayRatingBarSmall" />
+    <TextView android:textColor="?gray_700" android:id="@id/num_reviews" android:paddingTop="@dimen/review_summary_reviews_counter_top_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:lineSpacingExtra="0.0dip" style="?textAppearanceCaption" />
+</LinearLayout>

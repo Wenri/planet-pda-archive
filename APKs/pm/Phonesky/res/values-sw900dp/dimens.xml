@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="dimen" name="floating_highlight_banner_dual_banners_image_scale_factor">1.3</item>
+    <dimen name="interstitial_bottom_margin">40.0dip</dimen>
+    <dimen name="interstitial_horizontal_button_bar_spacing">16.0dip</dimen>
+    <dimen name="interstitial_subtext_description_bottom_margin">48.0dip</dimen>
+</resources>

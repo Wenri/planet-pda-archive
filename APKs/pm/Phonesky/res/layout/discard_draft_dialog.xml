@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.writereview.view.DiscardDraftDialogView android:id="@id/discard_draft_dialog" android:background="@drawable/discard_draft_dialog_style" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/content_generic_medium_size" android:textColor="@color/play_fg_secondary" android:id="@id/discard_message" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/discard_draft_dialog_message_margin" android:minHeight="@dimen/discard_draft_dialog_message_min_height" android:text="@string/discard_draft_dialog_message" />
+    </LinearLayout>
+</com.google.android.finsky.writereview.view.DiscardDraftDialogView>

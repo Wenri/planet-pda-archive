@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/sensor_linear" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/g_sensor_layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:text="@string/accelerometer" style="@style/info_sensor" />
+                <LinearLayout style="@style/info_sensor_label">
+                    <TextView android:text="@string/x_is" style="@style/info_sensor" />
+                    <TextView android:id="@id/g_sensor_x" style="@style/info_value" />
+                </LinearLayout>
+                <LinearLayout style="@style/info_sensor_label">
+                    <TextView android:text="@string/y_is" style="@style/info_sensor" />
+                    <TextView android:id="@id/g_sensor_y" style="@style/info_value" />
+                </LinearLayout>
+                <LinearLayout style="@style/info_sensor_label">
+                    <TextView android:text="@string/z_is" style="@style/info_sensor" />
+                    <TextView android:id="@id/g_sensor_z" style="@style/info_value" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/magnetic_layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:text="@string/magnetic" style="@style/info_sensor" />
+                <LinearLayout style="@style/info_sensor_label">
+                    <TextView android:text="@string/x_is" style="@style/info_sensor" />
+                    <TextView android:id="@id/magnetic_x" style="@style/info_value" />
+                </LinearLayout>
+                <LinearLayout style="@style/info_sensor_label">
+                    <TextView android:text="@string/y_is" style="@style/info_sensor" />
+                    <TextView android:id="@id/magnetic_y" style="@style/info_value" />
+                </LinearLayout>
+                <LinearLayout style="@style/info_sensor_label">
+                    <TextView android:text="@string/z_is" style="@style/info_sensor" />
+                    <TextView android:id="@id/magnetic_z" style="@style/info_value" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/hall_test_layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:text="@string/hall_sensor" style="@style/info_sensor" />
+                <LinearLayout style="@style/info_sensor_label">
+                    <TextView android:text="@string/hall_status_label" style="@style/info_sensor" />
+                    <TextView android:id="@id/hall_status" android:text="@string/magnet_not_found" style="@style/info_sensor" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/light_layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:text="@string/light" style="@style/info_sensor" />
+                <LinearLayout style="@style/info_sensor_label">
+                    <TextView android:id="@id/light_lux" style="@style/info_sensor" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/proximity_layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:text="@string/proximity" style="@style/info_sensor" />
+                <LinearLayout style="@style/info_sensor_label">
+                    <TextView android:id="@id/proximity" style="@style/info_sensor" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/pressure_layout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:text="@string/pressure" style="@style/info_sensor" />
+                <LinearLayout style="@style/info_sensor_label">
+                    <TextView android:id="@id/pressure" style="@style/info_sensor" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/jiantou" android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@drawable/jiantou" android:scaleType="fitXY" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <RelativeLayout style="@style/info_relative_layout">
+        <include layout="@layout/normal_bottom_bar" />
+    </RelativeLayout>
+</LinearLayout>

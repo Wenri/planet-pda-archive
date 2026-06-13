@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.design.widget.CoordinatorLayout android:id="@id/all_reviews_page_layout" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <android.support.design.appbar.AppBarLayout android:id="@id/toolbar_container" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <android.support.v7.widget.Toolbar android:id="@id/ratings_toolbar" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" app:contentInsetStartWithNavigation="0.0dip" />
+    </android.support.design.appbar.AppBarLayout>
+    <com.google.android.finsky.recyclerview.PlayRecyclerView android:id="@id/all_reviews_list" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@android:color/transparent" android:divider="@null" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    <include android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/no_results_view" />
+    <ProgressBar android:layout_gravity="center" android:id="@id/loading_spinner" android:visibility="gone" android:layout_width="50.0dip" android:layout_height="50.0dip" android:indeterminate="true" />
+</android.support.design.widget.CoordinatorLayout>

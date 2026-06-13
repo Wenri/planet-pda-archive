@@ -1,0 +1,34 @@
+!!brut.androlib.meta.MetaInfo
+apkFileName: Baidu_Location.apk
+compressionType: false
+doNotCompress:
+- resources.arsc
+- classes.dex
+- assets/channel
+- png
+- lib/arm64-v8a/liblocSDK6c.so
+- lib/arm64-v8a/libnetworklocation.so
+- lib/armeabi-v7a/liblocSDK6c.so
+- lib/armeabi-v7a/libnetworklocation.so
+- lib/armeabi/liblocSDK6c.so
+- lib/armeabi/libnetworklocation.so
+- lib/x86/liblocSDK6c.so
+- lib/x86/libnetworklocation.so
+isFrameworkApk: false
+packageInfo:
+  forcedPackageId: '127'
+  renameManifestPackage: null
+sdkInfo:
+  minSdkVersion: '9'
+  targetSdkVersion: '25'
+sharedLibrary: false
+sparseResources: false
+unknownFiles: {}
+usesFramework:
+  ids:
+  - 1
+  tag: null
+version: 2.4.1
+versionInfo:
+  versionCode: '51'
+  versionName: 5.1.0

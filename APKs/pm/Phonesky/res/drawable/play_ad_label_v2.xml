@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <stroke android:width="@dimen/play_ad_label_outline_stroke_width" android:color="@color/play_card_ad_badge_color_v2" />
+            <corners android:radius="@dimen/play_action_button_corner" />
+            <solid android:color="@android:color/transparent" />
+        </shape>
+    </item>
+</selector>

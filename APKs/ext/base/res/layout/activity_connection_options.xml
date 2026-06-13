@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textAppearance="@style/SettingsRowTitle" android:id="@id/excludeAppsBtn" android:text="@string/exclude_apps_title" style="@style/SettingsRow" />
+            <View android:id="@id/separator" style="@style/Separator" />
+            <TextView android:textAppearance="@style/SettingsRowTitle" android:id="@id/dnsSettingsBtn" android:text="@string/dns_settings" style="@style/SettingsRow" />
+            <View style="@style/Separator" />
+            <TextView android:textAppearance="@style/SettingsRowTitle" android:id="@id/tunnelModeBtn" android:text="@string/tunnel_mode" style="@style/SettingsRow" />
+            <View style="@style/Separator" />
+            <TextView android:textAppearance="@style/SettingsRowTitle" android:id="@id/resetKeysBtn" android:text="@string/reset_keys" style="@style/SettingsRow" />
+            <View style="@style/Separator" />
+            <TextView android:textAppearance="@style/SettingsRowTitle" android:id="@id/resetAllBtn" android:text="@string/reset_all" style="@style/SettingsRow" />
+            <View style="@style/Separator" />
+            <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/customIpAddressContainer" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/SettingsRow">
+                <TextView android:textAppearance="@style/SettingsRowTitle" android:id="@id/customEndpointTitle" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/overrideWarpAddressLabel" app:layout_constraintEnd_toStartOf="@id/customEndpointIpAddress" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/SettingsRowTitle" />
+                <TextView android:textSize="14.0sp" android:id="@id/customEndpointIpAddress" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/SettingsRowValue" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/overrideWarpAddressDescription" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/customEndpointTitle" style="@style/SettingsRowDescription" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <View android:id="@id/customIpAddressSeparator" android:visibility="gone" style="@style/Separator" />
+        </LinearLayout>
+    </ScrollView>
+    <ProgressBar android:layout_gravity="center" android:id="@id/progressBar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</FrameLayout>

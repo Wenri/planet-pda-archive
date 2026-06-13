@@ -1,0 +1,22 @@
+!!brut.androlib.meta.MetaInfo
+apkFileName: split_config.arm64_v8a.apk
+compressionType: false
+doNotCompress:
+- lib/arm64-v8a/libconstant.so
+- lib/arm64-v8a/libcrashlytics.so
+- lib/arm64-v8a/libnativetunnel.so
+- lib/arm64-v8a/libtun2socks.so
+isFrameworkApk: false
+packageInfo: null
+sdkInfo: null
+sharedLibrary: false
+sparseResources: false
+unknownFiles: {}
+usesFramework:
+  ids:
+  - 1
+  tag: null
+version: 2.4.1
+versionInfo:
+  versionCode: '977'
+  versionName: null

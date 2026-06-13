@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.screenshotsv3.view.ScreenshotsModuleView android:id="@id/screenshots_module_v3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:transitionGroup="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.uicomponents.screenshotscarousel.ScreenshotsCarouselViewStub android:id="@id/screenshots_carousel" android:layout_width="fill_parent" android:layout_height="@dimen/screenshot_carousel_height" />
+</com.google.android.finsky.detailsmodules.modules.screenshotsv3.view.ScreenshotsModuleView>

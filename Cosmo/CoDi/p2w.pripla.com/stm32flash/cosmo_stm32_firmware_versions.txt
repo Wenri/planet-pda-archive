@@ -1,0 +1,34 @@
+#this file is located www.planetcom.co.uk/stm32flash/cosmo_stm32_
+#this file is used to track Cosmo Communicator ST32 firmware (code and resource)
+#comments lines start with #
+#L (location) line says which is the root folder for all ST firmware
+
+L:http://p2w.pripla.com/stm32flash
+
+#F line shows flash version device, protocol, major version, minor version 
+# followed by internal relative flash path , then 
+F:V1,1,1,0:V1.1.1.0/Cosmo_firmware-stem_ospi2_1110.bin:1527373:912b2f4d653297b385c59e8da07a5704:V1.1.1.0/Cosmo_resource-stem_resource_1110.bin:2751072:497c8db90947283202582de03f2169b6
+F:V1,1,1,1:V1.1.1.1/Cosmo_firmware-stem_ospi2_1111.bin:1527373:912b2f4d653297b385c59e8da07a5704:V1.1.1.1/Cosmo_resource-stem_resource_1111.bin:2751072:497c8db90947283202582de03f2169b6
+F:V1,1,1,2:V1.1.1.2/Cosmo_firmware-stem_ospi2_1112.bin:1449078:f1b75b4e12d94939af2de0d790463c4a:V1.1.1.2/Cosmo_resource-stem_resource_1112.bin:11328828:de5ea9a899afa324d6c878cacacbdb57
+F:V1,1,1,3:V1.1.1.3/Cosmo_firmware-300819.bin:1340698:1de42ca4b65cecae6b1844ce77ed801c:V1.1.1.3/Cosmo_resource-300819.bin:11876788:65f0ef26a619d70a617f3920818fdec5
+F:V1,1,1,4:V1.1.1.4/Cosmo_firmware-stem_ospi2_030919.bin:1443139:3aa22f779ba50becc47c1c7e405aa85f:V1.1.1.4/Cosmo_resource-stem_resource_r_1_1_1_2.bin:12118900:65dce6e8be650a24d94efce071cf2454
+F:V1,1,1,5:V1.1.1.5/Cosmo_firmware-stem_ospi2-g1.bin:1403690:8978e52e370f88a0a6abd6b5ccef21c9:V1.1.1.5/Cosmo_resource-stem_resource_r_1_1_1_3.bin:12946036:2e64bc786d119378d981f2762031d4a1
+F:V1,1,2,0:fw-1120/flash-int20.bin:1527373:912b2f4d653297b385c59e8da07a5704:fw-1120/flash-ext20.bin:2751072:497c8db90947283202582de03f2169b6
+F:V1,1,2,1:fw-1121/flash-int21.bin:1527373:912b2f4d653297b385c59e8da07a5704:fw-1121/flash-ext21.bin:2751072:497c8db90947283202582de03f2169b6
+
+
+#A lines used to match Android versions with latest flash version
+#comments
+#A:android firmware version:allowedstversion:allowedstversion:allowedstversion....
+
+A:Cosmo-9.0-Planet-09032019-V9:V1,1,1,4:V1,1,1,5
+A:Cosmo-9.0-Planet-07272019-V4:V1,1,1,0:V1,1,1,1:V1,1,1,2:V1,1,1,3:V1,1,1,4:V1,1,1,5
+A:Cosmo-Android-9fw2:V1,1,1,1:V1,1,1,2
+A:Cosmo-Android-9fw23:V1,1,2,0
+A:Cosmo-Android-9fw24:V1,1,2,1
+
+#end
+E:
+
+
+

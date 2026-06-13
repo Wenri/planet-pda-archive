@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.overlayframe.OverlayFrameContainerLayout android:id="@id/overlay_frame_container" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <android.support.constraint.Guideline android:orientation="vertical" android:id="@id/start_guide" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintGuide_percent="@dimen/overlay_start_margin_percent" />
+    <android.support.constraint.Guideline android:orientation="vertical" android:id="@id/end_guide" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintGuide_percent="@dimen/overlay_end_margin_percent" />
+    <android.support.constraint.Guideline android:orientation="horizontal" android:id="@id/top_guide" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintGuide_percent="@dimen/overlay_top_margin_percent" />
+    <android.support.constraint.Guideline android:orientation="horizontal" android:id="@id/bottom_guide" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintGuide_percent="@dimen/overlay_bottom_margin_percent" />
+    <com.google.android.finsky.overlayframe.OverlayFrameContentView android:clipToPadding="false" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="@id/bottom_guide" app:layout_constraintEnd_toEndOf="@id/end_guide" app:layout_constraintHeight_max="@dimen/overlay_max_height" app:layout_constraintStart_toStartOf="@id/start_guide" app:layout_constraintTop_toTopOf="@id/top_guide" app:layout_constraintWidth_max="@dimen/overlay_max_width" app:playCardBackgroundColor="@color/play_white" app:playCardCornerRadius="@dimen/overlay_pop_up_corner_radius" app:playCardElevation="@dimen/overlay_pop_up_elevation">
+        <android.support.design.appbar.AppBarLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <include layout="@layout/action_bar" />
+        </android.support.design.appbar.AppBarLayout>
+        <FrameLayout android:id="@id/content_frame" android:background="@color/play_main_background" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/play_search_toolbar_height">
+            <include android:id="@id/placeholder_loading" android:visibility="gone" layout="@layout/loading_indicator" />
+        </FrameLayout>
+    </com.google.android.finsky.overlayframe.OverlayFrameContentView>
+</com.google.android.finsky.overlayframe.OverlayFrameContainerLayout>

@@ -1,0 +1,68 @@
+!!brut.androlib.meta.MetaInfo
+apkFileName: Phonesky.apk
+compressionType: false
+doNotCompress:
+- resources.arsc
+- classes.dex
+- png
+- res/drawable-hdpi-v4/ic_content_clear.webp
+- res/drawable-hdpi-v4/ic_lightning_badge.webp
+- res/drawable-hdpi-v4/ic_more_vert.webp
+- res/drawable-hdpi-v4/progressbar_indeterminate_holo1.webp
+- res/drawable-hdpi-v4/progressbar_indeterminate_holo2.webp
+- res/drawable-hdpi-v4/progressbar_indeterminate_holo3.webp
+- res/drawable-hdpi-v4/progressbar_indeterminate_holo4.webp
+- res/drawable-hdpi-v4/progressbar_indeterminate_holo5.webp
+- res/drawable-hdpi-v4/progressbar_indeterminate_holo6.webp
+- res/drawable-hdpi-v4/progressbar_indeterminate_holo7.webp
+- res/drawable-hdpi-v4/progressbar_indeterminate_holo8.webp
+- res/drawable-xhdpi-v4/ic_content_clear.webp
+- res/drawable-xhdpi-v4/ic_lightning_badge.webp
+- res/drawable-xhdpi-v4/ic_more_vert.webp
+- res/drawable-xhdpi-v4/progressbar_indeterminate_holo1.webp
+- res/drawable-xhdpi-v4/progressbar_indeterminate_holo2.webp
+- res/drawable-xhdpi-v4/progressbar_indeterminate_holo3.webp
+- res/drawable-xhdpi-v4/progressbar_indeterminate_holo4.webp
+- res/drawable-xhdpi-v4/progressbar_indeterminate_holo5.webp
+- res/drawable-xhdpi-v4/progressbar_indeterminate_holo6.webp
+- res/drawable-xhdpi-v4/progressbar_indeterminate_holo7.webp
+- res/drawable-xhdpi-v4/progressbar_indeterminate_holo8.webp
+- res/drawable-xxhdpi-v4/ic_content_clear.webp
+- res/drawable-xxhdpi-v4/ic_lightning_badge.webp
+- res/drawable-xxhdpi-v4/ic_more_vert.webp
+- jpg
+- lib/armeabi-v7a/libbrotli.so
+- lib/armeabi-v7a/libconscrypt_jni.so
+- lib/armeabi-v7a/libcronet.75.0.3752.2.so
+- lib/armeabi-v7a/libgame_sdk_device_info_jni.so
+- lib/armeabi-v7a/libtensorflowlite_jni.so
+- lib/armeabi/libempty_armeabi.so
+- lib/mips/libempty_mips.so
+- lib/mips64/libempty_mips64.so
+- lib/x86/libempty_x86.so
+- lib/x86_64/libempty_x86_64.so
+isFrameworkApk: false
+packageInfo:
+  forcedPackageId: '127'
+  renameManifestPackage: null
+sdkInfo:
+  minSdkVersion: '16'
+  targetSdkVersion: '28'
+sharedLibrary: false
+sparseResources: false
+unknownFiles:
+  android-support-multidex.version.txt: '0'
+  build-data.properties: '0'
+  com/google/api/client/repackaged/org/apache/commons/codec/language/dmrules.txt: '0'
+  org/keyczar/i18n/messages.properties: '0'
+  org/keyczar/i18n/messages_hi.properties: '0'
+  org/keyczar/i18n/messages_jp.properties: '0'
+  org/keyczar/i18n/messages_pt.properties: '0'
+usesFramework:
+  ids:
+  - 1
+  tag: null
+version: 2.4.1
+versionInfo:
+  versionCode: '81452000'
+  versionName: 14.5.20-all [0] [PR] 243720795

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/autoBtn" style="@style/SettingsRow">
+        <TextView android:textAppearance="@style/SettingsRowTitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/encryption_type_auto" />
+        <androidx.appcompat.widget.AppCompatRadioButton android:id="@id/autoRadio" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:buttonTint="@color/accent" />
+    </RelativeLayout>
+    <View style="@style/Separator" />
+    <RelativeLayout android:id="@id/dohBtn" style="@style/SettingsRow">
+        <TextView android:textAppearance="@style/SettingsRowTitle" android:id="@id/dohTitleTv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/https" />
+        <TextView android:textAppearance="@style/SettingsRowDescription" android:textColor="@color/text_dimmed" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/doh_desc" android:layout_below="@id/dohTitleTv" android:layout_toStartOf="@id/dohRadio" />
+        <androidx.appcompat.widget.AppCompatRadioButton android:id="@id/dohRadio" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:buttonTint="@color/accent" />
+    </RelativeLayout>
+    <View style="@style/Separator" />
+    <RelativeLayout android:id="@id/dotBtn" style="@style/SettingsRow">
+        <TextView android:textAppearance="@style/SettingsRowTitle" android:id="@id/dotTitleTv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/tls" />
+        <TextView android:textAppearance="@style/SettingsRowDescription" android:textColor="@color/text_dimmed" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/dot_desc" android:layout_below="@id/dotTitleTv" android:layout_toStartOf="@id/dotRadio" />
+        <androidx.appcompat.widget.AppCompatRadioButton android:id="@id/dotRadio" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:buttonTint="@color/accent" />
+    </RelativeLayout>
+    <View style="@style/Separator" />
+</LinearLayout>

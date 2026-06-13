@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.singleappliveopsfragment.view.SingleAppLiveOpsPageView android:id="@id/liveops_fragment" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <android.support.design.appbar.AppBarLayout android:id="@id/toolbar_container" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include android:id="@id/live_ops_toolbar" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/cta_document_toolbar" />
+    </android.support.design.appbar.AppBarLayout>
+    <com.google.android.finsky.recyclerview.PlayRecyclerView android:id="@id/recycler_view" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    <include android:id="@id/loading_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/loading_spinner" />
+    <include android:id="@id/no_events_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/liveops_no_result" />
+</com.google.android.finsky.singleappliveopsfragment.view.SingleAppLiveOpsPageView>

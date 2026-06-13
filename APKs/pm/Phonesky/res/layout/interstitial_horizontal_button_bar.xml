@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.uicomponents.button.view.StandardButtonViewStub android:id="@id/secondary_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <View android:id="@id/button_bar_spacer" android:focusable="false" android:visibility="invisible" android:layout_width="@dimen/interstitial_horizontal_button_bar_spacing" android:layout_height="fill_parent" />
+    <com.google.android.finsky.uicomponents.button.view.StandardButtonViewStub android:id="@id/primary_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+</LinearLayout>

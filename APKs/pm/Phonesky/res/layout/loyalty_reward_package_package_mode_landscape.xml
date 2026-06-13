@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.loyaltyfragment.view.LoyaltyRewardPackagePackageView android:orientation="horizontal" android:id="@id/out_container" android:layout_width="fill_parent" android:layout_height="fill_parent" android:foreground="@drawable/play_highlight_overlay_action_button_light"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/header_container" android:focusable="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="24.0dip" android:layout_marginRight="0.0dip">
+        <com.google.android.finsky.lottieanimation.LottieImageView android:id="@id/animation" android:layout_width="wrap_content" android:layout_height="fill_parent" android:adjustViewBounds="true" android:contentDescription="@null" />
+        <include android:layout_gravity="center" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/loyalty_reward_package_reward_mode_header" />
+    </FrameLayout>
+    <ScrollView android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="20.0dip" android:layout_marginRight="40.0dip" android:fillViewport="true" android:layout_weight="1.0">
+        <include layout="@layout/loyalty_reward_package_package_mode_caption" />
+    </ScrollView>
+</com.google.android.finsky.loyaltyfragment.view.LoyaltyRewardPackagePackageView>

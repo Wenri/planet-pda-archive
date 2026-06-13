@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout style="@style/info_relative_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_alignParentTop="true" style="@style/info_layout">
+        <LinearLayout style="@style/entry_layout">
+            <TextView android:text="@string/sn_number_label" style="@style/info_label" />
+            <TextView android:id="@id/sn_number" style="@style/info_value" />
+        </LinearLayout>
+        <LinearLayout style="@style/entry_layout">
+            <TextView android:text="@string/meid_number_label" style="@style/info_label" />
+            <TextView android:id="@id/meid_number" style="@style/info_value" />
+        </LinearLayout>
+        <LinearLayout style="@style/entry_layout">
+            <TextView android:text="@string/bt_wifi_flag_label" style="@style/info_label" />
+            <TextView android:id="@id/bt_wifi_flag" style="@style/info_value" />
+        </LinearLayout>
+        <LinearLayout style="@style/entry_layout">
+            <TextView android:text="@string/gsm_flag_label" style="@style/info_label" />
+            <TextView android:id="@id/gsm_flag" style="@style/info_value" />
+        </LinearLayout>
+        <LinearLayout style="@style/entry_layout">
+            <TextView android:text="@string/wcdma_flag_label" style="@style/info_label" />
+            <TextView android:id="@id/wcdma_flag" style="@style/info_value" />
+        </LinearLayout>
+        <LinearLayout style="@style/entry_layout">
+            <TextView android:text="@string/td_flag_label" style="@style/info_label" />
+            <TextView android:id="@id/td_flag" style="@style/info_value" />
+        </LinearLayout>
+        <LinearLayout style="@style/entry_layout">
+            <TextView android:text="@string/fdd_flag_label" style="@style/info_label" />
+            <TextView android:id="@id/fdd_flag" style="@style/info_value" />
+        </LinearLayout>
+        <LinearLayout style="@style/entry_layout">
+            <TextView android:text="@string/tdd_flag_label" style="@style/info_label" />
+            <TextView android:id="@id/tdd_flag" style="@style/info_value" />
+        </LinearLayout>
+        <LinearLayout style="@style/entry_layout">
+            <TextView android:text="@string/cdma_flag_label" style="@style/info_label" />
+            <TextView android:id="@id/cdma_flag" style="@style/info_value" />
+        </LinearLayout>
+        <LinearLayout style="@style/entry_layout">
+            <TextView android:text="@string/coupling_flag_label" style="@style/info_label" />
+            <TextView android:id="@id/coupling_flag" style="@style/info_value" />
+        </LinearLayout>
+        <LinearLayout style="@style/entry_layout">
+            <TextView android:text="@string/cal_nsft_flag_label" style="@style/info_label" />
+            <TextView android:id="@id/Cal_NSFT" style="@style/info_value" />
+        </LinearLayout>
+        <LinearLayout style="@style/entry_layout">
+            <TextView android:text="@string/funtion_flag_label" style="@style/info_label" />
+            <TextView android:id="@id/funtion_flag" style="@style/info_value" />
+        </LinearLayout>
+    </LinearLayout>
+    <include layout="@layout/normal_bottom_bar" />
+</RelativeLayout>

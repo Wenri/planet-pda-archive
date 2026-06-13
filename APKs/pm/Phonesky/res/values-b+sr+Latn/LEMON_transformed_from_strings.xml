@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="LEMON_transformed_from_string" name="app_long_name">Google Play prodavnica</item>
+    <item type="LEMON_transformed_from_string" name="app_name">Google Play</item>
+    <item type="LEMON_transformed_from_string" name="approval_title">Potrebno je odobrenje</item>
+    <item type="LEMON_transformed_from_string" name="content_filters3_title">Roditeljski nadzor</item>
+    <item type="LEMON_transformed_from_string" name="details_reviews">Recenzije</item>
+    <item type="LEMON_transformed_from_string" name="ephemeral_installer_title">Instant aplikacija</item>
+    <item type="LEMON_transformed_from_string" name="family_member_settings_title">Podešavanja članova</item>
+    <item type="LEMON_transformed_from_string" name="instant_apps_excluded_apps_title">Upravljajte linkovima</item>
+    <item type="LEMON_transformed_from_string" name="instant_apps_settings_title">Google Play instant</item>
+    <item type="LEMON_transformed_from_string" name="launcher_name">Play prodavnica</item>
+    <item type="LEMON_transformed_from_string" name="menu_play_protect">Play zaštita</item>
+    <item type="LEMON_transformed_from_string" name="my_downloads_menu">Moje aplikacije</item>
+    <item type="LEMON_transformed_from_string" name="notification_settings_title">Podešavanja obaveštenja</item>
+    <item type="LEMON_transformed_from_string" name="offer_resolution_dialog_title">Opcije za kupovinu</item>
+    <item type="LEMON_transformed_from_string" name="payment_methods">Načini plaćanja</item>
+    <item type="LEMON_transformed_from_string" name="perm_access_app_discovery_service_desc">Dozvoljava korisniku da pregleda dostupne aplikacije iz ove aplikacije.</item>
+    <item type="LEMON_transformed_from_string" name="perm_access_app_discovery_service_label">Pristup usluzi Google Play otkrivanje aplikacija</item>
+    <item type="LEMON_transformed_from_string" name="perm_billing_desc">Omogućava korisniku da kupuje stavke preko Google Play-a iz ove aplikacije.</item>
+    <item type="LEMON_transformed_from_string" name="perm_billing_label">Google Play usluga naplate</item>
+    <item type="LEMON_transformed_from_string" name="perm_check_license_desc">Može da proveri da li imate licencu za ovu aplikaciju sa Google Play-a.</item>
+    <item type="LEMON_transformed_from_string" name="perm_check_license_label">Provera licencu za Google Play</item>
+    <item type="LEMON_transformed_from_string" name="perm_p2p_app_install_desc">Omogućava korisniku da instalira P2P aplikacije koje je verifikovao Google Play.</item>
+    <item type="LEMON_transformed_from_string" name="perm_p2p_app_install_label">Google Play API za instalaciju P2P aplikacija</item>
+    <item type="LEMON_transformed_from_string" name="perm_play_install_referrer_api_desc">Dozvoljava aplikaciji da preuzima informacije o upućivaču za instaliranje.</item>
+    <item type="LEMON_transformed_from_string" name="perm_play_install_referrer_api_label">API za upućivač za instaliranje sa Play-a</item>
+    <item type="LEMON_transformed_from_string" name="permissions_title">Dozvole za aplikaciju</item>
+    <item type="LEMON_transformed_from_string" name="purchase_auth_dialog_label">Zahtevaj potvrdu autentičnosti</item>
+    <item type="LEMON_transformed_from_string" name="redeem_screen_title">Iskoristite kôd</item>
+    <item type="LEMON_transformed_from_string" name="review_acquisition_write_review">Napišite recenziju</item>
+    <item type="LEMON_transformed_from_string" name="review_dialog_title">Ocenite ga!</item>
+    <item type="LEMON_transformed_from_string" name="send_gift">Pošaljite poklon</item>
+    <item type="LEMON_transformed_from_string" name="settings">Podešavanja</item>
+    <item type="LEMON_transformed_from_string" name="setup_account_title">Završite otvaranje naloga</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_apps_step_summary">Aplikacije će biti instalirane kada se podešavanje završi</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_apps_step_title">Pregledajte dodatne aplikacije</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_step_summary">Uživajte u brzom plaćanju u Google proizvodima</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_step_title">Dodajte način plaćanja</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_play_add_fop_title">Podesite informacije o plaćanju</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_select_apps_for_device_header">Vratite aplikacije sa uređaja</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_select_device_header">Koji uređaj?</item>
+    <item type="LEMON_transformed_from_string" name="switch_family_instrument">Izaberite način plaćanja za porodicu</item>
+    <item type="LEMON_transformed_from_string" name="update_subscription_instrument">Ažurirajte način plaćanja</item>
+    <item type="LEMON_transformed_from_string" name="verify_app_chooser_label">Verifikovanje i instaliranje</item>
+    <item type="LEMON_transformed_from_string" name="verify_app_install_scanning">Skeniraju se bezbednosni problemi…</item>
+</resources>

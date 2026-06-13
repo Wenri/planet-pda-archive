@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:paddingLeft="?uicFormListStartEndPadding" android:paddingTop="?uicFormListTopBottomPadding" android:paddingRight="?uicFormListStartEndPadding" android:paddingBottom="?uicFormListTopBottomPadding" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?uicFormItemHeight" style="@style/UicClickableItem"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.wallet.ui.common.ImageWithCaptionView android:id="@id/icon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="?uicFormListIconMargin" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <TextView android:id="@id/description" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/icon" android:layout_alignTop="@id/icon" android:layout_alignWithParentIfMissing="true" style="?uicFormInputTextAppearance" />
+    <com.google.android.wallet.ui.common.InfoMessageView android:id="@id/sub_value" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/icon" android:layout_below="@id/description" />
+</RelativeLayout>

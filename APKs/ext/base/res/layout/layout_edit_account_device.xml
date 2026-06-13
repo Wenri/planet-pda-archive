@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/WarpSettingsRow" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <TextView android:textSize="18.0sp" android:id="@id/deviceNameTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginEnd="8.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/deviceRenameBtn" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:id="@id/deviceRenameBtn" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/pencil" android:layout_marginEnd="8.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/deviceDeleteBtn" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:id="@id/deviceDeleteBtn" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/ic_delete" android:tint="@color/log_error" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View android:layout_gravity="bottom" style="@style/Separator" />
+</FrameLayout>

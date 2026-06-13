@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <com.google.android.finsky.deprecateddetailscomponents.DetailsSummaryWishlistView android:id="@id/title_wishlist_button" android:background="@drawable/play_highlight_overlay_light" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.google.android.finsky.detailsmodules.modules.title.view.WishlistView android:id="@id/title_wishlist_button_mvc" android:background="@drawable/play_highlight_overlay_light" android:focusable="true" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <include layout="@layout/details_title" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/title_creator_panel" android:background="@drawable/play_highlight_overlay_light" android:paddingBottom="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.google.android.finsky.frameworkviews.DecoratedTextView android:id="@id/title_creator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="4.0dip" style="@style/Play_DetailsPage_Subtitle" />
+    </LinearLayout>
+    <com.google.android.finsky.detailsmodules.modules.title.view.DetailsSubTitleView android:orientation="vertical" android:id="@id/sub_title_mvc" android:background="@drawable/play_highlight_overlay_light" android:layout_width="fill_parent" android:layout_height="wrap_content" finsky:separator_gap_size="6.0dip">
+        <com.google.android.finsky.frameworkviews.DecoratedTextView android:id="@id/sub_title_display_text" android:paddingBottom="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="4.0dip" style="@style/Play_DetailsPage_Subtitle" />
+        <com.google.android.finsky.frameworkviews.FlexBoxBulletSeparatorFlowLayout android:id="@id/sub_title_bylines" android:layout_width="wrap_content" android:layout_height="wrap_content" finsky:separator_gap_size="6.0dip" />
+    </com.google.android.finsky.detailsmodules.modules.title.view.DetailsSubTitleView>
+    <com.google.android.finsky.frameworkviews.FlexBoxBulletSeparatorFlowLayout android:id="@id/title_rating_size" android:paddingBottom="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" finsky:separator_bullet_size="4.0dip" finsky:separator_gap_size="20.0dip">
+        <LinearLayout android:orientation="horizontal" android:id="@id/title_content_rating_panel" android:background="@drawable/play_highlight_overlay_light" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.google.android.play.image.FifeImageView android:layout_gravity="center_vertical" android:id="@id/title_content_rating_icon" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="2.0dip" android:layout_marginBottom="2.0dip" />
+            <com.google.android.finsky.frameworkviews.DecoratedTextView android:id="@id/title_content_rating" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginRight="0.0dip" style="@style/Play_DetailsPage_Subtitle" />
+        </LinearLayout>
+        <com.google.android.finsky.frameworkviews.DecoratedTextView android:id="@id/title_app_size_rating_line" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Play_DetailsPage_Subtitle" />
+    </com.google.android.finsky.frameworkviews.FlexBoxBulletSeparatorFlowLayout>
+    <com.google.android.finsky.detailsmodules.modules.title.view.DetailsContentRatingView android:id="@id/title_rating_size_mvc" android:paddingBottom="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" finsky:separator_bullet_size="4.0dip" finsky:separator_gap_size="20.0dip">
+        <LinearLayout android:orientation="horizontal" android:id="@id/title_content_rating_panel_mvc" android:background="@drawable/play_highlight_overlay_light" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.google.android.play.image.FifeImageView android:layout_gravity="center_vertical" android:id="@id/title_content_rating_icon_mvc" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="2.0dip" android:layout_marginBottom="2.0dip" />
+            <com.google.android.finsky.frameworkviews.DecoratedTextView android:id="@id/title_content_rating_mvc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginRight="0.0dip" style="@style/Play_DetailsPage_Subtitle" />
+        </LinearLayout>
+    </com.google.android.finsky.detailsmodules.modules.title.view.DetailsContentRatingView>
+    <com.google.android.play.layout.PlayTextView android:id="@id/title_app_size" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" finsky:allowsCompactLineSpacing="true" style="@style/Play_DetailsPage_Subtitle" />
+    <com.google.android.finsky.frameworkviews.DecoratedTextView android:textSize="13.0sp" android:ellipsize="end" android:id="@id/title_tipper_sticker" android:paddingLeft="4.0dip" android:paddingRight="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:singleLine="true" />
+    <com.google.android.finsky.detailsmodules.modules.title.view.DetailsTitleTipperStickerView android:textSize="13.0sp" android:ellipsize="end" android:id="@id/title_tipper_sticker_mvc" android:paddingLeft="4.0dip" android:paddingRight="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:singleLine="true" />
+    <include layout="@layout/details_title_creator_block" />
+    <include layout="@layout/orson_title_creator_block" />
+    <com.google.android.finsky.frameworkviews.FlexBoxBulletSeparatorFlowLayout android:id="@id/title_bylines" android:layout_width="wrap_content" android:layout_height="wrap_content" finsky:separator_gap_size="6.0dip" />
+    <com.google.android.finsky.detailsmodules.modules.title.view.DetailsTitleExtraLabelsTopView android:gravity="end" android:orientation="vertical" android:id="@id/title_extra_labels" android:paddingLeft="6.0dip" android:paddingRight="0.0dip" android:paddingBottom="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <include layout="@layout/action_buttons_layout" />
+    <include android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/details_summary_extra_labels_section" />
+</merge>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.verticallystacked.view.VerticallyStackedClusterView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/FlatCardCluster"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:playcommon="http://schemas.android.com/apk/res-auto">
+    <com.google.android.play.layout.CardLinearLayout android:orientation="vertical" android:id="@id/bucket_parent" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/FlatCardCluster">
+        <include layout="@layout/flat_card_cluster_header" />
+        <include android:id="@id/bucket_row" layout="@layout/vertically_stacked_cluster_row" />
+        <TextView android:textSize="@dimen/play_card_action_size" android:gravity="center" android:id="@id/footer_more" android:background="@drawable/vertically_stacked_footer_background" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/play_cluster_header_height" style="@style/PlayClusterMore" />
+    </com.google.android.play.layout.CardLinearLayout>
+</com.google.android.finsky.stream.controllers.verticallystacked.view.VerticallyStackedClusterView>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="dimen" name="overlay_end_margin_percent">0.0</item>
+    <item type="dimen" name="overlay_start_margin_percent">1.0</item>
+    <item type="dimen" name="unauth_home_end_percent_margin">0.1</item>
+    <item type="dimen" name="unauth_home_start_percent_margin">0.9</item>
+</resources>

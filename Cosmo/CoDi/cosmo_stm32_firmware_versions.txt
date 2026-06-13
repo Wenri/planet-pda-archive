@@ -1,0 +1,60 @@
+#this file is located fota.planetcom.co.uk/stm32flash/cosmo_stm32_firmware_versions.txt
+#this file is used to track Cosmo Communicator ST32 firmware (code and resource)
+#comments lines start with #
+#L (location) line says which is the root folder for all ST firmware
+
+L:http://p2w.pripla.com/stm32flash
+
+#F line shows flash version device, protocol, major version, minor version
+# followed by internal relative flash path , then
+F:V1,1,1,0:V1.1.1.0/Cosmo_firmware-stem_ospi2_1110.bin:1527373:912b2f4d653297b385c59e8da07a5704:V1.1.1.0/Cosmo_resource-stem_resource_1110.bin:2751072:497c8db90947283202582de03f2169b6
+F:V1,1,1,1:V1.1.1.1/Cosmo_firmware-stem_ospi2_1111.bin:1527373:912b2f4d653297b385c59e8da07a5704:V1.1.1.1/Cosmo_resource-stem_resource_1111.bin:2751072:497c8db90947283202582de03f2169b6
+F:V1,1,1,2:V1.1.1.2/Cosmo_firmware-stem_ospi2_1112.bin:1449078:f1b75b4e12d94939af2de0d790463c4a:V1.1.1.2/Cosmo_resource-stem_resource_1112.bin:11328828:de5ea9a899afa324d6c878cacacbdb57
+F:V1,1,1,3:V1.1.1.3/Cosmo_firmware-300819.bin:1340698:1de42ca4b65cecae6b1844ce77ed801c:V1.1.1.3/Cosmo_resource-300819.bin:11876788:65f0ef26a619d70a617f3920818fdec5
+F:V1,1,1,4:V1.1.1.4/Cosmo_firmware-stem_ospi2_030919.bin:1443139:3aa22f779ba50becc47c1c7e405aa85f:V1.1.1.4/Cosmo_resource-stem_resource_r_1_1_1_2.bin:12118900:65dce6e8be650a24d94efce071cf2454
+F:V1,1,1,5:V1.1.1.5/Cosmo_firmware-stem_ospi2-g1.bin:1403690:8978e52e370f88a0a6abd6b5ccef21c9:V1.1.1.5/Cosmo_resource-stem_resource_r_1_1_1_3.bin:12946036:2e64bc786d119378d981f2762031d4a1
+F:V1,1,1,6:V1.1.1.6/Cosmo_firmware-stem_ospi2_f_1_1_1_6.bin:1403410:bbba816763dc61b13ea1b4a08258f147:V1.1.1.6/Cosmo_resource-stem_resource_r_1_1_1_6.bin:12946036:e8da17dda9f9bd26bda4f078756fc096
+
+#REAL DATA - first release of codi formware
+F:V1,1,1,9:V1.1.1.9/Cosmo_firmware-stem_ospi2_1_1_1_9.bin:1364158:1a861744b7b383c7cd8d7e51fe1780c6:V1.1.1.9/Cosmo_resource-stem_resource_1_1_1_9.bin:13519252:f12261856484ea313099acee60dd5f21
+F:V1,1,1,10:V1.1.1.10/Cosmo_firmware-stem_ospi2_1_1_1_10.bin:1091454:faf77ed12380d8ea72cc0ef4cc71ca5a:V1.1.1.10/Cosmo_resource-stem_resource_1_1_1_10.bin:15309820:54c9fc0ae27c8d253f33f8d3b0f365f2
+F:V1,1,1,11:V1.1.1.11/Cosmo_firmware-stem_ospi2_1_1_1_11.bin:1093126:b306eaea2d59e83f7bfe9ce4787b4310:V1.1.1.11/Cosmo_resource-stem_resource_1_1_1_11.bin:15309820:8d242ee08b3b7d2379f3a58a3de83ea9
+F:V1,1,1,12:V1.1.1.12/Cosmo_firmware-stem_ospi2_1_1_1_12.bin:1103990:06b1a90e64088b0da0d11098665377e0:V1.1.1.12/Cosmo_resource-stem_resource_1_1_1_12.bin:15639712:a2419ae4852df76de0f8eb69a9c3013e
+F:V1,1,1,13:V1.1.1.13/Cosmo_firmware-stem_ospi2_1_1_1_13.bin:1190497:b0fcb1c01cd836f00c771041b9773317:V1.1.1.13/Cosmo_resource-stem_resource_1_1_1_13.bin:15639712:fcf613f26f06870e7da3bb836c7ede82
+F:V1,1,1,14:V1.1.1.14/Cosmo_firmware-stem_ospi2_1_1_1_14.bin:1190692:10489960dde60a7f32138044461c9d41:V1.1.1.14/Cosmo_resource-stem_resource_1_1_1_14.bin:15639712:9d68a1261b824ef7021c31df0d2745c4
+
+
+#dummy versions
+#F:V1,1,2,0:fw-1120/flash-int20.bin:1527373:912b2f4d653297b385c59e8da07a5704:fw-1120/flash-ext20.bin:2751072:497c8db90947283202582de03f2169b6
+#F:V1,1,2,1:fw-1121/flash-int21.bin:1527373:912b2f4d653297b385c59e8da07a5704:fw-1121/flash-ext21.bin:2751072:497c8db90947283202582de03f2169b6
+
+
+#A lines used to match Android versions with latest flash version
+#comments
+#A:android firmware version:allowedstversion:allowedstversion:allowedstversion....
+
+#REAL DATA - first release of MTK firmware
+A:Cosmo-9.0-Planet-09262019-V11:V1,1,1,9:V1,1,1,10
+A:Cosmo-9.0-Planet-10102019-V12:V1,1,1,9:V1,1,1,10:V1,1,1,11:V1,1,1,12
+A:Cosmo-9.0-Planet-10172019-V13:V1,1,1,9:V1,1,1,10:V1,1,1,11:V1,1,1,12
+A:Cosmo-9.0-Planet-10292019-V15:V1,1,1,9:V1,1,1,10:V1,1,1,11:V1,1,1,12
+A:Cosmo-9.0-Planet-12062019-V16:V1,1,1,9:V1,1,1,10:V1,1,1,11:V1,1,1,12:V1,1,1,13
+A:Cosmo-9.0-Planet-01182020-V19:V1,1,1,9:V1,1,1,10:V1,1,1,11:V1,1,1,12:V1,1,1,13
+A:Cosmo-9.0-Planet-03262020-V20:V1,1,1,9:V1,1,1,10:V1,1,1,11:V1,1,1,12:V1,1,1,13
+A:Cosmo-9.0-Planet-03282020-V21:V1,1,1,9:V1,1,1,10:V1,1,1,11:V1,1,1,12:V1,1,1,13
+A:Cosmo-9.0-Planet-06172020-V22:V1,1,1,14
+A:Cosmo-9.0-Planet-07062020-V23:V1,1,1,14
+
+#test versions
+A:Cosmo-9.0-Planet-04262020-V22:V1,1,1,14
+A:Cosmo-9.0-Planet-11112019-V16:V1,1,1,9:V1,1,1,10:V1,1,1,11:V1,1,1,12
+A:Cosmo-9.0-Planet-09242019-V11:V1,1,1,0:V1,1,1,1:V1,1,1,2:V1,1,1,3:V1,1,1,4:V1,1,1,5:V1,1,1,9:V1,1,1,10
+A:Cosmo-9.0-Planet-09032019-V9:V1,1,1,0:V1,1,1,1:V1,1,1,2:V1,1,1,3:V1,1,1,4:V1,1,1,5:V1,1,1,6
+A:Cosmo-9.0-Planet-07272019-V4:V1,1,1,0:V1,1,1,1:V1,1,1,2:V1,1,1,3:V1,1,1,4:V1,1,1,5
+A:Cosmo-Android-9fw2:V1,1,1,1:V1,1,1,2
+A:Cosmo-Android-9fw23:V1,1,2,0
+A:Cosmo-Android-9fw24:V1,1,2,1
+
+#end
+E:
+

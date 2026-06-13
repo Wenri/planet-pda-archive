@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.loyaltyfragment.view.PointsBalanceActionView android:gravity="center_vertical" android:orientation="horizontal" android:focusable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <com.caverock.androidsvg.SVGImageView android:layout_width="@dimen/loyalty_points_balance_action_view_icon_size" android:layout_height="@dimen/loyalty_points_balance_action_view_icon_size" android:layout_marginLeft="0.0dip" android:layout_marginRight="@dimen/loyalty_points_balance_action_view_icon_end_margin" android:scaleType="fitXY" android:contentDescription="@null" android:layout_marginStart="0.0dip" android:layout_marginEnd="@dimen/loyalty_points_balance_action_view_icon_end_margin" finsky:svg="@raw/ic_membership_logo_24dp" />
+    <com.google.android.finsky.loyaltyfragment.view.PointsBalanceTextView android:id="@id/points_text" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/LoyaltySubtitle1" />
+</com.google.android.finsky.loyaltyfragment.view.PointsBalanceActionView>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.frameworkviews.MaxWidthFrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:minWidth="@dimen/inline_app_dialog_fullscreen_minwidth"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.google.android.finsky.frameworkviews.ScrollLockingFrameLayout android:id="@id/recycler_view_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.google.android.finsky.recyclerview.PlayRecyclerView android:id="@id/inline_details_modules_recycler_view" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </com.google.android.finsky.frameworkviews.ScrollLockingFrameLayout>
+        <include layout="@layout/inline_details_sticky_footer2" />
+    </LinearLayout>
+</com.google.android.finsky.frameworkviews.MaxWidthFrameLayout>

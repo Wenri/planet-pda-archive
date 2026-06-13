@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.title.view.ActionStatusView android:orientation="vertical" android:focusable="true" android:focusableInTouchMode="true" android:clipToPadding="false" android:descendantFocusability="afterDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.frameworkviews.DecoratedTextView android:textColor="?gray_900" android:id="@id/status_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/small_typography_padding" style="?textAppearanceSubtitle2Medium" />
+    <com.google.android.finsky.frameworkviews.DecoratedTextView android:textColor="?gray_700" android:id="@id/optional_status_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/small_typography_padding" style="?textAppearanceCaption" />
+    <com.google.android.finsky.frameworkviews.DecoratedTextView android:textColor="?gray_700" android:id="@id/optional_clickable_status_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/small_typography_padding" style="?textAppearanceCaptionMedium" />
+</com.google.android.finsky.detailsmodules.modules.title.view.ActionStatusView>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:tint="@color/button_icons_tint" android:height="44.0dip" android:width="44.0dip" android:viewportWidth="44.0" android:viewportHeight="44.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#ff8a8e93" android:pathData="M13.8636,28L31.1364,28A0.8636,0.8636 0,0 1,32 28.8636L32,28.8636A0.8636,0.8636 0,0 1,31.1364 29.7273L13.8636,29.7273A0.8636,0.8636 0,0 1,13 28.8636L13,28.8636A0.8636,0.8636 0,0 1,13.8636 28z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="nonZero" />
+    <path android:fillColor="#ff8a8e93" android:pathData="M13.8636,21L31.1364,21A0.8636,0.8636 0,0 1,32 21.8636L32,21.8636A0.8636,0.8636 0,0 1,31.1364 22.7273L13.8636,22.7273A0.8636,0.8636 0,0 1,13 21.8636L13,21.8636A0.8636,0.8636 0,0 1,13.8636 21z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="nonZero" />
+    <path android:fillColor="#ff8a8e93" android:pathData="M13.8636,14L31.1364,14A0.8636,0.8636 0,0 1,32 14.8636L32,14.8636A0.8636,0.8636 0,0 1,31.1364 15.7273L13.8636,15.7273A0.8636,0.8636 0,0 1,13 14.8636L13,14.8636A0.8636,0.8636 0,0 1,13.8636 14z" android:fillType="nonZero" />
+</vector>

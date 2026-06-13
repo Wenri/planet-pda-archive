@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.reviews.view.ReviewAcquisitionModuleView android:orientation="vertical" android:id="@id/review_acquisition_module" android:background="@color/play_white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/review_acquisition_title_section" android:paddingTop="@dimen/d30_module_layout_vertical_padding" android:paddingBottom="@dimen/d30_module_layout_vertical_padding" android:layout_width="fill_parent" android:layout_height="@dimen/review_acquisition_title_wrapper_height">
+            <TextView android:textSize="@dimen/review_acquisition_title_text_size" android:id="@id/review_acquisition_title" android:height="@dimen/review_acquisition_title_height" style="@style/D30ModuleTitle" />
+            <TextView android:textSize="@dimen/review_acquisition_subtitle_text_size" android:id="@id/review_acquisition_subtitle" android:height="@dimen/review_acquisition_subtitle_height" android:textAlignment="viewStart" style="@style/D30ModuleSubtitle" />
+        </LinearLayout>
+        <com.google.android.finsky.uicomponents.clusterheader.view.ClusterHeaderViewStub android:id="@id/cluster_header" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <include android:id="@id/star_rating_bar" layout="@layout/rating_bar_v2" />
+    <TextView android:textSize="@dimen/review_acquisition_write_review_text_size" android:gravity="center" android:layout_gravity="center" android:id="@id/write_review_link" android:layout_width="fill_parent" android:layout_height="@dimen/review_acquisition_write_review_height" style="@style/PlayMediumPlainText" />
+</com.google.android.finsky.detailsmodules.reviews.view.ReviewAcquisitionModuleView>

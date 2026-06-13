@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.toolbar.simpledocumenttoolbar.view.SimpleDocumentToolbar android:layout_gravity="center_vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="@dimen/play_search_toolbar_height" finsky:contentInsetStartWithNavigation="0.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.google.android.play.layout.PlayCardThumbnail android:id="@id/li_thumbnail_frame" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="0.0dip" android:layout_marginRight="@dimen/simple_document_toolbar_half_vertical_padding" android:layout_marginStart="0.0dip" android:layout_marginEnd="@dimen/simple_document_toolbar_half_vertical_padding">
+            <com.google.android.finsky.frameworkviews.ThumbnailImageView android:layout_gravity="center_vertical" android:id="@id/li_thumbnail" android:focusable="true" android:layout_width="@dimen/simple_document_toolbar_icon_width" android:layout_height="@dimen/simple_document_toolbar_icon_height" android:scaleType="fitCenter" />
+        </com.google.android.play.layout.PlayCardThumbnail>
+        <LinearLayout android:gravity="center|left" android:orientation="vertical" android:paddingLeft="@dimen/simple_document_toolbar_half_vertical_padding" android:paddingRight="@dimen/simple_document_toolbar_half_vertical_padding" android:layout_width="wrap_content" android:layout_height="fill_parent" android:paddingStart="@dimen/simple_document_toolbar_half_vertical_padding" android:paddingEnd="@dimen/simple_document_toolbar_half_vertical_padding">
+            <LinearLayout android:gravity="center|left|top" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.google.android.play.layout.PlayTextView android:ellipsize="end" android:gravity="left" android:id="@id/title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" style="?textAppearanceSubhead1" />
+                <com.google.android.play.layout.StarRatingBar android:id="@id/li_rating" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/simple_document_toolbar_half_vertical_padding" android:layout_marginRight="0.0dip" android:layout_marginStart="@dimen/simple_document_toolbar_half_vertical_padding" android:layout_marginEnd="0.0dip" finsky:compact_mode="true" finsky:text_size="14.0sp" style="@style/PlayRatingBarMini" />
+            </LinearLayout>
+            <com.google.android.play.layout.PlayTextView android:ellipsize="end" android:gravity="left" android:id="@id/subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" style="?textAppearanceCaption" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.finsky.toolbar.simpledocumenttoolbar.view.SimpleDocumentToolbar>

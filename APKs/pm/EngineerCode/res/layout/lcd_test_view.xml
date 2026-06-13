@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout style="@style/info_relative_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/fullscreen_linelayout" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <include android:id="@id/fullscreen_linelayout_button" layout="@layout/normal_bottom_bar" />
+</RelativeLayout>

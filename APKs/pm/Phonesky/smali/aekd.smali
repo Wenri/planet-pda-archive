@@ -1,0 +1,12 @@
+.class public interface abstract Laekd;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lj$/util/Collection;
+.implements Ljava/util/Collection;
+
+
+# virtual methods
+.method public abstract a()Ljava/util/Set;
+.end method

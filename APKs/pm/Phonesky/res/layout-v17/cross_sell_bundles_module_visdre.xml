@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.crosssellbundles.view.CrossSellBundlesModuleView android:orientation="vertical" android:background="@color/play_white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.detailsmodules.modules.crosssellbundles.view.BundleItemListView android:orientation="vertical" android:id="@id/crosssell_bundle_item_list" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.google.android.play.layout.PlayTextView android:textColor="?gray_900" android:id="@id/cross_sell_bundle_item_list_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/cross_sell_bundle_buy_button" android:layout_alignParentLeft="true" android:textAlignment="textStart" android:layout_toStartOf="@id/cross_sell_bundle_buy_button" android:layout_alignParentStart="true" style="?textAppearanceHeadline6Medium" />
+            <com.google.android.play.layout.PlayTextView android:textColor="?gray_700" android:id="@id/cross_sell_bundle_item_list_subtitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/cross_sell_bundle_buy_button" android:layout_below="@id/cross_sell_bundle_item_list_title" android:layout_alignParentLeft="true" android:textAlignment="textStart" android:layout_toStartOf="@id/cross_sell_bundle_buy_button" android:layout_alignParentStart="true" style="?textAppearanceCaption" />
+            <com.google.android.finsky.uicomponents.button.view.SmallButtonViewStub android:id="@id/cross_sell_bundle_buy_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <android.support.v7.widget.RecyclerView android:id="@id/cross_sell_bundles_card_cluster" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_weight="1.0" />
+    </com.google.android.finsky.detailsmodules.modules.crosssellbundles.view.BundleItemListView>
+</com.google.android.finsky.detailsmodules.modules.crosssellbundles.view.CrossSellBundlesModuleView>

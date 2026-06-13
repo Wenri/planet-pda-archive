@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.crosssellbundles.view.BundleItemView android:gravity="right" android:orientation="vertical" android:id="@id/cross_sell_bundle_item_view" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.frameworkviews.ThumbnailImageView android:id="@id/cross_sell_bundle_item_thumbnail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" />
+    <TextView android:textColor="?gray_900" android:ellipsize="marquee" android:gravity="center" android:id="@id/cross_sell_bundle_item_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:lineSpacingMultiplier="1.2" style="?textAppearanceCaption"
+      xmlns:android="http://schemas.android.com/apk/res/android" />
+</com.google.android.finsky.detailsmodules.modules.crosssellbundles.view.BundleItemView>

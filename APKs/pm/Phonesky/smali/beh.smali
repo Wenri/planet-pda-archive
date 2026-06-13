@@ -1,0 +1,23 @@
+.class public final Lbeh;
+.super Lbet;
+.source "SourceFile"
+
+
+# instance fields
+.field public a:Lbdo;
+
+.field public b:Lbdo;
+
+.field public c:Lbdo;
+
+.field public d:Lbdo;
+
+
+# direct methods
+.method protected constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lbet;-><init>()V
+
+    return-void
+.end method

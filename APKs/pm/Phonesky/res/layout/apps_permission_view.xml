@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.permissionui.AppPermissionView android:id="@id/app_permission_view" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.frameworkviews.ObservableScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/footer_layout">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:id="@id/header_text" style="@style/PermissionHeader" />
+            <com.google.android.finsky.permissionui.AppSecurityPermissions android:orientation="vertical" android:id="@id/app_permissions" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/PermissionsContainer" />
+        </LinearLayout>
+    </com.google.android.finsky.frameworkviews.ObservableScrollView>
+    <LinearLayout android:orientation="vertical" android:id="@id/footer_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <View android:background="@color/play_translucent_separator_line" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <TextView android:id="@id/footer_text" style="@style/PermissionFooter" />
+        <TextView android:id="@id/learn_more_button" android:text="@string/learn_more" style="@style/PermissionLearnMore" />
+    </LinearLayout>
+</com.google.android.finsky.permissionui.AppPermissionView>

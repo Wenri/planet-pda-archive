@@ -1,0 +1,6 @@
+debloat.import=1
+DuraSpeed^=/system/priv-app/DuraSpeed
+EngineerCode^=/system/priv-app/EngineerCode
+Fota^=/system/priv-app/Fota
+Baidu_Location^=/system/priv-app/Baidu_Location
+PrivacyProtectionLock^=/system/priv-app/PrivacyProtectionLock

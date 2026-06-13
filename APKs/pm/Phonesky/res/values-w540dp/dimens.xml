@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="details_horizontal_button_spacing">10.0dip</dimen>
+    <dimen name="details_new_content_margin">16.0dip</dimen>
+    <dimen name="device_promotion_header_top_margin">-30.0dip</dimen>
+    <dimen name="device_promotion_phone_page_margin">48.0dip</dimen>
+    <dimen name="dynamic_dialog_default_max_width">480.0dip</dimen>
+    <dimen name="finsky_scrolling_tab_xpadding">20.0dip</dimen>
+    <dimen name="jpkr_highlights_banner_title_bottom_margin">12.0dip</dimen>
+    <dimen name="jpkr_recommended_categories_item_bottom_padding">4.0dip</dimen>
+    <dimen name="jpkr_recommended_categories_item_top_padding">12.0dip</dimen>
+    <dimen name="loyalty_signup_interstitial_image_margin">40.0dip</dimen>
+    <dimen name="mw_play_column_min_size">180.0dip</dimen>
+    <dimen name="promotion_campaign_step_image_height">196.0dip</dimen>
+    <dimen name="unauth_home_google_play_margin_top">23.0dip</dimen>
+    <dimen name="unauth_home_sign_in_button_margin_top">22.0dip</dimen>
+    <dimen name="unauth_home_sign_in_message_margin_top">27.0dip</dimen>
+</resources>

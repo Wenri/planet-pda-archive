@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.walletwellbeing.view.WalletWellbeingClusterView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/user_spend_title" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="14.0dip" style="@style/WalletWellbeingTotalSpentHeader" />
+    <LinearLayout android:layout_gravity="left" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="false">
+        <TextView android:gravity="top" android:id="@id/user_spend_currency_symbol" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no" style="@style/WalletWellbeingTotalSpentAmountCurrencySymbol" />
+        <TextView android:id="@id/user_spend_amount" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" style="@style/WalletWellbeingTotalSpentAmount" />
+    </LinearLayout>
+    <TextView android:id="@id/user_budget_description" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" style="@style/WalletWellbeingBudgetDetailsText" />
+    <ProgressBar android:id="@id/user_budget_progress_bar" android:layout_width="fill_parent" android:layout_height="10.0dip" android:layout_marginTop="16.0dip" android:progressDrawable="@drawable/wallet_wellbeing_budget_progress_bar" android:progressBackgroundTint="@color/google_grey100" style="?android:progressBarStyleHorizontal" />
+    <android.support.constraint.ConstraintLayout android:layout_gravity="center_vertical" android:id="@id/user_budget_progress_details_constraint_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="-11.0dip">
+        <android.support.constraint.Guideline android:orientation="vertical" android:id="@id/user_budget_progress_details_constraint_guideline" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <LinearLayout android:orientation="vertical" android:id="@id/user_budget_progress_details_container" android:layout_width="wrap_content" android:layout_height="wrap_content"
+          xmlns:android="http://schemas.android.com/apk/res/android">
+            <View android:id="@id/user_budget_progress_dot" android:background="@drawable/wallet_wellbeing_budget_dot" android:layout_width="@dimen/budget_dot_diameter" android:layout_height="@dimen/budget_dot_diameter" />
+            <TextView android:id="@id/user_budget_amount" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" style="@style/WalletWellbeingBudgetAmountText" />
+        </LinearLayout>
+    </android.support.constraint.ConstraintLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginStart="-8.0dip"
+      xmlns:android="http://schemas.android.com/apk/res/android">
+        <com.google.android.finsky.frameworkviews.PlayActionButtonV2 android:id="@id/spend_dashboard_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="8.0dip" style="@style/WalletWellbeingActionButton" />
+        <com.google.android.finsky.frameworkviews.PlayActionButtonV2 android:id="@id/update_budget_button" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/WalletWellbeingActionButton" />
+    </LinearLayout>
+</com.google.android.finsky.stream.controllers.walletwellbeing.view.WalletWellbeingClusterView>

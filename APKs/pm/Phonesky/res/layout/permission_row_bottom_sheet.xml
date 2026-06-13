@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/permission_row" android:background="@drawable/focus_overlay" android:paddingTop="14.0dip" android:paddingBottom="14.0dip" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="48.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/bucket_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="@color/bottom_sheet_icon_color" />
+        <TextView android:textColor="@color/play_primary_text" android:id="@id/header" android:paddingTop="1.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:lineSpacingExtra="0.0sp" style="@style/BottomSheet_SecondaryText" />
+        <ImageView android:id="@id/expander_icon" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/ic_menu_expander_minimized_light" android:tint="@color/bottom_sheet_icon_color" android:contentDescription="@string/content_description_toggle_expand" />
+    </LinearLayout>
+    <TextView android:id="@id/content" android:paddingTop="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lineSpacingExtra="1.0sp" style="@style/BottomSheet_TertiaryText" />
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.ecchoice.view.EcChoicePageView android:id="@id/ec_choice_fragment" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <android.support.v7.widget.Toolbar android:windowBackground="@android:color/transparent" android:windowIsTranslucent="true" android:id="@id/transparent_toolbar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:alpha="0.0" />
+    <com.google.android.finsky.recyclerview.PlayRecyclerView android:id="@id/recycler_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    <include android:id="@id/loading_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/loading_spinner" />
+    <include android:id="@id/instructions_web_view" android:visibility="gone" layout="@layout/ec_choice_instruction_web_view" />
+    <com.google.android.finsky.frameworkviews.PlayActionButtonV2 android:gravity="center" android:layout_gravity="bottom" android:id="@id/ec_choice_bottom_nav_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="8.0dip" android:textAlignment="center" style="?buttonBarPositiveButtonStyle" />
+</com.google.android.finsky.ecchoice.view.EcChoicePageView>

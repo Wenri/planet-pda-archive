@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.warningmessage.view.LegacyWarningMessageModuleView android:orientation="horizontal" android:id="@id/warning_message_module" android:paddingLeft="@dimen/details_new_content_margin" android:paddingTop="@dimen/details_warning_vertical_padding" android:paddingRight="@dimen/details_new_content_margin" android:paddingBottom="@dimen/details_warning_vertical_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/details_special_row_min_height" android:importantForAccessibility="yes"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/warning_message_module_view" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.google.android.play.image.FifeImageView android:layout_gravity="center_vertical" android:id="@id/warning_message_icon" android:layout_width="@dimen/details_warning_icon_size" android:layout_height="@dimen/details_warning_icon_size" android:contentDescription="@null" />
+        <TextView android:layout_gravity="center_vertical" android:id="@id/warning_message" android:layout_marginLeft="@dimen/details_new_content_margin" android:layout_marginRight="@dimen/details_new_content_margin" style="@style/WarningMessageText" />
+    </LinearLayout>
+    <include android:id="@id/p3_promotion_message_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/promotion_warning_message" />
+</com.google.android.finsky.detailsmodules.modules.warningmessage.view.LegacyWarningMessageModuleView>

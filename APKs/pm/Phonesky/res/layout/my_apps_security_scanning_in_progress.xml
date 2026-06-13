@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.myappssecurity.view.MyAppsSecurityScanningInProgressView android:paddingLeft="@dimen/myapps_assist_padding" android:paddingRight="@dimen/myapps_security_refresh_xmargin" android:minHeight="@dimen/myapps_security_min_height" style="@style/PlayProtectAssistCard"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="?gray_900" android:ellipsize="end" android:layout_gravity="center|left" android:id="@id/security_scanning_in_progress" android:paddingLeft="0.0dip" android:paddingTop="@dimen/myapps_assist_padding" android:paddingRight="@dimen/myapps_assist_padding" android:paddingBottom="@dimen/myapps_assist_padding" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/myapps_security_scanning" android:singleLine="true" android:includeFontPadding="false" android:layout_weight="1.0" style="?textAppearanceSubtitle2" />
+    <ProgressBar android:layout_gravity="center|right" android:id="@id/loading_spinner" android:padding="@dimen/myapps_security_refresh_padding" android:visibility="visible" android:layout_width="@dimen/myapps_security_refresh_size" android:layout_height="@dimen/myapps_security_refresh_size" />
+</com.google.android.finsky.stream.myappssecurity.view.MyAppsSecurityScanningInProgressView>

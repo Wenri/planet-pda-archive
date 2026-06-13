@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/fullBtn" style="@style/SettingsRow">
+        <TextView android:textAppearance="@style/SettingsRowTitle" android:id="@id/fullTitleTv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/full_tunnel" />
+        <TextView android:textAppearance="@style/SettingsRowDescription" android:textColor="@color/text_dimmed" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/full_tunnel_desc" android:layout_below="@id/fullTitleTv" android:layout_toStartOf="@id/fullRadio" />
+        <androidx.appcompat.widget.AppCompatRadioButton android:id="@id/fullRadio" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:buttonTint="@color/accent" />
+    </RelativeLayout>
+    <View style="@style/Separator" />
+    <RelativeLayout android:id="@id/splitBtn" style="@style/SettingsRow">
+        <TextView android:textAppearance="@style/SettingsRowTitle" android:id="@id/splitTitleTv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/split_tunnel" />
+        <TextView android:textAppearance="@style/SettingsRowDescription" android:textColor="@color/text_dimmed" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/split_tunnel_desc" android:layout_below="@id/splitTitleTv" android:layout_toStartOf="@id/splitRadio" />
+        <androidx.appcompat.widget.AppCompatRadioButton android:id="@id/splitRadio" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:buttonTint="@color/accent" />
+    </RelativeLayout>
+    <View style="@style/Separator" />
+</LinearLayout>

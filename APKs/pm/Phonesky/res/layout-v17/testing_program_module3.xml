@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.testingprogram.view.TestingProgramModuleView3 android:orientation="vertical" android:id="@id/testing_program_card" android:background="@color/play_white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/top_divider" layout="@layout/play_card_separator" />
+    <com.google.android.play.layout.PlayTextView android:id="@id/opt_in_header" android:paddingTop="@dimen/d30_module_layout_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" style="@style/D30ModuleTitle" />
+    <com.google.android.finsky.uicomponents.clusterheader.view.ClusterHeaderViewStub android:id="@id/cluster_header" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/cta_container" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_weight="1.0">
+            <com.google.android.play.layout.PlayTextView android:textColor="?gray_700" android:id="@id/opt_in_body" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:textAlignment="viewStart" style="?textAppearanceBody2" />
+            <com.google.android.finsky.uicomponents.button.view.LinkButtonViewStub android:id="@id/learn_more_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/medium_padding" android:layout_marginTop="@dimen/d30_text_button_vertical_margin" android:layout_marginRight="0.0dip" android:layout_marginBottom="@dimen/d30_text_button_vertical_margin" android:layout_toRightOf="@id/opt_in_button" android:layout_below="@id/opt_in_body" android:layout_marginStart="@dimen/medium_padding" android:layout_marginEnd="0.0dip" android:layout_toEndOf="@id/opt_in_button" />
+            <com.google.android.finsky.uicomponents.button.view.LinkButtonViewStub android:id="@id/opt_in_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/d30_text_button_vertical_margin" android:layout_marginBottom="@dimen/d30_text_button_vertical_margin" android:layout_below="@id/opt_in_body" android:layout_alignParentLeft="true" android:layout_alignParentStart="true" />
+        </RelativeLayout>
+        <com.google.android.play.image.FifeImageView android:id="@id/testing_program_image" android:layout_width="@dimen/d30_testing_program_icon_width" android:layout_height="@dimen/d30_testing_program_icon_height" android:layout_marginTop="8.0dip" android:layout_marginBottom="@dimen/d30_module_layout_padding" />
+    </LinearLayout>
+    <include android:id="@id/bottom_divider" layout="@layout/play_card_separator" />
+</com.google.android.finsky.detailsmodules.modules.testingprogram.view.TestingProgramModuleView3>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="finsky_scrolling_tab_xpadding">24.0dip</dimen>
+    <dimen name="flat_ad_label_horizontal_padding">4.0dip</dimen>
+    <dimen name="illustration_assist_card_icon_end_margin">40.0dip</dimen>
+    <dimen name="illustration_assist_card_icon_size">96.0dip</dimen>
+    <dimen name="illustration_assist_card_icon_start_margin">40.0dip</dimen>
+    <dimen name="myapps_assist_padding">14.0dip</dimen>
+    <dimen name="myapps_list_view_header_padding">24.0dip</dimen>
+    <dimen name="play_card_myapps_cluster_padding_top">12.0dip</dimen>
+    <dimen name="play_card_myapps_thumbnail_size_deprecated">40.0sp</dimen>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:layout="@layout/settings_preference_category_with_divider" android:title="@string/settings_notifications_device_header" android:key="category-device">
+        <SwitchPreference android:title="@string/auto_update_available_notification2" android:key="update-notifications" android:summary="@string/auto_update_available_notification_summary2" />
+        <SwitchPreference android:title="@string/auto_update_completion_notification2" android:key="update-completion-notifications" android:summary="@string/auto_update_completion_notification_summary2" />
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.inappproducts.view.InAppProductsModuleView android:orientation="vertical" android:background="@color/play_white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/module_header" android:paddingTop="@dimen/d30_module_layout_vertical_padding" android:paddingBottom="@dimen/d30_module_layout_vertical_padding" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="@drawable/focus_overlay">
+        <LinearLayout android:layout_gravity="left" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.google.android.finsky.frameworkviews.DecoratedTextView android:id="@id/module_title" style="@style/D30ModuleTitle" />
+            <com.google.android.finsky.frameworkviews.DecoratedTextView android:id="@id/module_subtitle" style="@style/D30ModuleSubtitle" />
+        </LinearLayout>
+        <com.caverock.androidsvg.SVGImageView android:layout_gravity="center|right" android:id="@id/expand_button" android:layout_width="@dimen/d30_expand_collapse_icon_size" android:layout_height="@dimen/d30_expand_collapse_icon_size" android:layout_marginLeft="@dimen/details_module_small_padding" android:layout_marginRight="0.0dip" android:scaleType="fitXY" android:layout_marginStart="@dimen/details_module_small_padding" android:layout_marginEnd="0.0dip" finsky:svg="@raw/ic_keyboard_arrow_down_grey600_24dp" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/products_container" android:paddingBottom="@dimen/details_module_medium_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/details_general_padding_no_divider" android:layout_marginRight="@dimen/details_general_padding_no_divider" android:layout_marginStart="@dimen/details_general_padding_no_divider" android:layout_marginEnd="@dimen/details_general_padding_no_divider">
+        <HorizontalScrollView android:id="@id/scroll_container" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fillViewport="true">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/cards_container" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </HorizontalScrollView>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/non_scroll_container" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</com.google.android.finsky.detailsmodules.modules.inappproducts.view.InAppProductsModuleView>

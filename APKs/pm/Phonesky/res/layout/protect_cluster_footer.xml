@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.protect.view.ProtectClusterFooterView android:id="@id/protect_cluster_footer" android:paddingBottom="@dimen/protect_card_default_margin" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/protect_cluster_footer_confirm_button" android:layout_width="wrap_content" android:layout_height="48.0dip" style="@style/ProtectActionButton" />
+    <TextView android:id="@id/protect_cluster_footer_dismiss_button" android:layout_width="wrap_content" android:layout_height="48.0dip" style="@style/ProtectActionButton" />
+</com.google.android.finsky.protect.view.ProtectClusterFooterView>

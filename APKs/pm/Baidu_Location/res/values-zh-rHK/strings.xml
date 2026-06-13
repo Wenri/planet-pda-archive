@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">瀏覽主頁</string>
+    <string name="abc_action_bar_home_description_format">%1$s：%2$s</string>
+    <string name="abc_action_bar_home_subtitle_description_format">%1$s (%2$s)：%3$s</string>
+    <string name="abc_action_bar_up_description">向上瀏覽</string>
+    <string name="abc_action_menu_overflow_description">更多選項</string>
+    <string name="abc_action_mode_done">完成</string>
+    <string name="abc_activity_chooser_view_see_all">顯示全部</string>
+    <string name="abc_activitychooserview_choose_application">選擇應用程式</string>
+    <string name="abc_capital_off">關閉</string>
+    <string name="abc_capital_on">開啟</string>
+    <string name="abc_search_hint">搜尋…</string>
+    <string name="abc_searchview_description_clear">清除查詢</string>
+    <string name="abc_searchview_description_query">搜尋查詢</string>
+    <string name="abc_searchview_description_search">搜尋</string>
+    <string name="abc_searchview_description_submit">提交查詢</string>
+    <string name="abc_searchview_description_voice">語音搜尋</string>
+    <string name="abc_shareactionprovider_share_with">分享對象</string>
+    <string name="abc_shareactionprovider_share_with_application">與「%s」分享</string>
+    <string name="abc_toolbar_collapse_description">收合</string>
+    <string name="search_menu_title">搜尋</string>
+    <string name="status_bar_notification_info_overflow">999 +</string>
+    <string name="agree">同意</string>
+    <string name="always_wifi_scan_tip_content">即使在WLAN關閉時，也允許網絡定位服務和應用程序掃描WLAN</string>
+    <string name="always_wifi_scan_tip_four">啟用總是允許掃描以掃描附近 WLAN，即使 WLAN 關閉時。</string>
+    <string name="always_wifi_scan_tip_tittle">總是允許掃描</string>
+    <string name="app_label">網絡位置</string>
+    <string name="app_name">NetworkLocation</string>
+    <string name="close_agree">確定</string>
+    <string name="close_disagree">取消</string>
+    <string name="disagree">不同意</string>
+    <string name="location_close_warning_message">關閉網絡定位服務部分應用將無法定位。</string>
+    <string name="location_first_warning_message">爲了給您帶來更好的用戶體驗，系統會開啓網絡定位服務。</string>
+    <string name="location_warning_message">"打開百度網絡定位服務功能後，您將允許百度的網絡定位服務收集匿名地點數據。系統可能會將部分數據加密存儲在您的設備上，未經您的同意，不會發送給百度。當加密收集數據時將會産生數據流量費用。加密收集的數據將用于反饋位置信息以及提高定位性能和精確度，我們承諾不會將收集的數據提供給第三方或用于提供服務之外的其他目的。收集的數據包括： 
+- 所要測量的周邊WLAN AP的ID、信號強度信息 
+- 所要測量的周邊基站的ID、信號強度信息（GSM網的情況） 
+- 所要測量的周邊基站的ID、信號強度信息（CDMA 網的情況）。"</string>
+    <string name="location_warning_message1">打開百度網絡定位服務功能後，您將允許百度的網絡定位服務收集匿名地點數據。系統可能會將部分數據加密存儲在您的設備上，未經您的同意，不會發送給百度。</string>
+    <string name="location_warning_message2">當加密收集數據時將會産生數據流量費用。加密收集的數據將用于反饋位置信息以及提高定位性能和精確度，我們承諾不會將收集的數據提供給第三方或用于提供服務之外的其他目的。收集的數據包括：</string>
+    <string name="location_warning_message3">所要測量的周邊WLAN AP的ID、信號強度信息</string>
+    <string name="location_warning_message4">所要測量的周邊基站的ID、信號強度信息（GSM網的情況和CDMA 網的情況）</string>
+    <string name="location_warning_message5">-</string>
+    <string name="location_warning_message_mtk">"打開百度網絡定位服務功能後，您將允許百度的網絡定位服務收集匿名地點數據。系統可能會將部分數據加密存儲在您的設備上，未經您的同意，不會發送給百度。當加密收集數據時將會産生數據流量費用。加密收集的數據將用于反饋位置信息以及提高定位性能和精確度，我們承諾不會將收集的數據提供給第三方或用于提供服務之外的其他目的。收集的數據包括： 
+- 所要測量的周邊WLAN AP的ID、信號強度信息 
+- 所要測量的周邊基站的ID、信號強度信息。"</string>
+    <string name="location_warning_message_one">允許開啟「使用 GPS 定位」和/或「NLP 功能」。</string>
+    <string name="location_warning_message_three">請在同意之前，點一下以查看內容</string>
+    <string name="location_warning_message_two">成功安裝及開啟 NLP 功能後，內容供應商將會以匿名形式收集並加密定位資料。此程序可能會產生額外費用。</string>
+    <string name="location_warning_title">位置承諾</string>
+    <string name="location_warning_title_close">位置承諾</string>
+    <string name="location_warning_title_first">位置承諾</string>
+    <string name="never_show_tip">不再顯示</string>
+</resources>

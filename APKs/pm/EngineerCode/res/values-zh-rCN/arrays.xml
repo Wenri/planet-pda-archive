@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calibration_item">
+        <item>请选择</item>
+        <item>误差20%</item>
+        <item>误差30%</item>
+        <item>误差40%</item>
+        <item>清除</item>
+    </string-array>
+</resources>

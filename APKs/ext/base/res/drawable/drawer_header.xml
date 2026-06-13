@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:topLeftRadius="24.0dip" android:topRightRadius="24.0dip" />
+    <solid android:color="@color/bg_drawer" />
+    <stroke android:width="0.5dip" android:color="@color/separator" />
+</shape>

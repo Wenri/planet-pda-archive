@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.uicomponents.clusterheader.view.ClusterHeaderViewOld android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/cluster_header" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:elevation="@dimen/play_card_default_elevation" style="@style/ClusterHeaderContainerOld"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.play.image.FifeImageView android:id="@id/cluster_image" android:visibility="gone" android:layout_width="@dimen/flat_cluster_header_icon_size" android:layout_height="@dimen/flat_cluster_header_icon_size" android:scaleType="fitCenter" android:layout_marginEnd="8.0dip" />
+    <include android:id="@id/li_ad_label_container" layout="@layout/play_card_cluster_ad_container" />
+    <LinearLayout android:orientation="vertical" android:id="@id/cluster_title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:id="@id/header_title_main" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/FlatClusterTitle" />
+        <TextView android:id="@id/header_title_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/FlatClusterSubtitle" />
+        <ViewStub android:id="@id/cluster_title_extra_stub" android:layout_width="0.0dip" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <TextView android:gravity="center_vertical" android:id="@id/button_text" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="@dimen/myapps_cluster_sort_drawable_padding" android:layout_marginStart="16.0dip" style="@style/FlatClusterMore" />
+    <com.google.android.finsky.frameworkviews.PlayActionButtonV2 android:textSize="@dimen/myapps_cluster_title_size" android:id="@id/action_button" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="0.0dip" android:minHeight="@dimen/play_card_myapps_action_button_height_min" android:layout_marginStart="16.0dip" app:action_style="primary" style="@style/BasicActionButton" />
+</com.google.android.finsky.uicomponents.clusterheader.view.ClusterHeaderViewOld>

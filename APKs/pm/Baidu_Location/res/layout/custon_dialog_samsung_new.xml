@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/lucky_title" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_searchbox_search_back" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginTop="10.0dip" android:src="@drawable/common_icon_back_btn_selector" />
+        <TextView android:textSize="17.0sp" android:textColor="#ff212121" android:gravity="center_vertical" android:id="@id/textView1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/location_warning_title" android:layout_alignTop="@id/iv_searchbox_search_back" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <ScrollView android:id="@id/scroll" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/lucky_title">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/container_phone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:id="@id/message" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:textColor="#ff000000" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="10.0dip" android:text="@string/location_warning_message_one" />
+                    <TextView android:textColor="#ff000000" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="10.0dip" android:text="@string/location_warning_message_two" />
+                    <TextView android:textColor="#ff54a8e5" android:id="@id/textView_onClick" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="10.0dip" android:text="@string/location_warning_message_three" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/always_wifi_scan_container" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/message">
+                    <CheckBox android:id="@id/always_scan_checkbox" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:textColor="#ff000000" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/always_wifi_scan_tip_four" />
+                </LinearLayout>
+            </RelativeLayout>
+        </FrameLayout>
+    </ScrollView>
+    <LinearLayout android:gravity="end" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_below="@id/scroll">
+        <Button android:textColor="#ff54a8e5" android:id="@id/bt_disagree" android:background="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/disagree" />
+        <Button android:textColor="#ff54a8e5" android:id="@id/bt_agree" android:background="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/agree" />
+    </LinearLayout>
+</RelativeLayout>

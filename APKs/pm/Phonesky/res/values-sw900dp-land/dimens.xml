@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="default_tab_horizontal_padding">20.0dip</dimen>
+    <item type="dimen" name="floating_highlight_banner_child_width_multiplier">5.0</item>
+    <dimen name="width_for_fixed_width_pages">808.0dip</dimen>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <com.google.android.finsky.frameworkviews.DecoratedTextView android:textColor="?gray_700" android:ellipsize="marquee" android:id="@id/li_category" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:drawablePadding="4.0dip" style="?textAppearanceCaption" />
+    <ImageView android:id="@id/li_prereg_rewards_gift_box" android:visibility="gone" style="@style/PreregRewardsGiftBox" />
+    <com.google.android.finsky.playcard.Tooltip android:id="@id/tooltip" android:background="@drawable/play_highlight_overlay_action_button" android:paddingLeft="@dimen/tooltip_padding_horizontal" android:paddingRight="@dimen/tooltip_padding_horizontal" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/preregistration_rewards_tooltip_description" android:paddingStart="@dimen/tooltip_padding_horizontal" android:paddingEnd="@dimen/tooltip_padding_horizontal" finsky:duration="@integer/tooltip_duration" finsky:playCardBackgroundColor="@color/preregistrable_games_rewards_tooltip_color" finsky:playCardBubbleGravity="end" finsky:playCardBubbleOffset="0.0dip" finsky:playCardBubbleSize="@dimen/tooltip_bubble_size" finsky:playCardClipToOutline="false" finsky:playCardCornerRadius="@dimen/play_card_default_radius" finsky:playCardElevation="@dimen/tooltip_elevation" finsky:playCardInset="@dimen/play_card_default_inset">
+        <TextView android:textColor="@color/play_white" android:layout_gravity="center_vertical" android:id="@id/tooltip_text" android:paddingTop="@dimen/tooltip_padding_vertical" android:paddingBottom="@dimen/tooltip_padding_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?textAppearanceBody2" />
+        <include layout="@layout/tooltip_close_button" />
+    </com.google.android.finsky.playcard.Tooltip>
+</merge>

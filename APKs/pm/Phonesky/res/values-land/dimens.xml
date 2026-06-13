@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="abc_action_bar_default_height_material">48.0dip</dimen>
+    <dimen name="abc_text_size_subtitle_material_toolbar">12.0dip</dimen>
+    <dimen name="abc_text_size_title_material_toolbar">14.0dip</dimen>
+    <dimen name="blurb_side_padding">10.0dip</dimen>
+    <dimen name="container_minus_blurb_side_padding">38.0dip</dimen>
+    <dimen name="container_padding">48.0dip</dimen>
+    <dimen name="details_content_margin">16.0dip</dimen>
+    <dimen name="details_title_cover_padding">12.0dip</dimen>
+    <dimen name="dev_triggered_update_confirmation_fragment_content_margin">24.0dip</dimen>
+    <dimen name="ec_choice_card_margin">8.0dip</dimen>
+    <dimen name="ec_choice_header_margin">24.0dip</dimen>
+    <dimen name="ec_choice_web_view_margin">8.0dip</dimen>
+    <dimen name="empty_page_view_width">400.0dip</dimen>
+    <dimen name="finsky_fixed_tab_xpadding">24.0dip</dimen>
+    <dimen name="flat_card_listing_cta_bottom_margin">12.0dip</dimen>
+    <dimen name="flat_cluster_edge_margin">12.0dip</dimen>
+    <dimen name="flat_featured_card_thumbnail_margin">16.0dip</dimen>
+    <dimen name="flat_featured_card_thumbnail_size">56.0dip</dimen>
+    <dimen name="flat_grid_horizontal_margin">-4.0dip</dimen>
+    <dimen name="flat_top_charts_header_edge_padding">12.0dip</dimen>
+    <item type="dimen" name="floating_highlight_banner_single_banner_image_scale_factor">1.3</item>
+    <dimen name="floating_highlight_banner_title_button_vpadding">28.0dip</dimen>
+    <dimen name="floating_highlight_banner_title_subtitle_vpadding">34.0dip</dimen>
+    <dimen name="inline_app_dialog_fullscreen_loading_height">250.0dip</dimen>
+    <dimen name="inline_app_dialog_fullscreen_loading_width">300.0dip</dimen>
+    <dimen name="inline_app_dialog_fullscreen_minwidth">420.0dip</dimen>
+    <dimen name="inline_details_cross_sell_placeholder_height">208.0dip</dimen>
+    <dimen name="inline_details_fixed_width">480.0dip</dimen>
+    <dimen name="inline_details_footer_logo_height">38.0dip</dimen>
+    <dimen name="inline_details_footer_text_ypadding_d30">10.0dip</dimen>
+    <dimen name="inline_details_footer_ypadding">0.0dip</dimen>
+    <dimen name="inline_details_screenshots_module_height">140.0dip</dimen>
+    <dimen name="inline_details_title_bottom_margin">0.0dip</dimen>
+    <dimen name="interstitial_dialog_vertical_margin">24.0dip</dimen>
+    <dimen name="interstitial_text_horizontal_margin">40.0dip</dimen>
+    <dimen name="jpkr_editorial_header_text_panel_min_height">64.0dip</dimen>
+    <dimen name="listing_row_extra_margin">16.0dip</dimen>
+    <dimen name="loyalty_signup_post_success_text_container_horizontal_margin">48.0dip</dimen>
+    <dimen name="loyalty_signup_post_success_text_container_top_margin">40.0dip</dimen>
+    <item type="dimen" name="mini_categories_base_width_multiplier">0.62</item>
+    <dimen name="mini_categories_card_horizontal_padding">8.0dip</dimen>
+    <dimen name="mini_categories_card_width">74.0dip</dimen>
+    <dimen name="myapps_empty_library_image_size">168.0dip</dimen>
+    <dimen name="myapps_empty_library_xpadding">72.0dip</dimen>
+    <dimen name="play_collection_max_width">1120.0dip</dimen>
+    <dimen name="play_header_list_tab_floating_padding">48.0dip</dimen>
+    <dimen name="play_header_list_tab_padding_side">12.0dip</dimen>
+    <dimen name="recommended_category_text_padding">12.0dip</dimen>
+    <dimen name="recommended_category_view_width">200.0dip</dimen>
+    <item type="dimen" name="retail_mode_end_guideline_percent">0.946</item>
+    <item type="dimen" name="retail_mode_end_image_margin_guideline_percent">0.698</item>
+    <item type="dimen" name="retail_mode_start_guideline_percent">0.054</item>
+    <item type="dimen" name="retail_mode_start_image_margin_guideline_percent">0.302</item>
+    <item type="dimen" name="retail_mode_top_guideline_percent">0.041</item>
+    <item type="dimen" name="retail_mode_vertical_bias_percent">0.39</item>
+    <dimen name="search_bar_horizontal_margin">12.0dip</dimen>
+    <dimen name="search_home_vpadding">48.0dip</dimen>
+    <dimen name="setup_wizard_im_form_start_end_margin">28.0dip</dimen>
+    <dimen name="setup_wizard_im_title_text_end_margin">28.0dip</dimen>
+    <dimen name="setup_wizard_im_title_text_start_margin">28.0dip</dimen>
+    <dimen name="setup_wizard_im_title_text_top_margin">8.0dip</dimen>
+    <dimen name="split_install_confirmation_dialog_minwidth">400.0dip</dimen>
+    <item type="dimen" name="stream_intro_card_radius">@dimen/play_card_default_radius</item>
+    <dimen name="subscription_center_background_view_padding_top">88.0dip</dimen>
+    <dimen name="sud_glif_card_height">560.0dip</dimen>
+    <dimen name="sud_glif_card_width">672.0dip</dimen>
+    <dimen name="summary_thumbnail_app_size_three_lines">100.0dip</dimen>
+    <dimen name="testing_program_card_inset">0.0dip</dimen>
+    <dimen name="uninstall_wizard_selector_row_vpadding">14.0dip</dimen>
+    <dimen name="uninstall_wizard_vmargin">10.0dip</dimen>
+    <dimen name="voting_dialog_width">448.0dip</dimen>
+    <dimen name="voting_dynamic_ranking_max_height">60.0dip</dimen>
+    <dimen name="voting_thank_you_title_max_width">368.0dip</dimen>
+    <dimen name="wallet_external_display_auto_size_text_height">64.0dip</dimen>
+    <dimen name="wallet_im_phoenix_form_top_margin">0.0dip</dimen>
+    <dimen name="myapps_empty_library_description_top_margin">8.0dip</dimen>
+    <dimen name="myapps_empty_library_image_end_margin">24.0dip</dimen>
+    <dimen name="myapps_empty_library_top_padding">32.0dip</dimen>
+    <dimen name="reconnect_notification_logo_top_padding">32.0dip</dimen>
+    <dimen name="reconnect_notification_message_panel_width">320.0dip</dimen>
+</resources>

@@ -1,0 +1,44 @@
+.class final Lzgr;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lzkf;
+
+
+# instance fields
+.field private final synthetic a:Lzgo;
+
+
+# direct methods
+.method constructor <init>(Lzgo;)V
+    .locals 0
+
+    iput-object p1, p0, Lzgr;->a:Lzgo;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Landroid/os/Bundle;
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final i()Z
+    .locals 1
+
+    iget-object v0, p0, Lzgr;->a:Lzgo;
+
+    invoke-virtual {v0}, Lzeg;->f()Z
+
+    move-result v0
+
+    return v0
+.end method

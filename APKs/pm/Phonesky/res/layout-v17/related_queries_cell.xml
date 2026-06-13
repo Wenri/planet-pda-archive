@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.relatedqueries.view.RelatedQueriesCellView android:orientation="vertical" android:id="@id/cell_holder" android:background="@color/white" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="@drawable/play_highlight_overlay_light" finsky:header_xpadding="@dimen/play_cluster_header_xpadding"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/header_border" android:background="@color/related_queries_header_border_color" android:focusable="false" android:layout_width="fill_parent" android:layout_height="@dimen/related_queries_header_border" />
+    <View android:id="@id/top_spacer" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="8.0dip" />
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center" android:id="@id/play_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/related_queries_text_margin" android:layout_marginRight="24.0dip" android:src="@drawable/ic_search_grey600_24dp" android:importantForAccessibility="no" android:layout_marginStart="@dimen/related_queries_text_margin" android:layout_marginEnd="24.0dip" />
+        <TextView android:textColor="?gray_900" android:layout_gravity="center" android:id="@id/cell_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="0.0dip" android:layout_marginTop="@dimen/related_queries_text_vertical_margin" android:layout_marginRight="@dimen/related_queries_text_margin" android:layout_marginBottom="@dimen/related_queries_text_vertical_margin" android:textAlignment="viewStart" android:layout_marginStart="0.0dip" android:layout_marginEnd="@dimen/related_queries_text_margin" style="?textAppearanceSubtitle2" />
+    </LinearLayout>
+    <View android:id="@id/bottom_spacer" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="12.0dip" />
+</com.google.android.finsky.stream.controllers.relatedqueries.view.RelatedQueriesCellView>

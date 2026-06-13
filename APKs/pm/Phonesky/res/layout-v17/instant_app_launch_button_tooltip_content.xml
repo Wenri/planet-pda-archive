@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="@dimen/instant_apps_launch_button_tooltip_text_size" android:textColor="@color/action_button_tooltip_text_color" android:gravity="center" android:id="@id/instant_app_launch_button_tooltip_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/instant_apps_launch_button_tooltip_max_width" android:textAlignment="viewStart"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

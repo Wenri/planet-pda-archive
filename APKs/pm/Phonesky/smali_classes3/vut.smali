@@ -1,0 +1,106 @@
+.class public final Lvut;
+.super Lvuw;
+.source "SourceFile"
+
+
+# instance fields
+.field private final synthetic a:Landroid/content/Context;
+
+.field private final synthetic b:Lcom/google/android/gms/ads/internal/client/AdSizeParcel;
+
+.field private final synthetic c:Ljava/lang/String;
+
+.field private final synthetic d:Lvuo;
+
+
+# direct methods
+.method public constructor <init>(Lvuo;Landroid/content/Context;Lcom/google/android/gms/ads/internal/client/AdSizeParcel;Ljava/lang/String;)V
+    .locals 0
+
+    iput-object p1, p0, Lvut;->d:Lvuo;
+
+    iput-object p2, p0, Lvut;->a:Landroid/content/Context;
+
+    iput-object p3, p0, Lvut;->b:Lcom/google/android/gms/ads/internal/client/AdSizeParcel;
+
+    iput-object p4, p0, Lvut;->c:Ljava/lang/String;
+
+    invoke-direct {p0}, Lvuw;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic a()Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    .line 2
+    iget-object v0, p0, Lvut;->a:Landroid/content/Context;
+
+    const-string v1, "search"
+
+    .line 3
+    invoke-static {v0, v1}, Lvuo;->a(Landroid/content/Context;Ljava/lang/String;)V
+
+    .line 4
+    new-instance v0, Lvxm;
+
+    invoke-direct {v0}, Lvxm;-><init>()V
+
+    return-object v0
+.end method
+
+.method public final bridge synthetic a(Lvvy;)Ljava/lang/Object;
+    .locals 4
+
+    .line 5
+    .line 6
+    iget-object v0, p0, Lvut;->a:Landroid/content/Context;
+
+    invoke-static {v0}, Lvzc;->a(Ljava/lang/Object;)Lvzb;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lvut;->b:Lcom/google/android/gms/ads/internal/client/AdSizeParcel;
+
+    iget-object v2, p0, Lvut;->c:Ljava/lang/String;
+
+    const v3, 0x1051bc0
+
+    .line 7
+    invoke-interface {p1, v0, v1, v2, v3}, Lvvy;->a(Lvzb;Lcom/google/android/gms/ads/internal/client/AdSizeParcel;Ljava/lang/String;I)Lvvp;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final synthetic b()Ljava/lang/Object;
+    .locals 7
+
+    .line 1
+    .line 2
+    iget-object v0, p0, Lvut;->d:Lvuo;
+
+    .line 3
+    iget-object v1, v0, Lvuo;->a:Lvug;
+
+    .line 4
+    iget-object v2, p0, Lvut;->a:Landroid/content/Context;
+
+    iget-object v3, p0, Lvut;->b:Lcom/google/android/gms/ads/internal/client/AdSizeParcel;
+
+    iget-object v4, p0, Lvut;->c:Ljava/lang/String;
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x3
+
+    invoke-virtual/range {v1 .. v6}, Lvug;->a(Landroid/content/Context;Lcom/google/android/gms/ads/internal/client/AdSizeParcel;Ljava/lang/String;Lwjd;I)Lvvp;
+
+    move-result-object v0
+
+    return-object v0
+.end method

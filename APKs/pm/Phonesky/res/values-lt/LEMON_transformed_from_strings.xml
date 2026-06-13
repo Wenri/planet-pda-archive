@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="LEMON_transformed_from_string" name="app_long_name">„Google Play“ parduotuvė</item>
+    <item type="LEMON_transformed_from_string" name="app_name">Google Play</item>
+    <item type="LEMON_transformed_from_string" name="approval_title">Reikalingas patvirtinimas</item>
+    <item type="LEMON_transformed_from_string" name="content_filters3_title">Tėvų kontrolė</item>
+    <item type="LEMON_transformed_from_string" name="details_reviews">Atsiliepimai</item>
+    <item type="LEMON_transformed_from_string" name="ephemeral_installer_title">Akim. įkeliama programėlė</item>
+    <item type="LEMON_transformed_from_string" name="family_member_settings_title">Nario nustatymai</item>
+    <item type="LEMON_transformed_from_string" name="instant_apps_excluded_apps_title">Nuorodų tvarkymas</item>
+    <item type="LEMON_transformed_from_string" name="instant_apps_settings_title">„Google Play“ intuityvioji paieška</item>
+    <item type="LEMON_transformed_from_string" name="launcher_name">„Play“ parduotuvė</item>
+    <item type="LEMON_transformed_from_string" name="menu_play_protect">Play Protect</item>
+    <item type="LEMON_transformed_from_string" name="my_downloads_menu">Mano programos</item>
+    <item type="LEMON_transformed_from_string" name="notification_settings_title">Pranešimų nustatymai</item>
+    <item type="LEMON_transformed_from_string" name="offer_resolution_dialog_title">Pirkimo parinktys</item>
+    <item type="LEMON_transformed_from_string" name="payment_methods">Mokėjimo metodai</item>
+    <item type="LEMON_transformed_from_string" name="perm_access_app_discovery_service_desc">Naudotojui leidžiama peržiūrėti pasiekiamas programas šioje programoje.</item>
+    <item type="LEMON_transformed_from_string" name="perm_access_app_discovery_service_label">Pasiekti „Google Play“ programų aptikimo paslaugą</item>
+    <item type="LEMON_transformed_from_string" name="perm_billing_desc">Leidžiama naudotojui įsigyti prekių iš „Google Play“ naudojant šią programą.</item>
+    <item type="LEMON_transformed_from_string" name="perm_billing_label">„Google Play“ atsiskaitymo paslauga</item>
+    <item type="LEMON_transformed_from_string" name="perm_check_license_desc">Gali patikrinti, ar turite šios programos licenciją iš „Google Play“.</item>
+    <item type="LEMON_transformed_from_string" name="perm_check_license_label">„Google Play“ licencijos patikrinimas</item>
+    <item type="LEMON_transformed_from_string" name="perm_p2p_app_install_desc">Naudotojui leidžiama įdiegti „Play“ patvirtintas P2P programas.</item>
+    <item type="LEMON_transformed_from_string" name="perm_p2p_app_install_label">„Google Play Peer To Peer App Install“ API</item>
+    <item type="LEMON_transformed_from_string" name="perm_play_install_referrer_api_desc">Programai leidžiama gauti savo diegimo persiuntimo URL informaciją</item>
+    <item type="LEMON_transformed_from_string" name="perm_play_install_referrer_api_label">„Play Install Referrer“ API</item>
+    <item type="LEMON_transformed_from_string" name="permissions_title">Programos leidimai</item>
+    <item type="LEMON_transformed_from_string" name="preferences_license_title">Atvirojo šaltinio licencijos</item>
+    <item type="LEMON_transformed_from_string" name="purchase_auth_dialog_label">Reikalaujama autentifikuoti</item>
+    <item type="LEMON_transformed_from_string" name="redeem_screen_title">Išpirkite kodą</item>
+    <item type="LEMON_transformed_from_string" name="review_acquisition_write_review">Rašyti apžvalgą</item>
+    <item type="LEMON_transformed_from_string" name="review_dialog_title">Įvertinkite!</item>
+    <item type="LEMON_transformed_from_string" name="send_gift">Dovanos siuntimas</item>
+    <item type="LEMON_transformed_from_string" name="settings">Nustatymai</item>
+    <item type="LEMON_transformed_from_string" name="setup_account_title">Užbaikite paskyros sąranką</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_apps_step_summary">Programos bus įdiegtos, kai sąranka bus baigta</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_apps_step_title">Peržiūrėti papildomas programas</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_step_summary">Mėgaukitės greita patikra naud. „Google“ produktus</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_step_title">Pridėti mokėjimo metodą</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_play_add_fop_title">Mokėjimo informacijos nustatymas</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_select_apps_for_device_header">Atkurti programas iš įrenginio</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_select_device_header">Kuris įrenginys?</item>
+    <item type="LEMON_transformed_from_string" name="switch_family_instrument">Pasirinkite šeimos mokėjimo metodą</item>
+    <item type="LEMON_transformed_from_string" name="update_subscription_instrument">Atnaujinti mokėjimo metodą</item>
+    <item type="LEMON_transformed_from_string" name="verify_app_chooser_label">Patvirtinti ir įdiegti</item>
+    <item type="LEMON_transformed_from_string" name="verify_app_install_scanning">Tikrinama, ar nėra saugos problemų…</item>
+</resources>

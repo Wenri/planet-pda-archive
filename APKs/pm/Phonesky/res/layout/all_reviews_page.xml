@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.design.widget.CoordinatorLayout android:id="@id/all_reviews_page_layout" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <android.support.design.appbar.AppBarLayout android:id="@id/toolbar_container" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include android:id="@id/all_reviews_toolbar" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/simple_document_toolbar" />
+    </android.support.design.appbar.AppBarLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <com.google.android.finsky.recyclerview.PlayRecyclerView android:id="@id/all_reviews_list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:listSelector="@android:color/transparent" android:divider="@null" />
+        <View android:background="@color/play_reviews_border" android:layout_width="fill_parent" android:layout_height="@dimen/play_hairline_separator_thickness" />
+        <include android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/all_reviews_review_list_loadding" />
+        <include android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/all_reviews_review_list_no_result" />
+        <include android:id="@id/load_reviews_error_indicator" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/error_indicator_with_notify" />
+    </LinearLayout>
+    <ProgressBar android:layout_gravity="center" android:id="@id/global_loading_spinner" android:visibility="gone" android:layout_width="50.0dip" android:layout_height="50.0dip" android:indeterminate="true" />
+    <include android:id="@id/global_error_indicator" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/error_indicator_with_notify" />
+</android.support.design.widget.CoordinatorLayout>

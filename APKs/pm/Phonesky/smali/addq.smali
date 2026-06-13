@@ -1,0 +1,65 @@
+.class final Laddq;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field private final synthetic a:Ljava/lang/String;
+
+.field private final synthetic b:Laddn;
+
+
+# direct methods
+.method constructor <init>(Laddn;Ljava/lang/String;)V
+    .locals 0
+
+    iput-object p1, p0, Laddq;->b:Laddn;
+
+    iput-object p2, p0, Laddq;->a:Ljava/lang/String;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Laddq;->b:Laddn;
+
+    .line 2
+    iget-object v0, v0, Laddn;->a:Landroid/content/Context;
+
+    const/4 v1, 0x1
+
+    new-array v1, v1, [Ljava/lang/Object;
+
+    .line 3
+    iget-object v2, p0, Laddq;->a:Ljava/lang/String;
+
+    const/4 v3, 0x0
+
+    aput-object v2, v1, v3
+
+    const-string v2, "Overriding client id with %s"
+
+    invoke-static {v2, v1}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 4
+    invoke-static {v0, v1, v3}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
+
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0}, Landroid/widget/Toast;->show()V
+
+    return-void
+.end method

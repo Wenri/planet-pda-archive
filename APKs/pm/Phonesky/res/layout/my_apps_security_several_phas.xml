@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.myappssecurity.view.MyAppsSecuritySeveralPhasView android:padding="@dimen/myapps_assist_padding" style="@style/PlayProtectAssistCard"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/security_several_phas_icon" android:paddingLeft="0.0dip" android:paddingRight="@dimen/myapps_assist_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <TextView android:textColor="?gray_900" android:id="@id/security_several_phas_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/security_several_phas_icon" android:layout_alignParentTop="true" style="?textAppearanceSubtitle2" />
+</com.google.android.finsky.stream.myappssecurity.view.MyAppsSecuritySeveralPhasView>

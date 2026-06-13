@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.relatedqueries.view.RelatedQueriesCellView android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/cell_holder" android:background="@color/white" android:paddingTop="@dimen/xsmall_padding" android:paddingBottom="@dimen/xsmall_padding" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="@drawable/play_highlight_overlay_light" android:minHeight="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/play_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="0.0dip" android:layout_marginRight="@dimen/large_padding" android:src="@drawable/ic_search_grey600_24dp" android:importantForAccessibility="no" android:layout_marginStart="0.0dip" android:layout_marginEnd="@dimen/large_padding" />
+    <TextView android:textColor="?gray_900" android:layout_gravity="center" android:id="@id/cell_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAlignment="viewStart" android:breakStrategy="balanced" style="?textAppearanceSubtitle2" />
+</com.google.android.finsky.stream.controllers.relatedqueries.view.RelatedQueriesCellView>

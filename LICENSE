@@ -1,0 +1,27 @@
+            DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE
+                    Version 2, December 2004
+
+ Copyright (C) 2026 Bingchen Gong
+
+ Everyone is permitted to copy and distribute verbatim or modified
+ copies of this license document, and changing it is allowed as long
+ as the name is changed.
+
+            DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE
+   TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
+
+  0. You just DO WHAT THE FUCK YOU WANT TO.
+
+
+NOTE ON SCOPE
+-------------
+The WTFPL above covers only the original material in this repository authored
+by the copyright holder — the shell scripts under APKs/disable-boot/, the
+curated notes (OpenSource.txt), and this documentation (README.md, CLAUDE.md).
+
+All firmware images, OTA packages, boot images, .bin blobs, APKs, decompiled
+application trees, and the user manual remain the property of their respective
+owners (Planet Computers, MediaTek, Google, Baidu, Cloudflare, Digitime, and
+others). They are mirrored here for archival and interoperability purposes
+only and are NOT relicensed by the WTFPL. If you are a rights holder and want
+something removed, open an issue.

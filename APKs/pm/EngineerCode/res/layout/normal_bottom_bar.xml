@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/myButtonBarStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:id="@id/btnPass" style="@style/btnPassStyle" />
+    <Button android:id="@id/btnFail" style="@style/btnFailStyle" />
+</LinearLayout>

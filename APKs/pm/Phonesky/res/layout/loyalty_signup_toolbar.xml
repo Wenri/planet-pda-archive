@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.loyaltyfragment.view.LoyaltySignupToolbarCustomView android:orientation="horizontal" android:id="@id/loyalty_signup_toolbar_view" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.play.layout.PlayTextView android:id="@id/loyalty_signup_toolbar_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/play_points" android:layout_weight="1.0" style="@style/LoyaltySignupToolbarTitle" />
+    <Button android:id="@id/loyalty_signup_toolbar_join_button" android:paddingLeft="@dimen/loyalty_signup_toolbar_join_button_padding" android:paddingRight="@dimen/loyalty_signup_toolbar_join_button_padding" android:layout_width="wrap_content" android:layout_height="@dimen/loyalty_signup_toolbar_join_button_height" android:layout_marginLeft="0.0dip" android:layout_marginRight="@dimen/loyalty_signup_toolbar_join_button_margin_right" style="@style/LoyaltySignupLandingClusterJoinButton" />
+</com.google.android.finsky.loyaltyfragment.view.LoyaltySignupToolbarCustomView>

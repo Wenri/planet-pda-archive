@@ -1,0 +1,35 @@
+OpenSource:
+https://gemian.thinkglobally.org/
+
+NotKit - https://github.com/NotKit
+https://github.com/NotKit/kernel-4.9-geminipda
+https://github.com/NotKit/kernel-4.4-alps
+https://github.com/NotKit/archlinuxarm-geminipda
+
+Gemian - Debian on the Gemini PDA and Cosmo Communicator 
+https://github.com/gemian/cosmo-linux-kernel-4.4
+http://gemian-buster.thinkglobally.org/jenkins/job/cosmo-linux-kernel-4.4-binaries/
+https://github.com/gemian/droid-hal-cosmopda-bin
+https://github.com/gemian/gemian-debos-recipes
+
+dguidipc - https://github.com/dguidipc
+https://github.com/dguidipc/cosmo-lk
+https://github.com/dguidipc/cosmo-android-kernel
+https://github.com/dguidipc/SP-Flash-Tool-src
+
+Ninji custom CoDi firmware - https://github.com/Treeki
+https://github.com/Treeki/OpenCodi
+https://wuffs.org/blog/pulling-apart-the-cosmos-systemfota-updater
+https://wuffs.org/blog/digitime-tech-fota-backdoors
+https://www.oesf.org/forum/index.php?showtopic=36031
+
+CoDi
+http://fota.planetcom.co.uk/stm32flash/cosmo_stm32_firmware_versions.txt
+http://p2w.pripla.com/stm32flash
+
+Extra
+https://github.com/evadne/gemini-notes
+https://www.mygnu.de/2020/02/exfat-support-for-the-cosmo-communicator/
+
+Eng Mode:
+ star 983 star 0 hash 

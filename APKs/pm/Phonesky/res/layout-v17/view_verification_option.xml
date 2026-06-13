@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:paddingLeft="?uicFormStartEndMargin" android:paddingTop="@dimen/wallet_uic_verification_option_above_below_spacing" android:paddingRight="?uicFormStartEndMargin" android:paddingBottom="@dimen/wallet_uic_verification_option_above_below_spacing" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/wallet_uic_selector_item_height" android:paddingStart="?uicFormStartEndMargin" android:paddingEnd="?uicFormStartEndMargin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:gravity="center_vertical" android:layout_width="@dimen/wallet_uic_page_left_column_width" android:layout_height="wrap_content" android:layout_marginTop="-4.0dip" android:layout_marginBottom="-4.0dip">
+            <RadioButton android:id="@id/radio_button" android:background="@null" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </FrameLayout>
+        <TextView android:id="@id/verification_option_label" android:paddingLeft="?internalUicNonFormFieldTextStartMargin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="?internalUicNonFormFieldTextStartMargin" style="@style/UicMaterialInputText" />
+        <ImageView android:id="@id/expand_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="?internalUicNonFormFieldTextStartMargin" android:src="?uicExpandDrawable" android:layout_marginEnd="?internalUicNonFormFieldTextStartMargin" />
+    </LinearLayout>
+    <com.google.android.wallet.ui.common.InfoMessageView android:id="@id/verification_description" android:paddingLeft="?internalUicNonFormFieldTextStartMargin" android:paddingRight="?internalUicNonFormFieldTextStartMargin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/wallet_uic_page_left_column_width" android:paddingStart="?internalUicNonFormFieldTextStartMargin" android:paddingEnd="?internalUicNonFormFieldTextStartMargin" android:layout_marginStart="@dimen/wallet_uic_page_left_column_width" />
+</LinearLayout>

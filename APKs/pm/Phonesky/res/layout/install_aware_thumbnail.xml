@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.uicomponents.thumbnail.view.InstallAwareThumbnailView android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <com.google.android.finsky.frameworkviews.ThumbnailImageView android:id="@id/title_thumbnail" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" finsky:fixed_bounds="true" />
+    <com.google.android.finsky.uicomponents.thumbnail.view.RadialDownloadProgressView android:id="@id/radial_download_progress" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ProgressBar android:id="@id/progress_bar_download_and_installing" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" android:max="100" android:indeterminate="true" android:indeterminateOnly="false" android:progressDrawable="@drawable/componentized_install_bar_download_progress" style="?android:progressBarStyle" />
+        <ProgressBar android:id="@id/progress_bar_preparing" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" android:max="100" android:indeterminate="true" android:indeterminateOnly="true" style="?android:progressBarStyle" />
+    </com.google.android.finsky.uicomponents.thumbnail.view.RadialDownloadProgressView>
+</com.google.android.finsky.uicomponents.thumbnail.view.InstallAwareThumbnailView>

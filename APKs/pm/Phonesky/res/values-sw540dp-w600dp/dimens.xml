@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="ad_subtitle_listing_margin">12.0dip</dimen>
+    <dimen name="flat_cluster_edge_margin">24.0dip</dimen>
+    <dimen name="flat_cluster_header_more_size">14.0sp</dimen>
+    <dimen name="flat_cluster_header_subtitle_size">14.0sp</dimen>
+    <dimen name="flat_cluster_header_title_size">18.0sp</dimen>
+    <dimen name="flat_mini_card_content_min_height">66.0sp</dimen>
+    <dimen name="inline_details_cross_sell_placeholder_height">260.0dip</dimen>
+    <dimen name="inline_details_desired_unit_card_width">130.0dip</dimen>
+    <dimen name="splash_fragment_button_horizontal_padding">47.5dip</dimen>
+    <dimen name="splash_fragment_button_vertical_padding">8.0dip</dimen>
+    <dimen name="splash_fullscreen_animation_to_title_margin">36.0dip</dimen>
+</resources>

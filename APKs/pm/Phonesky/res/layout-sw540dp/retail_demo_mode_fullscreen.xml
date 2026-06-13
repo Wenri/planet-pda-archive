@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <android.support.constraint.Guideline android:orientation="vertical" android:id="@id/start_guide" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintGuide_percent="0.1" />
+    <android.support.constraint.Guideline android:orientation="vertical" android:id="@id/end_guide" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintGuide_percent="0.9" />
+    <android.support.constraint.Guideline android:orientation="horizontal" android:id="@id/top_guide" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintGuide_percent="0.1" />
+    <android.support.constraint.Guideline android:orientation="horizontal" android:id="@id/bottom_guide" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintGuide_percent="0.9" />
+    <include android:id="@id/fullscreen_content" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="@id/bottom_guide" app:layout_constraintEnd_toEndOf="@id/end_guide" app:layout_constraintHeight_max="720.0dip" app:layout_constraintStart_toStartOf="@id/start_guide" app:layout_constraintTop_toTopOf="@id/top_guide" app:layout_constraintWidth_max="720.0dip" layout="@layout/retail_demo_mode_fullscreen_content" />
+</android.support.constraint.ConstraintLayout>

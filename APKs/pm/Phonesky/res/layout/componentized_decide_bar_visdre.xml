@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.uicomponents.decidebar.view.DecideBarView android:orientation="vertical" android:id="@id/decide_bar" android:descendantFocusability="afterDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <HorizontalScrollView android:id="@id/badge_scroller" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fillViewport="true" style="@style/DiscoveryBarScroller">
+        <LinearLayout android:gravity="start|center" android:orientation="horizontal" android:id="@id/badge_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:divider="@drawable/componentized_decide_badge_divider_visdre" android:showDividers="middle" />
+    </HorizontalScrollView>
+</com.google.android.finsky.uicomponents.decidebar.view.DecideBarView>

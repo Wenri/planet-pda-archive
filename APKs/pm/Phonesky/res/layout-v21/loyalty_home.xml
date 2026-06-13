@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.loyaltyfragment.view.LoyaltyHomeView android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <android.support.design.appbar.AppBarLayout android:id="@id/app_bar" android:background="@color/play_white" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:stateListAnimator="@animator/permanent_shadow_appbar_state_list_animator">
+        <android.support.design.appbar.CollapsingToolbarLayout android:id="@id/collapsing_toolbar" android:background="@color/play_white" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content" finsky:layout_scrollFlags="exitUntilCollapsed|scroll|snap" finsky:statusBarScrim="@android:color/transparent" finsky:titleEnabled="false">
+            <FrameLayout android:id="@id/background_container" android:focusable="false" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent" finsky:layout_collapseMode="parallax" />
+            <FrameLayout android:id="@id/header_container" android:layout_width="fill_parent" android:layout_height="fill_parent" finsky:layout_collapseMode="parallax" />
+            <include android:layout_gravity="top" android:id="@id/toolbar" android:layout_width="fill_parent" android:layout_height="@dimen/play_search_toolbar_height" android:layout_marginBottom="@dimen/loyalty_home_tab_height" finsky:layout_collapseMode="pin" layout="@layout/search_toolbar" />
+            <android.support.design.tabs.TabLayout android:layout_gravity="bottom" android:id="@id/tabs" android:layout_width="fill_parent" android:layout_height="@dimen/loyalty_home_tab_height" finsky:tabGravity="fill" finsky:tabMaxWidth="@dimen/loyalty_home_tab_max_width" finsky:tabMinWidth="@dimen/loyalty_home_tab_min_width" finsky:tabRippleColor="@android:color/transparent" finsky:tabTextAppearance="@style/LoyaltySubtitle2" />
+        </android.support.design.appbar.CollapsingToolbarLayout>
+    </android.support.design.appbar.AppBarLayout>
+    <android.support.v4.view.ViewPager android:id="@id/view_pager" android:layout_width="fill_parent" android:layout_height="fill_parent" finsky:layout_behavior="@string/appbar_scrolling_view_behavior" />
+</com.google.android.finsky.loyaltyfragment.view.LoyaltyHomeView>

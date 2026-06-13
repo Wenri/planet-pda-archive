@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.playcardview.voting.VotingCardView android:layout_width="fill_parent" android:layout_height="0.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.play.layout.PlayCardThumbnail android:id="@id/thumbnail_frame" android:layout_width="fill_parent" android:layout_height="0.0dip">
+        <com.google.android.finsky.frameworkviews.ThumbnailImageView android:id="@id/li_thumbnail" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" app:fixed_bounds="true" />
+    </com.google.android.play.layout.PlayCardThumbnail>
+    <ImageView android:id="@id/black_transparent_background" android:background="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.6" />
+    <com.caverock.androidsvg.SVGImageView android:layout_gravity="center_horizontal" android:id="@id/check_mark_image" android:focusable="false" android:layout_width="@dimen/voting_checked_image_width" android:layout_height="@dimen/voting_checked_image_height" android:scaleType="fitXY" android:contentDescription="@null" app:svg="@raw/baseline_check_24px" app:svg_fill="@color/white" />
+    <com.google.android.play.layout.PlayTextView android:textColor="?gray_700" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="0.0dip" android:layout_marginTop="@dimen/flat_mini_card_title_top_margin" android:layout_marginRight="0.0dip" android:layout_marginBottom="@dimen/voting_title_bottom_margin" android:layout_below="@id/thumbnail_frame" android:lineSpacingExtra="@dimen/flat_mini_card_title_line_spacing_extra" style="?textAppearanceCaption" />
+    <include android:id="@id/voting_button_layout" layout="@layout/voting_button_layout" />
+</com.google.android.finsky.playcardview.voting.VotingCardView>

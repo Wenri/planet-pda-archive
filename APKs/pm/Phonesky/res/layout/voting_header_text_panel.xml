@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.layout.VotingHeaderTextPanel android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/vote_page_header" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <com.google.android.play.layout.PlayTextView android:textColor="?gray_900" android:id="@id/header_title" android:paddingTop="@dimen/voting_header_panel_title_top_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?textAppearanceHeadline4Medium" />
+    <com.google.android.play.layout.PlayTextView android:textColor="?gray_700" android:ellipsize="end" android:id="@id/header_details" android:paddingTop="@dimen/voting_header_panel_description_top_padding" android:paddingBottom="@dimen/voting_header_panel_description_bottom_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?textAppearanceBody1" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/warning_message_panel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:importantForAccessibility="yes">
+        <ImageView android:gravity="center" android:id="@id/warning_info_icon" android:background="@drawable/ic_access_time_24dp" android:paddingLeft="0.0dip" android:paddingRight="8.0dip" android:layout_width="@dimen/warning_icon_timer_size" android:layout_height="@dimen/warning_icon_timer_size" android:scaleType="fitXY" android:contentDescription="@null" />
+        <TextView android:ellipsize="end" android:gravity="center" android:id="@id/warning_info_text" android:paddingLeft="8.0dip" android:paddingTop="8.0dip" android:paddingRight="0.0dip" android:paddingBottom="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" style="?textAppearanceCaption" />
+    </LinearLayout>
+</com.google.android.finsky.layout.VotingHeaderTextPanel>

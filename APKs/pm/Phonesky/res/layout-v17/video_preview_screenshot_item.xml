@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/video_preview_screenshot_item" android:focusable="true" android:descendantFocusability="blocksDescendants" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="2.0dip" android:layout_marginRight="2.0dip" android:foreground="@drawable/play_highlight_overlay_light" android:layout_marginStart="2.0dip" android:layout_marginEnd="2.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.frameworkviews.ThumbnailImageView android:id="@id/screenshot_content" android:layout_width="wrap_content" android:layout_height="fill_parent" android:foreground="@drawable/play_highlight_overlay_light" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+    <ImageView android:layout_gravity="center" android:id="@id/play_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_movie_play_normal" />
+</FrameLayout>

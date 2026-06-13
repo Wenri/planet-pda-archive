@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.ratereviewcluster.view.RateReviewCardView android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/vaf_question_card_rounded_border" android:paddingTop="@dimen/rate_review_card_padding_top" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/rate_review_card_padding_horizontal" android:paddingEnd="@dimen/rate_review_card_padding_horizontal">
+        <LinearLayout android:orientation="horizontal" android:id="@id/rate_review_card_header_container" android:paddingBottom="@dimen/rate_review_card_header_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.google.android.finsky.frameworkviews.ThumbnailImageView android:id="@id/li_thumbnail" android:layout_width="@dimen/rate_review_card_icon_size" android:layout_height="@dimen/rate_review_card_icon_size" android:layout_marginEnd="@dimen/rate_review_card_padding_horizontal" />
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.google.android.play.layout.PlayTextView android:textSize="@dimen/content_generic_small_size" android:textColor="@color/flat_card_cluster_header_title_text_color_black" android:ellipsize="end" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="sane-serif" />
+                <com.google.android.play.layout.PlayTextView android:textColor="@color/play_fg_secondary" android:ellipsize="end" android:id="@id/subtitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@dimen/content_generic_xsmall_size" android:maxLines="1" android:fontFamily="sane-serif" />
+            </LinearLayout>
+        </LinearLayout>
+        <include android:id="@id/star_rating_bar" layout="@layout/rating_bar_v2" />
+        <TextView android:textSize="@dimen/content_generic_small_size" android:gravity="center" android:layout_gravity="center" android:id="@id/write_review_link" android:paddingTop="@dimen/rate_review_card_write_review_padding_top" android:paddingBottom="@dimen/rate_review_card_write_review_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/PlayMediumPlainText" />
+    </LinearLayout>
+</com.google.android.finsky.stream.controllers.ratereviewcluster.view.RateReviewCardView>

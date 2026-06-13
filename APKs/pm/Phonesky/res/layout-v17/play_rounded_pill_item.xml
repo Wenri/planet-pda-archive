@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.topchartrankinginfo.view.PlayRoundedPillItemView android:orientation="vertical" style="@style/TopChartsRankingInfoPill"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@color/jpkr_grey_secondary" android:ellipsize="end" android:gravity="center" android:id="@id/pill_title" android:paddingLeft="@dimen/details_page_top_chart_ranking_info_pill_horizontal_padding" android:paddingTop="@dimen/details_page_top_chart_ranking_info_pill_vertical_padding" android:paddingRight="@dimen/details_page_top_chart_ranking_info_pill_horizontal_padding" android:paddingBottom="@dimen/details_page_top_chart_ranking_info_pill_vertical_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:paddingStart="@dimen/details_page_top_chart_ranking_info_pill_horizontal_padding" android:paddingEnd="@dimen/details_page_top_chart_ranking_info_pill_horizontal_padding" style="?textAppearanceSubtitle1" />
+</com.google.android.finsky.detailsmodules.modules.topchartrankinginfo.view.PlayRoundedPillItemView>

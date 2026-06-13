@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="flat_grid_horizontal_margin">28.0dip</dimen>
+    <item type="dimen" name="floating_highlight_banner_child_width_multiplier">4.0</item>
+</resources>

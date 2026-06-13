@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.inlinedetailstitle2.view.InlineDetailsTitleModuleView2 android:orientation="vertical" android:id="@id/item_details_panel" android:paddingBottom="@dimen/inline_details_title_bottom_margin" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/install_bar_old" />
+    <com.google.android.finsky.actionbuttons.DetailsButtonLayout android:id="@id/full_width_button_container" style="@style/InlineDetails_Buttons" />
+    <include android:id="@id/inline_details_cancel_button" layout="@layout/play_action_button_compact" style="@style/InlineDetails_Buttons" />
+    <com.google.android.finsky.frameworkviews.ExtraLabelsSectionView android:orientation="horizontal" android:id="@id/title_extra_labels_bottom_mvc" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/inline_details_title_extra_labels_horizontal_margin" android:layout_marginRight="@dimen/inline_details_title_extra_labels_horizontal_margin" android:layout_marginStart="@dimen/inline_details_title_extra_labels_horizontal_margin" android:layout_marginEnd="@dimen/inline_details_title_extra_labels_horizontal_margin">
+        <com.google.android.finsky.frameworkviews.FlexBoxBulletSeparatorFlowLayout android:id="@id/extra_labels_view_bottom_trailing" android:layout_width="wrap_content" android:layout_height="wrap_content" finsky:separator_bullet_size="4.0dip" finsky:separator_gap_size="12.0dip" />
+    </com.google.android.finsky.frameworkviews.ExtraLabelsSectionView>
+</com.google.android.finsky.detailsmodules.modules.inlinedetailstitle2.view.InlineDetailsTitleModuleView2>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.loyaltyfragment.view.LoyaltyTiersView android:orientation="vertical" android:background="@color/play_white" android:paddingTop="@dimen/play_search_toolbar_height" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <android.support.design.tabs.TabLayout android:layout_gravity="center" android:id="@id/tabs" android:background="@color/play_white" android:layout_width="fill_parent" android:layout_height="@dimen/loyalty_tiers_tab_height" android:elevation="@dimen/design_appbar_elevation" finsky:tabMaxWidth="@dimen/loyalty_tiers_tab_width" finsky:tabMinWidth="@dimen/loyalty_tiers_tab_width" finsky:tabMode="scrollable" finsky:tabRippleColor="@android:color/transparent" finsky:tabTextAppearance="@style/LoyaltySubtitle2" />
+    <android.support.v4.view.ViewPager android:id="@id/view_pager" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</com.google.android.finsky.loyaltyfragment.view.LoyaltyTiersView>

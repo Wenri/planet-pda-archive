@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout style="@style/info_relative_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout style="@style/info_layout">
+        <TextView android:layout_gravity="center_horizontal" android:id="@id/tv_imei_label" android:text="@string/imei" style="@style/info_label" />
+        <TextView android:id="@id/tv_imei_1" style="@style/info_value" />
+        <TextView android:id="@id/tv_imei_2" style="@style/info_value" />
+        <TextView android:id="@id/tv_imei_3" style="@style/info_value" />
+        <TextView android:id="@id/tv_imei_4" style="@style/info_value" />
+    </LinearLayout>
+    <include layout="@layout/normal_bottom_bar" />
+</RelativeLayout>

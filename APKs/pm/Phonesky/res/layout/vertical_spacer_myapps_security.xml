@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.myappssecurity.view.MyAppsSecurityCardSpacerView android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/play_card_myapps_cluster_padding_top"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

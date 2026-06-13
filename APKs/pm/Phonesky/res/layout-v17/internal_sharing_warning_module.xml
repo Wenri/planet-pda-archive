@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.internalsharingwarning.view.InternalSharingWarningModuleView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/medium_padding" android:layout_marginTop="@dimen/xsmall_padding" android:layout_marginRight="@dimen/medium_padding" android:layout_marginBottom="@dimen/xsmall_padding" android:layout_marginStart="@dimen/medium_padding" android:layout_marginEnd="@dimen/medium_padding"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:layout_gravity="center_vertical" android:id="@id/internal_sharing_warning_message" android:layout_marginLeft="@dimen/details_new_content_margin" android:layout_marginRight="@dimen/details_new_content_margin" android:layout_marginStart="@dimen/details_new_content_margin" android:layout_marginEnd="@dimen/details_new_content_margin" style="@style/WarningMessageText" />
+</com.google.android.finsky.detailsmodules.modules.internalsharingwarning.view.InternalSharingWarningModuleView>

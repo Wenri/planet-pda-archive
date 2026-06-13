@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" style="@style/info_relative_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:id="@id/redButton1" android:layout_width="100.0dip" android:layout_height="50.0dip" android:layout_margin="6.0dip" android:text="@string/led_r" />
+    <Button android:id="@id/greenButton1" android:layout_width="100.0dip" android:layout_height="50.0dip" android:layout_margin="6.0dip" android:text="@string/led_g" />
+    <Button android:id="@id/blueButton1" android:layout_width="100.0dip" android:layout_height="50.0dip" android:layout_margin="6.0dip" android:text="@string/led_b" />
+    <Button android:id="@id/keyboard_back" android:layout_width="100.0dip" android:layout_height="50.0dip" android:layout_margin="6.0dip" android:text="@string/keyboard_back" />
+    <Button android:id="@id/offButton1" android:layout_width="100.0dip" android:layout_height="50.0dip" android:layout_margin="6.0dip" android:text="@string/led_off" />
+    <include layout="@layout/normal_bottom_bar" />
+</LinearLayout>

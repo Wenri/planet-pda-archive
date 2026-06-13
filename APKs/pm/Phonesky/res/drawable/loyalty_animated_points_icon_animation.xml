@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector android:drawable="@drawable/loyalty_animated_points_icon"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <target android:name="mask_1" android:animation="@anim/loyalty_animated_points_icon_mask_1_animation" />
+    <target android:name="mask_2" android:animation="@anim/loyalty_animated_points_icon_mask_2_animation" />
+</animated-vector>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.loyaltyfragment.view.LoyaltyTabView android:background="@color/play_white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.recyclerview.PlayRecyclerView android:id="@id/recycler_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <include android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="@dimen/loyalty_home_header_height" layout="@layout/loading_indicator" />
+    <include android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/loyalty_tab_empty_view" />
+    <View android:background="@drawable/play_header_list_shadow" android:layout_width="fill_parent" android:layout_height="@dimen/loyalty_shadow_height" style="@style/LoyaltyPre21Shadow" />
+</com.google.android.finsky.loyaltyfragment.view.LoyaltyTabView>

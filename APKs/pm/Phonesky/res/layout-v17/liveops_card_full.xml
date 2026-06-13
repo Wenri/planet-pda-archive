@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.liveops.view.LiveOpsCardFullView android:orientation="vertical" android:padding="@dimen/liveops_full_card_padding" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/liveops_full_card_header_divider_margin_vertical" layout="@layout/cta_header_view" />
+    <View android:id="@id/cta_header_divider" android:background="@color/flat_card_stroke_color" android:layout_width="fill_parent" android:layout_height="@dimen/flat_cluster_card_to_card_vpadding" android:layout_marginStart="@dimen/liveops_full_card_header_divider_margin_horizontal" android:layout_marginEnd="@dimen/liveops_full_card_header_divider_margin_horizontal" />
+    <LinearLayout android:orientation="vertical" android:id="@id/liveops_card_body" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:id="@id/liveops_event_summary_body" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/liveops_event_summary_padding_bottom">
+            <TextView android:textColor="?gray_900" android:id="@id/event_summary_message" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?textAppearanceCaption" />
+            <View android:layout_gravity="center_vertical" android:background="@drawable/liveops_event_summary_divider_dot" android:layout_width="@dimen/liveops_event_summary_divider_dot_size" android:layout_height="@dimen/liveops_event_summary_divider_dot_size" android:layout_marginStart="@dimen/liveops_event_summary_divider_padding" android:layout_marginEnd="@dimen/liveops_event_summary_divider_padding" />
+            <TextView android:textColor="?gray_700" android:id="@id/event_time_left_message" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?textAppearanceCaption" />
+        </LinearLayout>
+        <TextView android:textColor="?gray_700" android:ellipsize="end" android:id="@id/event_description" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?textAppearanceBody2" />
+        <com.google.android.finsky.frameworkviews.RoundedFrameLayout android:id="@id/event_media_cover" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/liveops_full_card_media_margin_top" finsky:round_rect_corner_radius="@dimen/liveops_media_round_corner_radius">
+            <include android:id="@id/event_media" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/youtube_video_player_view" />
+        </com.google.android.finsky.frameworkviews.RoundedFrameLayout>
+    </LinearLayout>
+    <com.google.android.finsky.uicomponents.chip.view.StandardChipViewStub android:id="@id/event_reminder_button" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/small_padding" />
+</com.google.android.finsky.stream.liveops.view.LiveOpsCardFullView>

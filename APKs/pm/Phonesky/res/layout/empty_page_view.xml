@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.uicomponents.emptypage.view.EmptyPageView android:orientation="vertical" android:id="@id/empty_page" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Space android:id="@id/header_spacer" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+    <Space android:id="@id/top_spacer" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="9.0" />
+    <com.google.android.play.image.FifeImageView android:layout_gravity="center_horizontal" android:id="@id/icon" android:layout_width="@dimen/empty_page_icon_size" android:layout_height="@dimen/empty_page_icon_size" android:layout_marginTop="@dimen/empty_page_icon_margin_top" />
+    <com.google.android.play.layout.PlayTextView android:textColor="?gray_900" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/title" android:layout_width="@dimen/empty_page_view_width" android:layout_height="wrap_content" android:layout_marginTop="@dimen/empty_page_title_margin_top" style="?textAppearanceSubtitle1" />
+    <com.google.android.play.layout.PlayTextView android:textColor="?gray_700" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/subtitle" android:visibility="gone" android:layout_width="@dimen/empty_page_view_width" android:layout_height="wrap_content" android:layout_marginTop="@dimen/empty_page_subtitle_margin_top" style="?textAppearanceCaption" />
+    <Space android:id="@id/bottom_spacer" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="16.0" />
+</com.google.android.finsky.uicomponents.emptypage.view.EmptyPageView>

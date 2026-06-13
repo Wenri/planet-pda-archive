@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/settings_general_section_header" android:key="category-device">
+        <SwitchPreference android:visibility="invisible" android:title="@string/protect_settings_enable_gpp_title" android:key="enable-gpp" android:summary="@string/protect_settings_enable_gpp_summary" />
+        <SwitchPreference android:visibility="invisible" android:title="@string/protect_settings_send_to_gpp_title" android:key="send-to-gpp" android:summary="@string/protect_settings_send_to_gpp_summary" />
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:focusable="true" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/screenshots_half_spacing" android:layout_marginRight="@dimen/screenshots_half_spacing" android:foreground="@drawable/play_highlight_overlay_light" android:contentDescription="@string/content_description_screenshot"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.layout.ScreenshotFifeImageView android:id="@id/screenshot_content" android:layout_width="wrap_content" android:layout_height="fill_parent" android:adjustViewBounds="true" />
+</FrameLayout>

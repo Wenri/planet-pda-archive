@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/singlebutton_view" style="@style/info_relative_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:id="@id/singlebutton_call_button" android:layout_width="150.0dip" android:layout_height="wrap_content" android:text="@string/call_carrieroperator" android:layout_centerInParent="true" />
+    <Button android:id="@id/singlebutton_call_button1" android:layout_width="150.0dip" android:layout_height="wrap_content" android:text="@string/call_carrieroperator1" android:layout_below="@id/singlebutton_call_button" android:layout_centerInParent="true" />
+    <TextView android:textSize="10.0pt" android:textColor="#ffffffff" android:id="@id/singlebutton_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="10.0pt" android:textColor="#ffffffff" android:id="@id/singlebutton_textview_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/singlebutton_textview" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="10.0pt" android:textColor="#ffffffff" android:id="@id/singlebutton_textview_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/singlebutton_textview_1" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="10.0pt" android:textColor="#ffffffff" android:id="@id/singlebutton_textview_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/singlebutton_textview_2" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="10.0pt" android:textColor="#ffffffff" android:id="@id/singlebutton_textview_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/singlebutton_textview_3" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="10.0pt" android:textColor="#ffffffff" android:id="@id/singlebutton_textview_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/singlebutton_textview_4" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="10.0pt" android:textColor="#ffffffff" android:id="@id/singlebutton_textview_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/singlebutton_textview_5" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="10.0pt" android:textColor="#ffffffff" android:id="@id/singlebutton_textview_7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/singlebutton_textview_6" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="10.0pt" android:textColor="#ffffffff" android:id="@id/singlebutton_textview_8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/singlebutton_textview_7" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="7.0pt" android:textColor="#ffffffff" android:id="@id/singlesstrengh_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_above="@id/singlebutton_call_button" android:layout_centerHorizontal="true" />
+    <include layout="@layout/normal_bottom_bar" />
+</RelativeLayout>

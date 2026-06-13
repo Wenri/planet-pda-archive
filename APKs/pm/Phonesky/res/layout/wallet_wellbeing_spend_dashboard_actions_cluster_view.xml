@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.walletwellbeingspenddashboardactions.view.WalletWellbeingSpendDashboardActionsClusterView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.frameworkviews.PlayActionButtonV2 android:id="@id/update_budget_button" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/WalletWellbeingActionButton" />
+    <com.google.android.finsky.frameworkviews.PlayActionButtonV2 android:id="@id/remove_budget_button" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/WalletWellbeingActionButton" />
+</com.google.android.finsky.stream.controllers.walletwellbeingspenddashboardactions.view.WalletWellbeingSpendDashboardActionsClusterView>

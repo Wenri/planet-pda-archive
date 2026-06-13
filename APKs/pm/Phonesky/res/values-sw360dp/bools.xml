@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="wallet_im_phoenix_allow_full_screen_ime">false</bool>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="default_page_header_height">400.0dip</dimen>
+    <dimen name="details_text_module_xpadding">12.0dip</dimen>
+    <dimen name="floating_highlight_banner_single_banner_content_width">720.0dip</dimen>
+    <dimen name="inline_details_cross_sell_placeholder_height">296.0dip</dimen>
+    <item type="dimen" name="inline_details_screenshots_row_height">@dimen/inline_details_screenshots_row_height_portrait</item>
+    <dimen name="loyalty_home_default_header_end_padding">272.0dip</dimen>
+    <dimen name="loyalty_home_default_header_start_padding">272.0dip</dimen>
+    <dimen name="loyalty_signup_image_cluster_margin_horizontal">72.0dip</dimen>
+    <dimen name="loyalty_signup_landing_cluster_arrow_margin_bottom">24.0dip</dimen>
+    <dimen name="loyalty_signup_landing_cluster_join_button_margin_top">40.0dip</dimen>
+    <dimen name="loyalty_signup_landing_cluster_learn_more_margin_top">32.0dip</dimen>
+    <dimen name="loyalty_signup_landing_cluster_margin_top">0.0dip</dimen>
+    <dimen name="loyalty_signup_landing_cluster_text_horizontal_margin">232.0dip</dimen>
+    <dimen name="loyalty_signup_preregister_cluster_join_button_margin_top">32.0dip</dimen>
+    <dimen name="loyalty_signup_preregister_cluster_margin_bottom">48.0dip</dimen>
+    <dimen name="loyalty_signup_preregister_cluster_margin_top">0.0dip</dimen>
+    <dimen name="loyalty_signup_preregister_cluster_status_line_margin_top">44.0dip</dimen>
+    <dimen name="loyalty_signup_preregister_cluster_text_horizontal_margin">232.0dip</dimen>
+    <dimen name="loyalty_signup_preregister_title_margin_top">16.0dip</dimen>
+    <dimen name="loyalty_signup_tiers_cluster_content_horizontal_padding">32.0dip</dimen>
+    <dimen name="play_collection_edge_padding">80.0dip</dimen>
+    <dimen name="play_header_list_tab_floating_padding">36.0dip</dimen>
+    <dimen name="play_header_list_tab_padding_side">24.0dip</dimen>
+    <dimen name="vetted_game_feature_rating_side_padding">32.0dip</dimen>
+</resources>

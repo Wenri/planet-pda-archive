@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.frameworkviews.AccessibleTableRow android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/content_generic_xsmall_size" android:textColor="@color/play_primary_text" android:layout_gravity="center_vertical" android:id="@id/rating_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="0.0dip" android:layout_marginRight="@dimen/review_histogram_label_margin_right" android:includeFontPadding="false" android:lineSpacingExtra="0.0dip" android:layout_marginStart="0.0dip" android:layout_marginEnd="@dimen/review_histogram_label_margin_right" />
+    <com.google.android.finsky.detailsmodules.modules.reviewsstatistics.view.HistogramBarV2 android:layout_gravity="center_vertical" android:id="@id/histogram_bar" android:layout_width="fill_parent" android:layout_height="wrap_content" finsky:bar_height="@dimen/review_histogram_bar_height" finsky:bar_radius="@dimen/review_histogram_bar_radius" />
+</com.google.android.finsky.frameworkviews.AccessibleTableRow>

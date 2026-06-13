@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.play.layout.PlayTextView android:textSize="@dimen/retail_mode_banner_text_size" android:textColor="@color/play_white" android:gravity="center" android:id="@id/retail_banner" android:background="#ff323232" android:layout_width="fill_parent" android:layout_height="@dimen/retail_mode_banner_height" android:text="@string/retail_mode_banner_text" android:fontFamily="roboto-medium"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

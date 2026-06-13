@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.browsetabbedsystem.view.BrowseTabView android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/data_view" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include layout="@layout/nested_parent_recycler_view" />
+        <include layout="@layout/no_results_view" />
+    </FrameLayout>
+</com.google.android.finsky.browsetabbedsystem.view.BrowseTabView>

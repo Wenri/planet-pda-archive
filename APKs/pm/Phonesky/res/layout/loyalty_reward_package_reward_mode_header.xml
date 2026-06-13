@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/reward_header" android:focusable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:importantForAccessibility="noHideDescendants"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.lottieanimation.LottieImageView android:id="@id/reward_icon" android:layout_width="@dimen/loyalty_reward_package_reward_mode_icon_size" android:layout_height="@dimen/loyalty_reward_package_reward_mode_icon_size" android:scaleType="fitCenter" android:contentDescription="@null" />
+    <TextView android:id="@id/short_reward_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@null" style="@style/LoyaltyShortRewardText" />
+</LinearLayout>

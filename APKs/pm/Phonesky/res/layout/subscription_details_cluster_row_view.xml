@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.subscriptiondetails.view.SubscriptionDetailsClusterRowView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/SubscriptionCluster"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/subscription_secondary_title_text_size" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dip" style="@style/SubscriptionTextDeprecated" />
+    <TextView android:textColor="@color/subscription_dark_text" android:id="@id/message" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/SubscriptionText" />
+    <TextView android:id="@id/error_message" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/SubscriptionAlertText" />
+    <com.google.android.finsky.frameworkviews.LoggingActionButton android:id="@id/call_to_action" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/SubscriptionButton" />
+</com.google.android.finsky.stream.controllers.subscriptiondetails.view.SubscriptionDetailsClusterRowView>

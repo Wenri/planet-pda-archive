@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/content_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <com.caverock.androidsvg.SVGImageView android:id="@id/close_button" android:layout_width="@dimen/bottom_notification_bar_close_button_size" android:layout_height="@dimen/bottom_notification_bar_close_button_size" android:layout_margin="@dimen/bottom_notification_bar_close_button_margin" android:foreground="@drawable/play_highlight_round_overlay_light" android:scaleType="fitXY" finsky:svg="@raw/ic_close_white_24dp" />
+</LinearLayout>

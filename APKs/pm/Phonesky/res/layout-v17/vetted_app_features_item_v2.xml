@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.vettedappfeatures.view.VettedAppFeatureView android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="0.0dip" android:layout_marginRight="@dimen/vetted_app_feature_v2_text_padding" android:layout_marginStart="0.0dip" android:layout_marginEnd="@dimen/vetted_app_feature_v2_text_padding"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="?gray_700" android:id="@id/feature_title" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?textAppearanceCaption" />
+    <TextView android:textColor="?gray_900" android:id="@id/aggregate_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/vetted_app_feature_value_redesign_margin" android:layout_marginRight="0.0dip" android:layout_marginStart="@dimen/vetted_app_feature_value_redesign_margin" android:layout_marginEnd="0.0dip" style="?textAppearanceSubtitle2Medium" />
+</com.google.android.finsky.detailsmodules.modules.vettedappfeatures.view.VettedAppFeatureView>

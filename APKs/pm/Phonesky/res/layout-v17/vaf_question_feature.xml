@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.writereview.view.FeatureVafQuestionView android:orientation="vertical" android:id="@id/question_card" android:background="@drawable/vaf_question_card_rounded_border" android:paddingLeft="@dimen/vaf_question_padding_horizontal" android:paddingTop="@dimen/vaf_question_padding_vertical" android:paddingRight="@dimen/vaf_question_padding_horizontal" android:paddingBottom="@dimen/vaf_question_padding_vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingStart="@dimen/vaf_question_padding_horizontal" android:paddingEnd="@dimen/vaf_question_padding_horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <android.support.constraint.ConstraintLayout android:id="@id/vaf_question_text_container" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.google.android.play.layout.PlayTextView android:id="@id/vaf_question_text" android:layout_width="0.0dip" android:layout_height="wrap_content" android:textAlignment="viewStart" app:layout_constraintEnd_toStartOf="@id/vaf_question_clear_button" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/VafQuestionText" />
+        <TextView android:gravity="center|right|top" android:id="@id/vaf_question_clear_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/accessibility_min_touch_target" android:minHeight="@dimen/accessibility_min_touch_target" android:text="@string/vaf_clear_button_text" android:fontFamily="sans-serif-medium" android:layout_marginStart="@dimen/vaf_question_padding_horizontal" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/vaf_question_text" app:layout_constraintTop_toTopOf="parent" app:layout_constraintWidth_default="wrap" />
+    </android.support.constraint.ConstraintLayout>
+    <LinearLayout android:gravity="bottom" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.google.android.finsky.frameworkviews.FlowLayout android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/vaf_options_container" android:focusable="false" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" app:horizontal_gap="@dimen/vaf_option_layout_gap" app:vertical_gap="@dimen/vaf_option_layout_gap">
+            <FrameLayout android:id="@id/vaf_option_no_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/accessibility_min_touch_target" android:minHeight="@dimen/accessibility_min_touch_target">
+                <TextView android:layout_gravity="center" android:id="@id/vaf_option_no" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no" style="@style/VafQuestionOptionButton" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/vaf_option_not_sure_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/accessibility_min_touch_target" android:minHeight="@dimen/accessibility_min_touch_target">
+                <TextView android:layout_gravity="center" android:id="@id/vaf_option_not_sure" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vaf_option_not_sure" style="@style/VafQuestionOptionButton" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/vaf_option_yes_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/accessibility_min_touch_target" android:minHeight="@dimen/accessibility_min_touch_target">
+                <TextView android:layout_gravity="center" android:id="@id/vaf_option_yes" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/yes" style="@style/VafQuestionOptionButton" />
+            </FrameLayout>
+        </com.google.android.finsky.frameworkviews.FlowLayout>
+    </LinearLayout>
+</com.google.android.finsky.writereview.view.FeatureVafQuestionView>

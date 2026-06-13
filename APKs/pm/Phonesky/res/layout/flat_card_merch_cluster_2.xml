@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.flatmerch.view.FlatMerchClusterViewV2 android:id="@id/flat_card_cluster_container" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/FlatCardCluster"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <com.google.android.finsky.frameworkviews.FadingEdgeImageView android:id="@id/merch_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:foreground="@drawable/play_highlight_overlay_dark" android:scaleType="centerCrop" android:importantForAccessibility="no" finsky:fixed_bounds="true" />
+    <View android:id="@id/gradient_overlay" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.google.android.finsky.uicomponents.clusterheader.view.ClusterHeaderViewStub android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.google.android.finsky.horizontalrecyclerview.HorizontalClusterRecyclerView android:id="@id/cluster_content" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</com.google.android.finsky.stream.controllers.flatmerch.view.FlatMerchClusterViewV2>

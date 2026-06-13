@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.loyaltysignuptextcluster.view.LoyaltySignupTextClusterView android:orientation="vertical" android:paddingLeft="@dimen/loyalty_signup_text_cluster_left_padding" android:paddingRight="@dimen/loyalty_signup_text_cluster_right_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/loyalty_signup_text_cluster_bottom_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/loyalty_signup_text_cluster_title" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/LoyaltySignupTextClusterTitle" />
+    <LinearLayout android:orientation="vertical" android:id="@id/loyalty_signup_text_cluster_paragraph_container" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</com.google.android.finsky.stream.controllers.loyaltysignuptextcluster.view.LoyaltySignupTextClusterView>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.toolbar.ctadocumenttoolbar.view.CtaDocumentToolbar android:background="@color/white" android:layout_width="fill_parent" android:layout_height="@dimen/play_search_toolbar_height" finsky:contentInsetStartWithNavigation="0.0dip" finsky:navigationIcon="?homeAsUpIndicator"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.google.android.play.layout.PlayCardThumbnail android:id="@id/li_thumbnail_frame" android:layout_width="wrap_content" android:layout_height="fill_parent" android:foreground="@drawable/play_highlight_overlay_dark">
+            <ProgressBar android:layout_gravity="center_vertical" android:id="@id/progress_ring" android:visibility="gone" android:layout_width="@dimen/cta_document_toolbar_app_icon_size" android:layout_height="@dimen/cta_document_toolbar_app_icon_size" android:scaleType="fitCenter" android:max="100" android:indeterminate="true" android:indeterminateOnly="false" android:indeterminateDrawable="@drawable/details_toolbar_progress_ring_indeterminate" android:progressDrawable="@drawable/details_toolbar_progress_ring" style="?android:progressBarStyle" />
+            <com.google.android.finsky.frameworkviews.ThumbnailImageView android:layout_gravity="center_vertical" android:id="@id/li_thumbnail" android:focusable="true" android:layout_width="@dimen/cta_document_toolbar_app_icon_size" android:layout_height="@dimen/cta_document_toolbar_app_icon_size" android:scaleType="fitCenter" />
+        </com.google.android.play.layout.PlayCardThumbnail>
+        <LinearLayout android:gravity="center|left" android:orientation="vertical" android:paddingLeft="@dimen/cta_document_toolbar_title_padding" android:paddingRight="@dimen/cta_document_toolbar_title_padding" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <com.google.android.play.layout.PlayTextView android:ellipsize="end" android:gravity="left" android:id="@id/title_title" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?textAppearanceSubhead1" />
+            <com.google.android.play.layout.PlayTextView android:ellipsize="end" android:gravity="left" android:id="@id/subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?textAppearanceCaption" />
+        </LinearLayout>
+        <FrameLayout android:layout_gravity="center|right" android:layout_width="wrap_content" android:layout_height="fill_parent">
+            <com.google.android.finsky.frameworkviews.PlayActionButtonV2 android:ellipsize="none" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/toolbar_nav_primary_button" android:layout_width="wrap_content" android:layout_height="@dimen/cta_document_toolbar_cta_height" android:singleLine="true" finsky:action_xpadding="@dimen/cta_document_toolbar_cta_padding" style="?buttonBarPositiveButtonStyle" />
+            <TextView android:id="@id/cancel_download" android:focusable="true" android:visibility="gone" android:clickable="true" android:text="@string/cancel" android:contentDescription="@string/content_description_cancel_download" style="@style/CtaDocumentToolbarTextButton" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="@dimen/details_new_content_margin" android:layout_height="fill_parent" />
+    </LinearLayout>
+</com.google.android.finsky.toolbar.ctadocumenttoolbar.view.CtaDocumentToolbar>

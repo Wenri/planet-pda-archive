@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/unauth_home_updates" android:title="@string/unauth_menu_updates_text" />
+    <item android:id="@id/play_protect_option" android:visible="false" android:title="@string/menu_play_protect" />
+    <item android:id="@id/unauth_settings_option" android:title="@string/settings" />
+</menu>

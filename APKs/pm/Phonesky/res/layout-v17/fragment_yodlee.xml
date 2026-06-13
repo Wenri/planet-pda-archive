@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="?uicFormStartEndMargin" android:paddingRight="?uicFormStartEndMargin" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="?uicFormStartEndMargin" android:paddingEnd="?uicFormStartEndMargin"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/yodlee_form_header" layout="@layout/view_form_header" />
+    <LinearLayout android:orientation="vertical" android:id="@id/yodlee_image_container" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/yodlee_progress_container" android:visibility="gone" android:layout_width="@dimen/wallet_uic_yodlee_progress_image_size" android:layout_height="@dimen/wallet_uic_yodlee_progress_image_size" android:layout_marginTop="@dimen/wallet_uic_spacing_medium" android:layout_marginBottom="@dimen/wallet_uic_spacing_medium">
+        <ImageView android:id="@id/yodlee_progress_animator" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" android:contentDescription="@null" app:srcCompat="@drawable/wallet_uic_yodlee_progress_animated" />
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/quantum_ic_account_balance_googblue_24" android:contentDescription="@null" />
+    </FrameLayout>
+    <com.google.android.wallet.ui.animation.ImageWithCaptionLottieView android:layout_gravity="center_horizontal" android:id="@id/yodlee_completed_lottie" android:layout_width="wrap_content" android:layout_height="@dimen/wallet_uic_yodlee_progress_image_size" android:layout_marginTop="@dimen/wallet_uic_spacing_medium" android:layout_marginBottom="@dimen/wallet_uic_spacing_medium" />
+    <LinearLayout android:orientation="vertical" android:id="@id/dynamic_challenge_questions" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <include android:id="@id/yodlee_footer_info_message" layout="@layout/view_info_message_text" />
+    <include android:id="@id/yodlee_legal_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="?internalUicNonFormFieldTextStartMargin" android:layout_marginStart="?internalUicNonFormFieldTextStartMargin" layout="@layout/view_legal_message_text" />
+    <LinearLayout android:orientation="vertical" android:id="@id/yodlee_button_container" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

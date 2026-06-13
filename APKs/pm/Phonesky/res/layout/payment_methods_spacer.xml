@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.paymentmethods.view.PaymentMethodsSpacer android:id="@android:id/title" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/divider" android:background="@color/account_separator" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="@dimen/payment_methods_divider_margin_top" android:layout_marginBottom="@dimen/payment_methods_divider_margin_bottom" />
+    <TextView android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/PaymentMethodsPageRowSpacerTitle" />
+</com.google.android.finsky.paymentmethods.view.PaymentMethodsSpacer>

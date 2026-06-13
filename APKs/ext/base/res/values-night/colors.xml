@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">@color/warp_cyan_dark</color>
+    <color name="bg_drawer">@color/bg_secondary</color>
+    <color name="bg_enable_warp_bottom">@color/warp_navy</color>
+    <color name="bg_enable_warp_top">@color/warp_marine</color>
+    <color name="bg_footer">@color/warp_dark_gray</color>
+    <color name="bg_license">@color/bg_primary</color>
+    <color name="bg_log_notification">@color/bg_primary</color>
+    <color name="bg_primary">@color/warp_black</color>
+    <color name="bg_secondary">@color/warp_dark_gray</color>
+    <color name="bg_settings">@color/bg_primary</color>
+    <color name="bg_share_button">@color/warp_gray</color>
+    <color name="bg_snackbar">@color/bg_secondary</color>
+    <color name="bg_toolbar">@color/bg_secondary</color>
+    <color name="bg_warp_settings_item">@color/bg_secondary</color>
+    <color name="button_icons_tint">@color/warp_white</color>
+    <color name="footer_divider">@color/warp_gray</color>
+    <color name="night_sky_gradient_dark">@color/warp_black</color>
+    <color name="night_sky_gradient_light">@color/warp_pale_grey</color>
+    <color name="separator">@color/warp_gray</color>
+    <color name="text_disabled">@color/warp_light_gray</color>
+    <color name="text_normal">@color/warp_white</color>
+</resources>

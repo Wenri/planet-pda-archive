@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <com.google.android.finsky.detailspage.ReviewsSamplesModuleLayout android:orientation="vertical" android:id="@id/reviews_samples_module_layout" android:focusable="true" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="@drawable/play_highlight_overlay_light">
+        <TextView android:textSize="@dimen/content_generic_small_size" android:gravity="center" android:id="@id/reviews_section_title" android:paddingTop="16.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/PlayMediumPlainText" />
+        <LinearLayout android:gravity="right" android:id="@id/review_policy_section" android:paddingLeft="0.0dip" android:paddingTop="@dimen/review_policy_padding" android:paddingRight="@dimen/review_policy_padding" android:paddingBottom="@dimen/review_policy_padding" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.caverock.androidsvg.SVGImageView android:layout_gravity="center_vertical" android:id="@id/info_icon" android:layout_width="16.0dip" android:layout_height="16.0dip" finsky:svg="@raw/ic_info_outline_grey600_24dp" />
+        </LinearLayout>
+        <View android:layout_gravity="bottom|center" android:id="@id/footer_divider" android:background="@color/play_translucent_separator_line" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginLeft="@dimen/details_new_content_margin" android:layout_marginRight="@dimen/details_new_content_margin" />
+        <TextView android:id="@id/all_reviews_footer" android:visibility="gone" android:duplicateParentState="true" style="@style/D30ModuleTextButton" />
+    </com.google.android.finsky.detailspage.ReviewsSamplesModuleLayout>
+    <include layout="@layout/review_policy_tooltip" />
+</FrameLayout>

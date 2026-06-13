@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.frameworkviews.SpacerHeightAwareFrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.recyclerview.PlayRecyclerView android:id="@id/protect_recycler_view" android:paddingBottom="4.0dip" android:fadingEdgeLength="0.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:cacheColorHint="@color/play_white" android:divider="@null" />
+    <ProgressBar android:layout_gravity="center" android:id="@id/global_loading_spinner" android:visibility="gone" android:layout_width="240.0dip" android:layout_height="4.0dip" android:indeterminate="true" android:indeterminateTint="@color/phonesky_apps_primary" style="?android:progressBarStyleHorizontal" />
+</com.google.android.finsky.frameworkviews.SpacerHeightAwareFrameLayout>

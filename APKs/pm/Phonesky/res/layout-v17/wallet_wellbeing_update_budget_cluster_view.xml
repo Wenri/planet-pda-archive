@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.walletwellbeingfragment.clusters.updatebudget.view.WalletWellbeingUpdateBudgetClusterView android:layout_gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/content_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_marginStart="@dimen/update_budget_page_margin" android:layout_marginEnd="@dimen/update_budget_page_margin">
+        <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="false">
+            <TextView android:gravity="top" android:id="@id/budget_currency_symbol" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no" style="@style/WalletWellbeingUpdateBudgetCurrencySymbol" />
+            <EditText android:gravity="center" android:id="@id/budget_text" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/WalletWellbeingUpdateBudgetInputText" />
+        </LinearLayout>
+        <TextView android:gravity="center" android:layout_gravity="center" android:id="@id/budget_helper_text" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/WalletWellbeingUpdateBudgetInputHelperText" />
+    </LinearLayout>
+    <com.google.android.finsky.frameworkviews.PlayActionButtonV2 android:id="@id/save_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/save_button_label" android:layout_alignParentBottom="true" style="@style/TextAppearance.AppCompat.Widget.Button.Colored" />
+    <LinearLayout android:orientation="vertical" android:id="@id/saving_spinner" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ProgressBar android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminate="true" />
+        <TextView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/saving_state_label" />
+    </LinearLayout>
+</com.google.android.finsky.walletwellbeingfragment.clusters.updatebudget.view.WalletWellbeingUpdateBudgetClusterView>

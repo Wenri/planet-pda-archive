@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">홈 탐색</string>
+    <string name="abc_action_bar_home_description_format">%1$s, %2$s</string>
+    <string name="abc_action_bar_home_subtitle_description_format">%1$s, %2$s, %3$s</string>
+    <string name="abc_action_bar_up_description">위로 탐색</string>
+    <string name="abc_action_menu_overflow_description">옵션 더보기</string>
+    <string name="abc_action_mode_done">완료</string>
+    <string name="abc_activity_chooser_view_see_all">전체 보기</string>
+    <string name="abc_activitychooserview_choose_application">앱 선택</string>
+    <string name="abc_capital_off">사용 안함</string>
+    <string name="abc_capital_on">사용</string>
+    <string name="abc_search_hint">검색...</string>
+    <string name="abc_searchview_description_clear">검색어 삭제</string>
+    <string name="abc_searchview_description_query">검색어</string>
+    <string name="abc_searchview_description_search">검색</string>
+    <string name="abc_searchview_description_submit">검색어 보내기</string>
+    <string name="abc_searchview_description_voice">음성 검색</string>
+    <string name="abc_shareactionprovider_share_with">공유 대상</string>
+    <string name="abc_shareactionprovider_share_with_application">%s와(과) 공유</string>
+    <string name="abc_toolbar_collapse_description">접기</string>
+    <string name="search_menu_title">검색</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="agree">동의함</string>
+    <string name="always_wifi_scan_tip_content">WLAN이 해제된 경우에도, 네트워크 위치 서비스 및 애플리케이션에서 WLAN을 찾을 수 있도록 허용합니다.</string>
+    <string name="always_wifi_scan_tip_four">WLAN이 해제된 경우에도 주변 WLAN을 찾을 수 있도록 [네트워크 검색 허용]을 실행합니다.</string>
+    <string name="always_wifi_scan_tip_tittle">항상 검색 허용</string>
+    <string name="app_label">네트워크 위치</string>
+    <string name="app_name">NetworkLocation</string>
+    <string name="close_agree">동의함</string>
+    <string name="close_disagree">동의 안함</string>
+    <string name="disagree">동의 안함</string>
+    <string name="location_close_warning_message">Closed NetworkLocation service will cause any application can not location.</string>
+    <string name="location_first_warning_message">In order to bring you a better user experience, the system will open network location service.</string>
+    <string name="location_warning_message">"You are going to start using the application is developed by baidu, owns, the location of the operating type of application. You will allow Baidu's location service to collect location data. Some data may be stored on your device, and collection may occur even when no apps are running. Applicable data usage fees may apply during this process. But the data collected will be used for location information feedback and improve the performance and accuracy.The following information needs to be collected and processed during use:
+\u0009 ·Device information: IMEI、MAC address、Model、mobile phone system version、SIM card information 
+\u0009 ·Location information: GPS、WLAN list、Base station list"</string>
+    <string name="location_warning_message1">NLP 기능을 설치하고 실행하면 Baidu 위치가 익명의 위치정보를 수집합니다. 이 경우 실행 중인 앱이 없어도 위치정보를 수집합니다. 일부 정보는 디바이스에 저장될 수 있습니다.</string>
+    <string name="location_warning_message2">이 경우 추가 요금이 부과될 수 있습니다. 수집된 정보는 내 위치를 찾고 정확도를 개선하는데 사용됩니다. 내 정보는 타사와 공유되지 않으며 서비스 제공 이외의 다른 용도로 사용되지 않습니다. 다음 정보를 수집합니다.</string>
+    <string name="location_warning_message3">ID, 주변에서 측정되는 WLAN AP의 신호 세기</string>
+    <string name="location_warning_message4">ID, 주변 기지국에서 측정되는 신호 세기(GSM 및 CDMA의 경우)</string>
+    <string name="location_warning_message5">-</string>
+    <string name="location_warning_message_mtk">"NLP (Network Location Provider) 기능이 설치되어 사용 되었을경우, 사용자는 익명의 위치정보를 얻기 위하여 Baidu Map 위치 서비스를 허용할 것입니다. 암호화된 정보들은 사용자의 휴대폰에 암호화 되어 저장될것 입니다. 때로는, 어떠한 응용프로그램이 실행되고 있지 않더라도 정보수집이 발생할수 있습니다. 사용자는 데이터 사용에 대하여 과금을 부과할 것입니다. 수집된 정보는 위치 측정이나 정확도 향상에 사용될 것입니다. 수집된 정보들이 서비스 제공을 제외한 다른 목적을 위하여 사용되지 않을 것을 약속합니다. 수집되는 데이터는 다음과 같습니다. 
+1. 주위로부터 수집된 WLAN AP의 ID와 신호세기. 
+2. 기지국 주위로부터 수집된 ID와 신호세기."</string>
+    <string name="location_warning_message_one">GPS 및/또는 NLP 기능으로 위치 서비스 활성화를 허용합니다.</string>
+    <string name="location_warning_message_three">동의하기 전에 탭하여 콘텐츠 보기</string>
+    <string name="location_warning_message_two">NLP 기능을 설치하고 시작하면 콘텐츠 공급자가 익명으로 된 위치 정보를 수집합니다. 이때 추가 요금이 부과될 수 있습니다.</string>
+    <string name="location_warning_title">Location consent</string>
+    <string name="location_warning_title_close">Location consent</string>
+    <string name="location_warning_title_first">Location consent</string>
+    <string name="never_show_tip">다시 보지 않기</string>
+</resources>

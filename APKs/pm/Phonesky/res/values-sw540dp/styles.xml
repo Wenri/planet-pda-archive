@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="FinskyOverlayTheme" parent="@style/FinskyTheme">
+        <item name="android:windowBackground">@color/play_transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowAnimationStyle">@style/FinskyOverlayTransition</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="LightDialogWhenLarge" parent="@style/Theme.AppCompat.Light.DialogWhenLarge">
+        <item name="delegateToSupportLibAlertDialog">true</item>
+        <item name="gray_400">@color/replay__pal_gray_400</item>
+        <item name="gray_700">@color/replay__pal_gray_700</item>
+        <item name="gray_900">@color/replay__pal_gray_900</item>
+        <item name="textAppearanceBody1">@style/TextAppearanceBody1</item>
+        <item name="textAppearanceBody2">@style/TextAppearanceBody2</item>
+        <item name="textAppearanceButton">@style/TextAppearanceButton</item>
+        <item name="textAppearanceCaption">@style/TextAppearanceCaption</item>
+        <item name="textAppearanceCaption2">@style/TextAppearanceCaption2</item>
+        <item name="textAppearanceDisplay1">@style/TextAppearanceDisplay1</item>
+        <item name="textAppearanceDisplay2">@style/TextAppearanceDisplay2</item>
+        <item name="textAppearanceDisplay3">@style/TextAppearanceDisplay3</item>
+        <item name="textAppearanceHeadline1">@style/TextAppearanceHeadline1</item>
+        <item name="textAppearanceHeadline2">@style/TextAppearanceHeadline2</item>
+        <item name="textAppearanceHeadline3">@style/TextAppearanceHeadline3</item>
+        <item name="textAppearanceHeadline4">@style/TextAppearanceHeadline4</item>
+        <item name="textAppearanceHeadline4Medium">@style/TextAppearanceHeadline4.Medium</item>
+        <item name="textAppearanceHeadline5">@style/TextAppearanceHeadline5</item>
+        <item name="textAppearanceHeadline6">@style/TextAppearanceHeadline6</item>
+        <item name="textAppearanceHeadline6Medium">@style/TextAppearanceHeadline6.Medium</item>
+        <item name="textAppearanceHeadline7">@style/TextAppearanceHeadline7</item>
+        <item name="textAppearanceOverline">@style/TextAppearanceOverline</item>
+        <item name="textAppearanceSubhead1">@style/TextAppearanceSubhead1</item>
+        <item name="textAppearanceSubhead1Medium">@style/TextAppearanceSubhead1.Medium</item>
+        <item name="textAppearanceSubhead2">@style/TextAppearanceSubhead2</item>
+        <item name="textAppearanceSubhead2Medium">@style/TextAppearanceSubhead2.Medium</item>
+        <item name="textAppearanceSubtitle1">@style/TextAppearanceSubtitle1</item>
+        <item name="textAppearanceSubtitle2">@style/TextAppearanceSubtitle2</item>
+        <item name="textAppearanceSubtitle2Medium">@style/TextAppearanceSubtitle2.Medium</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="PlayDetailTitle" parent="@style/PlayPlainText">
+        <item name="android:textSize">@dimen/play_details_title_size</item>
+        <item name="android:textColor">@color/play_primary_text</item>
+    </style>
+    <style name="FinskyOverlayTransition" parent="@android:style/Animation.Translucent">
+        <item name="android:windowEnterAnimation">@android:anim/fade_in</item>
+        <item name="android:windowExitAnimation">@android:anim/fade_out</item>
+    </style>
+</resources>

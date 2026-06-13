@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/enable_warp_top_background" android:paddingTop="32.0dip" android:paddingBottom="30.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="32.0dip" android:paddingEnd="32.0dip">
+            <ImageView android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginBottom="8.0dip" android:src="@drawable/warp_badge_new" />
+            <com.cloudflare.app.presentation.widget.logoview.LogoView android:id="@id/warpWaitlistLogo" android:layout_width="wrap_content" android:layout_height="40.0dip" />
+            <TextView android:textSize="20.0sp" android:textColor="@color/text_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/dialog_enable_warp_title" style="@style/WaitlistLabel.Bold" />
+            <FrameLayout android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                <Button android:textSize="18.0sp" android:id="@id/warpWaitlistJoinBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/enable" android:paddingStart="44.0dip" android:paddingEnd="44.0dip" style="@style/Button.Rounded.Orange" />
+                <ProgressBar android:layout_gravity="center" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </FrameLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/enable_warp_bottom_background" android:paddingTop="30.0dip" android:paddingBottom="32.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="32.0dip" android:paddingEnd="32.0dip">
+            <TextView android:textSize="20.0sp" android:textColor="@color/text_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dialog_enable_warp_subtitle" style="@style/WaitlistLabel.Bold" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/text_regular" android:id="@id/enableWarpDescription" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/dialog_enable_warp_description" style="@style/WaitlistLabel" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

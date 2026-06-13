@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.frameworkviews.RoundedFrameLayout android:id="@id/video_preview_screenshot_item" android:focusable="true" android:descendantFocusability="blocksDescendants" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/rounded_screenshots_half_spacing" android:layout_marginRight="@dimen/rounded_screenshots_half_spacing" android:foreground="@drawable/play_highlight_overlay_light" android:layout_marginStart="@dimen/rounded_screenshots_half_spacing" android:layout_marginEnd="@dimen/rounded_screenshots_half_spacing" finsky:round_rect_corner_radius="@dimen/modular_mdp_screenshots_corner_radius"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <com.google.android.finsky.frameworkviews.ThumbnailImageView android:id="@id/screenshot_content" android:layout_width="wrap_content" android:layout_height="fill_parent" android:foreground="@drawable/play_highlight_overlay_light" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+    <ImageView android:layout_gravity="center" android:id="@id/play_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_movie_play_normal" />
+</com.google.android.finsky.frameworkviews.RoundedFrameLayout>

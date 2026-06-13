@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textColor="@color/action_button_tooltip_text_color" android:gravity="center" android:id="@id/offline_install_tooltip_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/offline_install_install_button_tooltip_max_width" android:maxHeight="@dimen/offline_install_install_button_tooltip_max_height" android:textAlignment="viewStart" style="?textAppearanceCaption"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

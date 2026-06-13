@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="inline_details_show_decide_bar">true</bool>
+    <bool name="inline_details_show_description_module">true</bool>
+    <bool name="inline_details_show_screenshot_dividers">false</bool>
+    <bool name="inline_details_show_title_portrait_layout">true</bool>
+    <bool name="should_center_floating_highlights_banner_content_for_single_banner">true</bool>
+    <bool name="use_larger_banner_height">true</bool>
+</resources>

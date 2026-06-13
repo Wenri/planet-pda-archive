@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="LEMON_transformed_from_string" name="app_long_name">Google Play Market</item>
+    <item type="LEMON_transformed_from_string" name="app_name">Google Play</item>
+    <item type="LEMON_transformed_from_string" name="approval_title">Ma’qullanishi zarur</item>
+    <item type="LEMON_transformed_from_string" name="content_filters3_title">Ota-ona nazorati</item>
+    <item type="LEMON_transformed_from_string" name="details_reviews">Sharhlar</item>
+    <item type="LEMON_transformed_from_string" name="ephemeral_installer_title">Darhol ochiladigan ilova</item>
+    <item type="LEMON_transformed_from_string" name="family_member_settings_title">Foydalanuvchi sozlamalari</item>
+    <item type="LEMON_transformed_from_string" name="instant_apps_excluded_apps_title">Havolalarni boshqarish</item>
+    <item type="LEMON_transformed_from_string" name="instant_apps_settings_title">Google Play Instant</item>
+    <item type="LEMON_transformed_from_string" name="launcher_name">Play Market</item>
+    <item type="LEMON_transformed_from_string" name="menu_play_protect">Play Protect</item>
+    <item type="LEMON_transformed_from_string" name="my_downloads_menu">Mening ilovalarim</item>
+    <item type="LEMON_transformed_from_string" name="notification_settings_title">Bildirishnoma sozlamalari</item>
+    <item type="LEMON_transformed_from_string" name="offer_resolution_dialog_title">Xarid variantlari</item>
+    <item type="LEMON_transformed_from_string" name="payment_methods">To‘lov usullari</item>
+    <item type="LEMON_transformed_from_string" name="perm_access_app_discovery_service_desc">Foydalanuvchiga ilova ichidan turib mavjud ilovalarni ko‘rish imkonini beradi</item>
+    <item type="LEMON_transformed_from_string" name="perm_access_app_discovery_service_label">Google Play ilovalarni qidirish xizmatiga ruxsat</item>
+    <item type="LEMON_transformed_from_string" name="perm_billing_desc">Foydalanuvchi bu ilova yordamida Google Play orqali xaridlarni amalga oshirishi mumkin.</item>
+    <item type="LEMON_transformed_from_string" name="perm_billing_label">Google Play to‘lov tizimi</item>
+    <item type="LEMON_transformed_from_string" name="perm_check_license_desc">Sizda ushbu ilova uchun Google Play litsenziyasi bor-yo‘qligini tekshiradi.</item>
+    <item type="LEMON_transformed_from_string" name="perm_check_license_label">Google Play litsenziyasini tekshirish</item>
+    <item type="LEMON_transformed_from_string" name="perm_p2p_app_install_desc">Foydalanuvchiga Play tomonidan tasdiqlangan P2P ilovalarni o‘rnatishga ruxsat beradi.</item>
+    <item type="LEMON_transformed_from_string" name="perm_p2p_app_install_label">Google Play Peer To Peer App Install API</item>
+    <item type="LEMON_transformed_from_string" name="perm_play_install_referrer_api_desc">Ilovaga oʻrnatish buyrugʻi qayerdan yuborilganligini xabar qiladi.</item>
+    <item type="LEMON_transformed_from_string" name="perm_play_install_referrer_api_label">Play Install Referrer API</item>
+    <item type="LEMON_transformed_from_string" name="permissions_title">Ilova uchun ruxsatlar</item>
+    <item type="LEMON_transformed_from_string" name="purchase_auth_dialog_label">Majburiy tekshiruv</item>
+    <item type="LEMON_transformed_from_string" name="redeem_screen_title">Promokodni ishlatish</item>
+    <item type="LEMON_transformed_from_string" name="review_acquisition_write_review">Sharh yozing</item>
+    <item type="LEMON_transformed_from_string" name="review_dialog_title">Baholang!</item>
+    <item type="LEMON_transformed_from_string" name="send_gift">Sovg‘a yuborish</item>
+    <item type="LEMON_transformed_from_string" name="settings">Sozlamalar</item>
+    <item type="LEMON_transformed_from_string" name="setup_account_title">Sozlashni tugallang</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_apps_step_summary">Bu ilovalar sozlash tugaganidan keyin o‘rnatiladi</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_apps_step_title">Boshqa ilovalarni ham qarab chiqing</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_step_summary">Google xizmatlarida xaridlarni qulay amalga oshiring</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_step_title">To‘lov usulini qo‘shish</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_play_add_fop_title">To‘lov ma’lumotlarini ko‘rsating</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_select_apps_for_device_header">Boshqa qurilmadan ilovalarni qayta tiklang</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_select_device_header">Qurilmani tanlang</item>
+    <item type="LEMON_transformed_from_string" name="switch_family_instrument">Oilaviy to‘lov usulini tanlang</item>
+    <item type="LEMON_transformed_from_string" name="update_subscription_instrument">To‘lov usulini yangilang</item>
+    <item type="LEMON_transformed_from_string" name="verify_app_chooser_label">Tekshirish va o‘rnatish</item>
+    <item type="LEMON_transformed_from_string" name="verify_app_install_scanning">Xavfsizlik muammolari qidirilmoqda…</item>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/warpSettingsContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:animateLayoutChanges="false">
+        <com.cloudflare.app.presentation.widget.CheckableButtonGroup android:orientation="vertical" android:id="@id/settingsAppModeGroup" android:paddingTop="8.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" style="@style/WarpSettingsRow">
+            <com.cloudflare.app.presentation.widget.AppModeRadioButton android:id="@id/settingsAppModeNoWarp" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <View android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:layout_marginStart="48.0dip" style="@style/Separator" />
+            <com.cloudflare.app.presentation.widget.AppModeRadioButton android:id="@id/settingsAppModeWarp" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </com.cloudflare.app.presentation.widget.CheckableButtonGroup>
+        <View style="@style/Separator" />
+        <LinearLayout android:orientation="vertical" android:id="@id/warpPlusButtonsContainer" android:padding="16.0dip" android:visibility="gone" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/upgradeToWarpContainer" android:background="@drawable/rounded_orange_gradient" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:elevation="2.0dip">
+                <TextView android:textSize="18.0sp" android:textColor="@color/text_light" android:id="@id/upgradeToWarpTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/upgrade_to_warp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/text_light" android:gravity="center_horizontal" android:id="@id/upgradeToWarpDescription" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/upgrade_to_warp_description" android:fontFamily="@font/gotham_medium" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/upgradeToWarpTitle" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/premiumTransferContainer" android:background="@drawable/rounded_settings_background" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:elevation="2.0dip">
+                <ImageView android:id="@id/premiumTransferIcon" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/ic_share_invitation" android:tint="@color/text_regular" />
+                <TextView android:textSize="18.0sp" android:textColor="@color/text_regular" android:id="@id/getPremiumDataLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/get_premium_transfer_for_free" android:fontFamily="@font/gotham_medium" android:layout_marginStart="8.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+        <View android:id="@id/manageAccountTopSeparator" android:layout_marginTop="@dimen/settings_section_top_margin" style="@style/Separator" />
+        <TextView android:textAppearance="@style/SettingsRowTitle" android:id="@id/manageAccountBtn" android:text="@string/account" style="@style/WarpSettingsRow" />
+        <View android:id="@id/manageAccountBottomSeparator" style="@style/Separator" />
+        <View style="@style/Separator" />
+        <TextView android:textAppearance="@style/SettingsRowTitle" android:id="@id/moreSettingsBtn" android:text="@string/advanced" style="@style/WarpSettingsRow" />
+        <View style="@style/Separator" />
+        <FrameLayout android:background="@null" android:paddingTop="0.0dip" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" style="@style/WarpSettingsRow">
+            <TextView android:layout_gravity="start|center" android:id="@id/warpSettingsLegalButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="0.0dip" android:text="@string/warp_settings_legal" android:paddingStart="8.0dip" android:paddingEnd="8.0dip" android:layout_marginStart="-8.0dip" style="@style/SettingsLegal" />
+            <TextView android:layout_gravity="end|center" android:id="@id/warpSettingsVersionLabel" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/gotham_medium" style="@style/SettingsLegal" />
+        </FrameLayout>
+    </LinearLayout>
+</ScrollView>

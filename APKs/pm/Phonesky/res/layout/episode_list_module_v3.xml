@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.episodelistv3.view.EpisodeListModuleV3View android:orientation="vertical" android:id="@id/episode_list" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/EpisodeListModuleLayout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/episodes_header" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/d30_module_item_half_vertical_padding">
+            <TextView android:id="@id/episodes_title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/D30ModuleTitle" />
+        </LinearLayout>
+        <com.google.android.finsky.uicomponents.clusterheader.view.ClusterHeaderViewStub android:id="@id/cluster_header" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/episodes" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <View android:id="@id/carat_overlay" android:layout_width="fill_parent" android:layout_height="@dimen/base_new_row_height" android:layout_alignBottom="@id/episodes" style="@style/EpisodeBundleListModuleCaratOverlay" />
+        <com.caverock.androidsvg.SVGImageView android:id="@id/carat" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/episodes" style="@style/EpisodeBundleListModuleCarat" />
+        <View android:id="@id/loading_overlay" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignTop="@id/episodes" android:layout_alignBottom="@id/episodes" style="@style/EpisodeListModuleLoadingOverlay" />
+        <LinearLayout android:orientation="vertical" android:id="@id/error_indicator" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/EpisodeListModuleErrorIndicator">
+            <TextView android:id="@id/error_msg" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/EpisodeListModuleErrorMessage" />
+            <Button android:id="@id/retry_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/episode_list_module_retry_button_top_margin" style="@style/EpisodeListModuleRetryButton" />
+        </LinearLayout>
+    </RelativeLayout>
+</com.google.android.finsky.detailsmodules.modules.episodelistv3.view.EpisodeListModuleV3View>

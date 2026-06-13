@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="d30_use_full_width_single_action_button">false</bool>
+    <bool name="display_categories_in_two_columns">true</bool>
+    <bool name="instant_apps_mdp_two_cta_below_header">false</bool>
+    <bool name="liveops_card_full_wide_mode">true</bool>
+    <bool name="play_can_use_mini_cards">false</bool>
+    <bool name="play_dynamic_column_count">true</bool>
+    <bool name="play_warm_welcome_single_column_shows_graphic">true</bool>
+    <bool name="preinflate_large_count">true</bool>
+    <bool name="setup_wizard_use_tablet_graphic">true</bool>
+    <bool name="show_no_reviews_image">true</bool>
+    <bool name="show_related_queries_spacers">true</bool>
+    <bool name="subnav_use_forced_peaking">false</bool>
+    <bool name="use_overlay_for_screenshot">true</bool>
+    <bool name="use_wide_layout">false</bool>
+    <bool name="wallet_uic_is_tablet">true</bool>
+</resources>

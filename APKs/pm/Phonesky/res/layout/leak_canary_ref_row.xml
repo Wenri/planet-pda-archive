@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.squareup.leakcanary.internal.RowElementLayout android:id="@id/leak_canary_row_layout" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:lib="http://schemas.android.com/apk/res-auto">
+    <com.squareup.leakcanary.internal.DisplayLeakConnectorView android:id="@id/leak_canary_row_connector" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.squareup.leakcanary.internal.MoreDetailsView android:id="@id/leak_canary_row_more" android:layout_width="wrap_content" android:layout_height="wrap_content" lib:leak_canary_plus_color="@color/leak_canary_class_name" />
+    <TextView android:id="@id/leak_canary_row_title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@id/leak_canary_row_details" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</com.squareup.leakcanary.internal.RowElementLayout>

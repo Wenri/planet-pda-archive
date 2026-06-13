@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="editorial_bucket_columns">1</integer>
+    <integer name="fhr_single_card_scroll_duration">500</integer>
+    <integer name="flat_grid_column_count">4</integer>
+    <integer name="liveops_compact_event_description_max_lines">5</integer>
+    <integer name="modular_mdp_description_line_count">1</integer>
+    <integer name="placeholder_max_column_count">10</integer>
+    <integer name="recommended_for_you_cluster_max_column_count">3</integer>
+    <integer name="recommended_for_you_cluster_row_count">1</integer>
+    <integer name="related_items_per_row">3</integer>
+    <integer name="snippets_max_rows">3</integer>
+    <integer name="snippets_per_row">2</integer>
+    <integer name="tabbed_category_cluster_max_column_count">5</integer>
+    <integer name="warm_welcome_card_columns">1</integer>
+</resources>

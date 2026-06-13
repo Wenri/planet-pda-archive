@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.base.view.PreregRewardsFooterView android:orientation="vertical" android:id="@id/prereg_footer_view" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.play.layout.PlayTextView android:textColor="@color/phonesky_apps_primary" android:layout_gravity="center_horizontal" android:id="@id/see_full_terms_button" android:background="@drawable/play_highlight_overlay_light" android:padding="12.0dip" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/details_module_small_padding" android:text="@string/preregistration_milestone_rewards_terms_label" android:textAllCaps="true" style="@style/PreregRewardsMediumText" />
+    <View android:background="@color/play_cards_separator_color" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip">
+        <com.google.android.play.layout.PlayTextView android:id="@id/share_button" android:text="@string/share" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/MilestoneRewardsShareButton" />
+        <com.google.android.play.layout.PlayTextView android:id="@id/share_text" android:paddingLeft="0.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/share_button" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:paddingStart="0.0dip" android:paddingEnd="16.0dip" android:layout_toStartOf="@id/share_button" android:layout_alignParentStart="true" style="@style/PreregRewardsRegularText" />
+    </RelativeLayout>
+</com.google.android.finsky.detailsmodules.base.view.PreregRewardsFooterView>

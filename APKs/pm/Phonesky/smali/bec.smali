@@ -1,0 +1,35 @@
+.class public final Lbec;
+.super Lben;
+.source "SourceFile"
+
+# interfaces
+.implements Lbel;
+
+
+# direct methods
+.method protected constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lben;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Ljava/util/List;
+    .locals 1
+
+    .line 1
+    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final a(Lbep;)V
+    .locals 0
+
+    return-void
+.end method

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.accountfragment.clusters.accountfamilymanage.view.AccountFamilyManageRowView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/AccountRow"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/account_family_medium_text_size" android:textColor="@color/play_fg_primary" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/account_family_margin" android:layout_marginRight="0.0dip" android:singleLine="true" android:requiresFadingEdge="horizontal" />
+</com.google.android.finsky.accountfragment.clusters.accountfamilymanage.view.AccountFamilyManageRowView>

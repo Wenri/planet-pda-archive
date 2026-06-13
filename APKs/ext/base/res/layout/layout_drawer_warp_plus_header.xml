@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/drawerHeader" android:paddingBottom="8.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="26.0sp" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/warp_plus" android:fontFamily="@font/gotham_bold" />
+    <LinearLayout android:orientation="horizontal" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip">
+        <TextView android:textSize="13.0sp" android:gravity="center" android:id="@id/quotaLabel" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/drawer_warp_plus_data_remaining" android:layout_weight="1.0" />
+        <FrameLayout android:clipChildren="false" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <Button android:layout_gravity="center" android:id="@id/inviteBtn" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="40.0dip" style="@style/GetWarpPlusDataBonusButton" />
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

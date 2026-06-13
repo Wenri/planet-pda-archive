@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.richcollection.view.FlatRichCollectionCardView android:orientation="vertical" android:paddingTop="@dimen/rich_collection_card_top_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/FlatCardCluster"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.uicomponents.screenshotscarousel.ScreenshotsCarouselViewStub android:id="@id/screenshots_carousel" android:layout_width="fill_parent" android:layout_height="@dimen/screenshot_carousel_height" />
+    <FrameLayout android:paddingLeft="@dimen/large_padding" android:paddingRight="@dimen/large_padding" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include android:id="@id/install_bar" layout="@layout/install_bar" />
+    </FrameLayout>
+</com.google.android.finsky.stream.controllers.richcollection.view.FlatRichCollectionCardView>

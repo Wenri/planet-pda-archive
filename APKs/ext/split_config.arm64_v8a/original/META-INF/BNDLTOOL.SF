@@ -1,0 +1,20 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA1-Digest-Manifest: dw807XI5XAQjnOO2MmPhS7JL4BI=
+X-Android-APK-Signed: 2
+
+Name: AndroidManifest.xml
+SHA1-Digest: J6i8HnhjqjOynbsllD1cX8PPiW8=
+
+Name: lib/arm64-v8a/libconstant.so
+SHA1-Digest: Hp8+m+KsMFb6L/JTPXWAyLvlNU0=
+
+Name: lib/arm64-v8a/libcrashlytics.so
+SHA1-Digest: 1pCdCpJ5X4C/1sfw2eiOOIDFb0M=
+
+Name: lib/arm64-v8a/libnativetunnel.so
+SHA1-Digest: lLmRe17X86WZ3NdSY20BT1y7+OE=
+
+Name: lib/arm64-v8a/libtun2socks.so
+SHA1-Digest: 9jap+zZQQdRHFBBJLxzb7Z1D1o0=
+

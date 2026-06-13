@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="LEMON_transformed_from_string" name="app_long_name">Google Play Store</item>
+    <item type="LEMON_transformed_from_string" name="app_name">Google Play</item>
+    <item type="LEMON_transformed_from_string" name="approval_title">É necesaria unha aprobación</item>
+    <item type="LEMON_transformed_from_string" name="content_filters3_title">Controis parentais</item>
+    <item type="LEMON_transformed_from_string" name="details_reviews">Recensións</item>
+    <item type="LEMON_transformed_from_string" name="ephemeral_installer_title">Aplicación instantánea</item>
+    <item type="LEMON_transformed_from_string" name="family_member_settings_title">Configuración de membros</item>
+    <item type="LEMON_transformed_from_string" name="instant_apps_excluded_apps_title">Xestionar ligazóns</item>
+    <item type="LEMON_transformed_from_string" name="instant_apps_settings_title">Aplicación instantánea de Google Play</item>
+    <item type="LEMON_transformed_from_string" name="launcher_name">Play Store</item>
+    <item type="LEMON_transformed_from_string" name="menu_play_protect">Play Protect</item>
+    <item type="LEMON_transformed_from_string" name="my_downloads_menu">As aplicacións</item>
+    <item type="LEMON_transformed_from_string" name="notification_settings_title">Configuración de notificacións</item>
+    <item type="LEMON_transformed_from_string" name="offer_resolution_dialog_title">Opcións de compra</item>
+    <item type="LEMON_transformed_from_string" name="payment_methods">Métodos de pago</item>
+    <item type="LEMON_transformed_from_string" name="perm_access_app_discovery_service_desc">Permite ao usuario ver as aplicacións dispoñibles desde esta aplicación.</item>
+    <item type="LEMON_transformed_from_string" name="perm_access_app_discovery_service_label">Acceder a App Discovery Service de Google Play</item>
+    <item type="LEMON_transformed_from_string" name="perm_billing_desc">Permite ao usuario comprar en Google Play desde esta aplicación.</item>
+    <item type="LEMON_transformed_from_string" name="perm_billing_label">Servizo de facturación de Google Play</item>
+    <item type="LEMON_transformed_from_string" name="perm_check_license_desc">Pode comprobar se tes unha licenza para esta aplicación de Google Play.</item>
+    <item type="LEMON_transformed_from_string" name="perm_check_license_label">Comprobación de licenza de Google Play</item>
+    <item type="LEMON_transformed_from_string" name="perm_p2p_app_install_desc">Permite que o usuario instale aplicacións P2P verificadas de Play.</item>
+    <item type="LEMON_transformed_from_string" name="perm_p2p_app_install_label">Google Play Peer To Peer App Install API</item>
+    <item type="LEMON_transformed_from_string" name="perm_play_install_referrer_api_desc">Permite que a aplicación recupere a súa información de referencia de instalación.</item>
+    <item type="LEMON_transformed_from_string" name="perm_play_install_referrer_api_label">Play Install Referrer API</item>
+    <item type="LEMON_transformed_from_string" name="permissions_title">Permisos de aplicacións</item>
+    <item type="LEMON_transformed_from_string" name="purchase_auth_dialog_label">Requirir autenticación</item>
+    <item type="LEMON_transformed_from_string" name="redeem_screen_title">Troca o teu código</item>
+    <item type="LEMON_transformed_from_string" name="review_acquisition_write_review">Escribe unha recensión</item>
+    <item type="LEMON_transformed_from_string" name="review_dialog_title">Valórao.</item>
+    <item type="LEMON_transformed_from_string" name="send_gift">Enviar agasallo</item>
+    <item type="LEMON_transformed_from_string" name="settings">Configuración</item>
+    <item type="LEMON_transformed_from_string" name="setup_account_title">Completar configuración da conta</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_apps_step_summary">As aplicacións instalarase despois de completar a configuración</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_apps_step_title">Revisar aplicacións adicionais</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_step_summary">Desfruta de compras rápidas cos produtos de Google</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_step_title">Engadir método de pago</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_play_add_fop_title">Configurar información de pago</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_select_apps_for_device_header">Restaurar aplicacións do dispositivo</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_select_device_header">Que dispositivo?</item>
+    <item type="LEMON_transformed_from_string" name="switch_family_instrument">Seleccionar método de pago familiar</item>
+    <item type="LEMON_transformed_from_string" name="update_subscription_instrument">Actualiza o método de pago</item>
+    <item type="LEMON_transformed_from_string" name="verify_app_chooser_label">Verificar e instalar</item>
+    <item type="LEMON_transformed_from_string" name="verify_app_install_scanning">Facendo análise de problemas de seguranza…</item>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.whatsnew.view.WhatsNewModuleView android:orientation="vertical" android:id="@id/whats_new_module_view" android:background="@color/play_white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="@drawable/play_highlight_overlay_light"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <com.google.android.finsky.uicomponents.clusterheader.view.ClusterHeaderViewStub android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.google.android.play.layout.PlayTextView android:textColor="?gray_700" android:id="@id/whats_new_body" android:layout_width="fill_parent" android:layout_height="wrap_content" finsky:lastLineOverdrawColor="@color/white" style="?textAppearanceBody2" />
+    <com.google.android.finsky.uicomponents.button.view.LinkButtonViewStub android:layout_gravity="center" android:id="@id/read_more_button" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/d30_text_button_vertical_margin" />
+</com.google.android.finsky.detailsmodules.modules.whatsnew.view.WhatsNewModuleView>

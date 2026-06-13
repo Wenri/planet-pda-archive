@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.inappproducts.view.InAppProductCardView android:orientation="vertical" android:background="@color/play_white" android:layout_width="@dimen/in_app_product_card_minimum_width" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/details_module_xsmall_padding" android:layout_marginRight="@dimen/details_module_xsmall_padding" android:layout_marginStart="@dimen/details_module_xsmall_padding" android:layout_marginEnd="@dimen/details_module_xsmall_padding"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/card_container" android:background="@drawable/rectangle_border_background" android:paddingLeft="@dimen/details_module_medium_padding" android:paddingTop="@dimen/details_module_medium_padding" android:paddingRight="@dimen/details_general_padding_no_divider" android:paddingBottom="@dimen/details_module_medium_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/details_module_medium_padding" android:paddingEnd="@dimen/details_general_padding_no_divider">
+        <TextView android:id="@id/title" style="@style/inAppProductsTitle" />
+        <TextView android:id="@id/description" style="@style/inAppProductsText" />
+        <TextView android:id="@id/price_info" style="@style/InAppProductsSubText" />
+    </LinearLayout>
+</com.google.android.finsky.detailsmodules.modules.inappproducts.view.InAppProductCardView>

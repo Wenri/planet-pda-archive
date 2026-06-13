@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<transitionSet android:transitionOrdering="sequential"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <transitionSet android:transitionOrdering="together">
+        <fade android:fadingMode="fade_out" />
+        <changeBounds />
+    </transitionSet>
+    <fade android:fadingMode="fade_in" />
+</transitionSet>

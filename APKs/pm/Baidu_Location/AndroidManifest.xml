@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.baidu.map.location" platformBuildVersionCode="26" platformBuildVersionName="8.0.0">
+    <provider android:authorities="com.baidu.lbs.preimport.offlinelocationprovider" android:exported="true" android:multiprocess="false" android:name="com.baidu.location.OfflineLocationV1Provider"/>
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS"/>
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS_FULL"/>
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"/>
+    <uses-permission android:name="android.permission.INSTALL_LOCATION_PROVIDER"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.PEERS_MAC_ADDRESS"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <application android:allowClearUserData="false" android:label="@string/app_name" android:persistent="false">
+        <uses-library android:name="com.android.location.provider"/>
+        <service android:enabled="true" android:exported="false" android:name="com.baidu.map.location.BaiduNetworkLocationService" android:visibleToInstantApps="true">
+            <intent-filter>
+                <action android:name="com.android.location.service.v3.NetworkLocationProvider"/>
+                <action android:name="com.android.location.service.v2.NetworkLocationProvider"/>
+                <action android:name="com.google.android.location.NetworkLocationProvider"/>
+                <action android:name="com.qualcomm.services.location.xtwifi.XTWiFiLocationProvider"/>
+                <action android:name="com.google.android.location.GeocodeProvider"/>
+                <action android:name="com.android.location.service.NetworkLocationProvider"/>
+                <action android:name="com.android.location.service.GeocodeProvider"/>
+            </intent-filter>
+            <meta-data android:name="serviceVersion" android:value="10"/>
+        </service>
+        <service android:enabled="true" android:exported="false" android:name="com.baidu.location.f" android:visibleToInstantApps="true">
+            <intent-filter>
+                <action android:name="com.baidu.locationx.service"/>
+            </intent-filter>
+        </service>
+        <service android:name="com.baidu.map.location.NetSwitcherService" android:visibleToInstantApps="true"/>
+        <activity android:configChanges="fontScale|keyboard|keyboardHidden|mcc|mnc|navigation|orientation|screenLayout|touchscreen|uiMode" android:excludeFromRecents="true" android:launchMode="singleTask" android:name="com.baidu.map.location.ConfirmAlertActivity" android:theme="@style/Transparent"/>
+        <activity android:configChanges="fontScale|keyboard|keyboardHidden|mcc|mnc|navigation|orientation|screenLayout|touchscreen|uiMode" android:excludeFromRecents="true" android:launchMode="singleTask" android:name="com.baidu.map.location.ui.ConfirmAlertActivity1" android:theme="@style/Transparent"/>
+        <activity android:configChanges="fontScale|keyboard|keyboardHidden|mcc|mnc|navigation|orientation|screenLayout|touchscreen|uiMode" android:launchMode="singleTask" android:name="com.baidu.map.location.ui.ConfirmFragmentActivity" android:theme="@style/Transparent1"/>
+        <provider android:authorities="com.baidu.map.location.provider.DebugFlag" android:enabled="true" android:exported="true" android:name="com.baidu.map.location.DebugFlagContentProvider"/>
+        <receiver android:name="com.baidu.map.location.LocationModeChangeReceiver">
+            <intent-filter>
+                <action android:name="com.android.settings.location.MODE_CHANGING"/>
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

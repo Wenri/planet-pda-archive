@@ -1,0 +1,46 @@
+.class public final synthetic Lyzm;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lxvf;
+
+
+# instance fields
+.field private final a:Lyyx;
+
+
+# direct methods
+.method public constructor <init>(Lyyx;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lyzm;->a:Lyyx;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/Object;)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lyzm;->a:Lyyx;
+
+    check-cast p1, Lyzp;
+
+    .line 2
+    iget-object v1, v0, Lyyx;->a:Ljava/lang/Object;
+
+    .line 3
+    check-cast v1, Lyzi;
+
+    .line 4
+    iget-object v0, v0, Lyyx;->b:Ljava/lang/String;
+
+    .line 5
+    invoke-interface {p1, v1, v0}, Lyzp;->b(Lyzi;Ljava/lang/String;)V
+
+    return-void
+.end method

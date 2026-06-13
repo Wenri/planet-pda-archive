@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View style="@style/Separator" />
+    <FrameLayout android:id="@id/referFriendBtn" android:background="@drawable/footer_unlimited_background" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/WarpFooterItemRow">
+        <TextView android:textSize="22.0sp" android:textColor="@color/text_unlimited" android:layout_gravity="start|center" android:id="@id/warpFooterPremiumBytesPerReferral" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/gotham_bold" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/text_unlimited" android:layout_gravity="end|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/refer_friend" android:fontFamily="@font/gotham_bold" />
+    </FrameLayout>
+    <View style="@style/Separator" />
+    <FrameLayout android:id="@id/subscribeToWarpBtn" android:background="@drawable/footer_unlimited_background" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/WarpFooterItemRow">
+        <TextView android:textSize="22.0sp" android:textColor="@color/text_unlimited" android:layout_gravity="start|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/unlimited" android:textAllCaps="true" android:fontFamily="@font/gotham_bold" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/text_unlimited" android:layout_gravity="end|center" android:id="@id/warpFooterUnlimitedPriceLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/gotham_bold" />
+    </FrameLayout>
+    <View style="@style/Separator" />
+</merge>

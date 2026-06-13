@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.loyaltyfragment.view.LoyaltySignupView android:background="@color/play_white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/data_view" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.google.android.finsky.stream.loyalty.view.LoyaltyPatternedRecyclerViewBackgroundView android:id="@id/loyalty_signup_background_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.google.android.finsky.recyclerview.PlayRecyclerView android:id="@id/loyalty_signup_recycler_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <include android:id="@id/loyalty_signup_toolbar_background" android:focusable="false" android:visibility="invisible" layout="@layout/loyalty_signup_toolbar_background" />
+    <include android:id="@id/toolbar" android:layout_width="fill_parent" android:layout_height="@dimen/play_search_toolbar_height" layout="@layout/search_toolbar" />
+    <View android:id="@id/loyalty_signup_status_bar_overlay" android:background="@color/play_white" android:focusable="false" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</com.google.android.finsky.loyaltyfragment.view.LoyaltySignupView>

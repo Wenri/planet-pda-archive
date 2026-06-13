@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/cancel_download" android:background="@drawable/play_highlight_overlay_light" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginRight="0.0dip" android:src="@drawable/ic_menu_close_clear_cancel_light" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:contentDescription="@string/content_description_cancel_download" android:layout_marginStart="4.0dip" android:layout_marginEnd="0.0dip" android:layout_alignParentEnd="true" />
+    <TextView android:textColor="?gray_700" android:id="@id/downloading_percentage" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_toLeftOf="@id/cancel_download" android:layout_alignParentTop="true" android:layout_toStartOf="@id/cancel_download" style="?textAppearanceBody2" />
+    <LinearLayout android:orientation="vertical" android:id="@id/download_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="48.0dip" android:layout_toLeftOf="@id/cancel_download" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" android:layout_alignWithParentIfMissing="true" android:layout_toStartOf="@id/cancel_download" android:layout_alignParentStart="true">
+        <TextView android:textColor="?gray_700" android:id="@id/downloading_bytes" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" style="?textAppearanceBody2" />
+        <TextView android:textColor="@color/phonesky_apps_primary" android:id="@id/download_now" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/wait_for_wifi_download_now_text" style="?textAppearanceBody2" />
+        <ProgressBar android:id="@id/progress_bar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:max="100" android:layout_toLeftOf="@id/cancel_download" android:layout_toStartOf="@id/cancel_download" style="?android:progressBarStyleHorizontal" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/install_verified_by_play_protect" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/download_status" android:layout_centerHorizontal="true">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/security_info_icon" android:layout_width="16.0dip" android:layout_height="16.0dip" />
+        <TextView android:textColor="?gray_700" android:layout_gravity="center_vertical" android:padding="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/verified_by_play_protect" android:maxLines="1" style="?textAppearanceBody2" />
+    </LinearLayout>
+</RelativeLayout>

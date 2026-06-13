@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="PromotionCampaignStepImage">
+        <item name="android:scaleType">fitCenter</item>
+    </style>
+    <style name="SetupWizardContentHeight">
+        <item name="android:layout_height">0.0dip</item>
+        <item name="android:layout_weight">0.7</item>
+    </style>
+</resources>

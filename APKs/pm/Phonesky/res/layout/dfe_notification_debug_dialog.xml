@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginRight="24.0dip">
+        <TextView android:textStyle="bold" android:layout_gravity="start" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Notification Type" />
+        <Spinner android:gravity="end" android:layout_gravity="end" android:id="@id/notification_type_selector" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginRight="24.0dip">
+        <TextView android:textStyle="bold" android:layout_gravity="start" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="User Email" />
+        <EditText android:gravity="end" android:layout_gravity="end" android:id="@id/user_email" android:layout_width="fill_parent" android:layout_height="wrap_content" android:inputType="textEmailAddress" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/extra_DEVELOPER_TRIGGERED_ROLLBACK" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginRight="24.0dip">
+            <TextView android:textStyle="bold" android:layout_gravity="start" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Rollback package" />
+            <EditText android:gravity="end" android:layout_gravity="end" android:id="@id/package_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:inputType="textShortMessage" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/extra_USER_NOTIFICATION" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginRight="24.0dip">
+            <TextView android:textStyle="bold" android:layout_gravity="start" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Notification Title" />
+            <EditText android:gravity="end" android:layout_gravity="end" android:id="@id/notification_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:inputType="textShortMessage" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginRight="24.0dip">
+            <TextView android:textStyle="bold" android:layout_gravity="start" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Notification Text" />
+            <EditText android:gravity="end" android:layout_gravity="end" android:id="@id/notification_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:inputType="textShortMessage" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginRight="24.0dip">
+        <Button android:layout_gravity="start" android:id="@id/send_notification" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Send Notification" />
+    </LinearLayout>
+</LinearLayout>

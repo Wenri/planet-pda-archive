@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="d30_use_full_width_single_action_button">false</bool>
+    <bool name="display_categories_in_two_columns">true</bool>
+    <bool name="empty_page_view_show_image">false</bool>
+    <bool name="inline_details_show_decide_bar">false</bool>
+    <bool name="inline_details_show_description_module">false</bool>
+    <bool name="inline_details_show_screenshot_dividers">true</bool>
+    <bool name="inline_details_show_title_portrait_layout">false</bool>
+    <bool name="instant_apps_mdp_two_cta_below_header">false</bool>
+    <bool name="mdp_buttons_expand_whole_width">false</bool>
+    <bool name="show_action_button_in_title_module">true</bool>
+    <bool name="show_no_reviews_image">false</bool>
+    <bool name="stretch_bottom_sheet_container">false</bool>
+    <bool name="subnav_use_forced_peaking">false</bool>
+    <bool name="use_full_width_buttons">false</bool>
+    <bool name="use_wide_layout">true</bool>
+</resources>

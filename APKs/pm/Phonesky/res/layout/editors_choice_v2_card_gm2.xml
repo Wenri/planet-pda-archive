@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.editorschoice.view.EditorsChoiceV2CardView android:orientation="horizontal" android:paddingLeft="@dimen/container_padding" android:paddingTop="@dimen/small_padding" android:paddingRight="@dimen/container_padding" android:paddingBottom="@dimen/small_padding" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="@drawable/play_highlight_round_overlay_light"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.frameworkviews.RoundedCornersDropShadowImageView android:id="@id/banner" android:layout_width="@dimen/editors_choice_v2_card_banner_width" android:layout_height="@dimen/editors_choice_v2_card_banner_height" android:scaleType="fitEnd" />
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/medium_padding" android:layout_marginRight="0.0dip" android:layout_weight="1.0">
+        <com.google.android.play.layout.PlayTextView android:textColor="?gray_900" android:ellipsize="marquee" android:id="@id/editors_choice_v2_card_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/xsmall_padding" android:maxLines="2" android:singleLine="false" style="?textAppearanceSubhead2" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/icon_container" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/editors_choice_v2_card_icon_size" />
+    </LinearLayout>
+</com.google.android.finsky.stream.controllers.editorschoice.view.EditorsChoiceV2CardView>

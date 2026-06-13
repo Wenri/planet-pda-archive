@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.frameworkviews.OutlinedForegroundLinearLayout android:focusable="true" android:layout_width="fill_parent" android:layout_height="@dimen/family_remote_escalation_header_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/family_remote_escalation_title_text_size" android:layout_gravity="center_vertical" android:id="@id/text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/family_library_header_horizontal_margin" android:layout_marginRight="@dimen/family_library_header_horizontal_margin" android:layout_marginStart="@dimen/family_library_header_horizontal_margin" android:layout_marginEnd="@dimen/family_library_header_horizontal_margin" style="@style/PlayMediumPlainText" />
+</com.google.android.finsky.frameworkviews.OutlinedForegroundLinearLayout>

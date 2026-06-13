@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.cloudflare.app.presentation.widget.NightSkyView android:id="@id/backgroundView" android:background="@drawable/nightsky_background_gradient" android:layout_width="fill_parent" android:layout_height="0.0dip" app:density="15" app:layout_constraintBottom_toBottomOf="@id/imageView" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/imageView" android:layout_width="0.0dip" android:layout_height="180.0dip" android:layout_marginTop="32.0dip" android:src="@drawable/onboarding_vpn_dialog" android:scaleType="fitCenter" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ScrollView android:id="@id/contentScrollView" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="16.0dip" android:paddingStart="48.0dip" android:paddingEnd="48.0dip" app:layout_constraintBottom_toTopOf="@id/installButtonContainer" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/imageView">
+        <TextView android:textSize="@dimen/text_regular" android:textColor="@color/text_regular" android:id="@id/content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/install_vpn_profile_description" />
+    </ScrollView>
+    <FrameLayout android:id="@id/installButtonContainer" android:background="@drawable/warp_footer_background" android:padding="20.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+        <Button android:layout_gravity="center" android:id="@id/vpnProfileBtn" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/install_vpn_profile_btn_text" android:textAllCaps="false" style="@style/DayDarkNightOrangeButton" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

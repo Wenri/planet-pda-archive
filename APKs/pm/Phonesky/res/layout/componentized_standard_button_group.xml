@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.uicomponents.buttongroup.view.ButtonGroupView android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxWidth="@dimen/componentized_button_group_max_width" android:minHeight="@dimen/gar_min_touch_target_size"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.uicomponents.button.view.StandardButtonViewStub android:id="@id/first_button" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.google.android.finsky.uicomponents.button.view.StandardButtonViewStub android:id="@id/second_button" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</com.google.android.finsky.uicomponents.buttongroup.view.ButtonGroupView>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 22.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Artwork" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="20px" height="20px" viewBox="0 0 20 20" enable-background="new 0 0 20 20" xml:space="preserve">
+<g>
+	<rect fill="#FFFFFF" fill-opacity="0" width="20" height="20"/>
+	<g>
+		
+			<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="98.109" y1="-9.616" x2="2.4117" y2="-105.3133" gradientTransform="matrix(0.125 0 0 -0.125 -1.75 0.75)">
+			<stop  offset="0" style="stop-color:#00A0FF"/>
+			<stop  offset="6.574452e-03" style="stop-color:#00A1FF"/>
+			<stop  offset="0.2601" style="stop-color:#00BEFF"/>
+			<stop  offset="0.5122" style="stop-color:#00D2FF"/>
+			<stop  offset="0.7604" style="stop-color:#00DFFF"/>
+			<stop  offset="1" style="stop-color:#00E3FF"/>
+		</linearGradient>
+		<path fill="url(#SVGID_1_)" d="M2.4,1.1c-0.2,0.2-0.3,0.6-0.3,1v15.8c0,0.4,0.1,0.8,0.3,1l0.1,0.1l8.8-8.8V10V9.9L2.4,1.1L2.4,1.1
+			z"/>
+		
+			<linearGradient id="SVGID_2_" gradientUnits="userSpaceOnUse" x1="166.7316" y1="-74.0042" x2="28.7551" y2="-74.0042" gradientTransform="matrix(0.125 0 0 -0.125 -1.75 0.75)">
+			<stop  offset="0" style="stop-color:#FFE000"/>
+			<stop  offset="0.4087" style="stop-color:#FFBD00"/>
+			<stop  offset="0.7754" style="stop-color:#FFA500"/>
+			<stop  offset="1" style="stop-color:#FF9C00"/>
+		</linearGradient>
+		<path fill="url(#SVGID_2_)" d="M14.2,13l-2.9-2.9V10V9.9L14.2,7l0.1,0l3.5,2c1,0.6,1,1.5,0,2.1L14.2,13L14.2,13z"/>
+		
+			<linearGradient id="SVGID_3_" gradientUnits="userSpaceOnUse" x1="115.3701" y1="-87.0882" x2="-14.403" y2="-216.8613" gradientTransform="matrix(0.125 0 0 -0.125 -1.75 0.75)">
+			<stop  offset="0" style="stop-color:#FF3A44"/>
+			<stop  offset="1" style="stop-color:#C31162"/>
+		</linearGradient>
+		<path fill="url(#SVGID_3_)" d="M14.3,13l-3-3l-8.9,8.9c0.3,0.3,0.9,0.4,1.5,0L14.3,13"/>
+		
+			<linearGradient id="SVGID_4_" gradientUnits="userSpaceOnUse" x1="15.4123" y1="39.0462" x2="73.3611" y2="-18.9027" gradientTransform="matrix(0.125 0 0 -0.125 -1.75 0.75)">
+			<stop  offset="0" style="stop-color:#32A071"/>
+			<stop  offset="6.850000e-02" style="stop-color:#2DA771"/>
+			<stop  offset="0.4762" style="stop-color:#15CF74"/>
+			<stop  offset="0.8009" style="stop-color:#06E775"/>
+			<stop  offset="1" style="stop-color:#00F076"/>
+		</linearGradient>
+		<path fill="url(#SVGID_4_)" d="M14.3,7L3.9,1.1c-0.6-0.3-1.2-0.3-1.5,0l8.9,8.9L14.3,7z"/>
+		<g>
+			<path opacity="0.2" enable-background="new    " d="M14.2,12.9L3.9,18.8c-0.6,0.3-1.1,0.3-1.4,0l0,0l-0.1,0.1l0,0l0.1,0.1l0,0
+				c0.3,0.3,0.8,0.3,1.4,0L14.2,12.9L14.2,12.9z"/>
+			<path opacity="0.12" enable-background="new    " d="M2.4,18.8c-0.2-0.2-0.3-0.6-0.3-1v0.1c0,0.4,0.1,0.8,0.3,1V18.8L2.4,18.8z"
+				/>
+		</g>
+		<path opacity="0.12" enable-background="new    " d="M17.8,10.9l-3.6,2l0.1,0.1l3.5-2c0.5-0.3,0.7-0.7,0.7-1l0,0
+			C18.5,10.3,18.2,10.7,17.8,10.9z"/>
+		<path opacity="0.25" fill="#FFFFFF" enable-background="new    " d="M3.9,1.2l13.9,7.9c0.5,0.3,0.7,0.6,0.7,0.9l0,0
+			c0-0.4-0.2-0.7-0.7-1L3.9,1.1c-1-0.6-1.8-0.1-1.8,1v0.1C2.1,1.1,2.9,0.6,3.9,1.2z"/>
+	</g>
+</g>
+</svg>

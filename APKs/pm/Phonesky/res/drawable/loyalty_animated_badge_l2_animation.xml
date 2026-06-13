@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector android:drawable="@drawable/loyalty_animated_badge_l2"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <target android:name="mask_1" android:animation="@anim/loyalty_animated_badge_l1_mask_1_animation" />
+    <target android:name="mask_4" android:animation="@anim/loyalty_animated_badge_l1_mask_4_animation" />
+    <target android:name="spec_1" android:animation="@anim/loyalty_animated_badge_l1_spec_1_animation" />
+    <target android:name="spec_2" android:animation="@anim/loyalty_animated_badge_l1_spec_2_animation" />
+    <target android:name="spec_3" android:animation="@anim/loyalty_animated_badge_l1_spec_3_animation" />
+    <target android:name="spec_4" android:animation="@anim/loyalty_animated_badge_l1_spec_4_animation" />
+    <target android:name="spark_2" android:animation="@anim/loyalty_animated_badge_l1_spark_2_animation" />
+    <target android:name="spark_3" android:animation="@anim/loyalty_animated_badge_l1_spark_2_animation" />
+    <target android:name="spark_4" android:animation="@anim/loyalty_animated_badge_l1_spark_4_animation" />
+</animated-vector>

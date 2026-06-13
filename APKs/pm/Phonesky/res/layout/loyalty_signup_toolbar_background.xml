@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/loyalty_signup_toolbar_background" android:background="@color/play_white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@drawable/play_header_list_shadow" android:layout_width="fill_parent" android:layout_height="@dimen/loyalty_shadow_height" android:layout_marginTop="@dimen/play_search_toolbar_height" style="@style/LoyaltyPre21Shadow" />
+</FrameLayout>

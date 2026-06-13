@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.caverock.androidsvg.SVGImageView android:layout_gravity="center_horizontal" android:id="@id/no_events_icon" android:layout_width="140.0dip" android:layout_height="140.0dip" android:contentDescription="@string/no_events" finsky:svg="@raw/liveops_empty_event" />
+        <com.google.android.play.layout.PlayTextView android:textColor="?gray_900" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dip" android:text="@string/no_events" android:singleLine="true" style="?textAppearanceSubtitle2" />
+    </LinearLayout>
+</FrameLayout>

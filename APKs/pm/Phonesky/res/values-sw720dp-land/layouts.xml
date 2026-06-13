@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="layout" name="inline_app_details_direct_install">@layout/inline_app_details_direct_install_portrait</item>
+    <item type="layout" name="inline_details_screenshots_module">@layout/inline_details_screenshots_module_portrait</item>
+    <item type="layout" name="inline_details_title_module">@layout/inline_details_title_module_portrait</item>
+</resources>

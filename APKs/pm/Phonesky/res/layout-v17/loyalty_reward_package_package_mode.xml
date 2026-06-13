@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.loyaltyfragment.view.LoyaltyRewardPackagePackageView android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/out_container" android:layout_width="fill_parent" android:layout_height="fill_parent" android:foreground="@drawable/play_highlight_overlay_action_button_light"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/header_container" android:focusable="false" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="78.0">
+        <com.google.android.finsky.lottieanimation.LottieImageView android:layout_gravity="center" android:id="@id/animation" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" android:adjustViewBounds="true" android:contentDescription="@null" />
+        <include android:layout_gravity="center" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/loyalty_reward_package_reward_mode_header" />
+    </FrameLayout>
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/loyalty_reward_package_page_horizontal_margin" android:layout_marginRight="@dimen/loyalty_reward_package_page_horizontal_margin" android:layout_weight="10.0" android:layout_marginStart="@dimen/loyalty_reward_package_page_horizontal_margin" android:layout_marginEnd="@dimen/loyalty_reward_package_page_horizontal_margin" layout="@layout/loyalty_reward_package_package_mode_caption" />
+    <View android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="12.0" android:contentDescription="@null" />
+</com.google.android.finsky.loyaltyfragment.view.LoyaltyRewardPackagePackageView>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.loyaltysignuptierscluster.view.LoyaltySignupTierCardView android:focusable="true" android:layout_width="@dimen/loyalty_signup_tier_card_width" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/loyalty_signup_tier_card_horizontal_margin" android:layout_marginRight="0.0dip" android:layout_marginStart="@dimen/loyalty_signup_tier_card_horizontal_margin" android:layout_marginEnd="0.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/loyalty_signup_tier_card_border" android:paddingLeft="@dimen/loyalty_signup_tier_card_padding_start" android:paddingTop="@dimen/loyalty_signup_tier_card_padding_top" android:paddingRight="@dimen/loyalty_signup_tier_card_padding_end" android:paddingBottom="@dimen/loyalty_signup_tier_card_padding_bottom" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingStart="@dimen/loyalty_signup_tier_card_padding_start" android:paddingEnd="@dimen/loyalty_signup_tier_card_padding_end">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <com.google.android.play.layout.PlayTextView android:id="@id/loyalty_signup_tier_card_title" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/LoyaltySignupTierCardTitle" />
+                <com.google.android.play.layout.PlayTextView android:id="@id/loyalty_signup_tier_card_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/loyalty_signup_tier_card_subtitle_margin_top" style="@style/LoyaltySignupTierCardSubtitle" />
+            </LinearLayout>
+            <com.google.android.finsky.frameworkviews.ThumbnailImageView android:id="@id/loyalty_signup_tier_card_thumbnail" android:layout_width="@dimen/loyalty_signup_tier_card_icon_size" android:layout_height="@dimen/loyalty_signup_tier_card_icon_size" android:scaleType="fitCenter" android:contentDescription="@null" finsky:fixed_bounds="true" finsky:request_scale_factor="135.99854%" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/loyalty_signup_tier_card_benefit_container" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</com.google.android.finsky.stream.controllers.loyaltysignuptierscluster.view.LoyaltySignupTierCardView>

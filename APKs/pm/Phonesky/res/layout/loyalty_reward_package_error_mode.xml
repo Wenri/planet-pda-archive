@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.loyaltyfragment.view.LoyaltyRewardPackageErrorView android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/loyalty_reward_package_page_horizontal_margin" android:layout_marginRight="@dimen/loyalty_reward_package_page_horizontal_margin" finsky:max_width="@dimen/loyalty_reward_package_page_max_width"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <TextView android:gravity="center" android:layout_gravity="center" android:id="@id/error_message" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/LoyaltyRewardPackageTitle" />
+    <Button android:id="@id/button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/loyalty_reward_package_button_top_margin" style="@style/LoyaltyRewardPackageButton" />
+</com.google.android.finsky.loyaltyfragment.view.LoyaltyRewardPackageErrorView>

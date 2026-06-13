@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.billing.myaccount.layout.AccountSimpleRowView style="@style/AccountRow"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <com.google.android.finsky.frameworkviews.CircularImageView android:id="@id/sub_page_icon" android:padding="8.0dip" android:layout_width="@dimen/family_library_settings_row_icon_size" android:layout_height="@dimen/family_library_settings_row_icon_size" android:layout_marginLeft="@dimen/family_library_settings_row_content_horizontal_margin" android:layout_marginRight="@dimen/family_library_settings_row_icon_right_margin" />
+    <LinearLayout android:orientation="vertical" android:id="@id/title_container" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/family_library_settings_row_content_vertical_margin" android:layout_marginBottom="@dimen/family_library_settings_row_content_vertical_margin" android:layout_weight="1.0">
+        <TextView android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/FamilyLibrarySettingsRowTitle" />
+        <TextView android:id="@id/subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/FamilyLibrarySettingsRowSubtitle" />
+    </LinearLayout>
+</com.google.android.finsky.billing.myaccount.layout.AccountSimpleRowView>

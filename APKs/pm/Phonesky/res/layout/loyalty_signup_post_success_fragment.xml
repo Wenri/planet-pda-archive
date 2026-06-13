@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.loyaltyfragment.view.LoyaltySignupPostSuccessView android:background="@color/play_white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:id="@id/content_container" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:layout_gravity="top" android:orientation="vertical" android:background="@color/play_transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/loyalty_signup_post_success_text_container_horizontal_margin" android:layout_marginTop="@dimen/loyalty_signup_post_success_text_container_top_margin" android:layout_marginRight="@dimen/loyalty_signup_post_success_text_container_horizontal_margin" android:layout_weight="1.0">
+                <com.caverock.androidsvg.SVGImageView android:layout_width="@dimen/loyalty_signup_post_success_icon_size" android:layout_height="@dimen/loyalty_signup_post_success_icon_size" android:scaleType="fitXY" android:contentDescription="@null" finsky:svg="@raw/ic_membership_logo_24dp" />
+                <com.google.android.play.layout.PlayTextView android:gravity="center" android:id="@id/post_success_title" android:paddingTop="@dimen/loyalty_signup_post_success_title_vertical_padding" android:paddingBottom="@dimen/loyalty_signup_post_success_title_vertical_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/loyalty_signup_post_success_title" style="@style/LoyaltySignupPostSuccessTitle" />
+                <com.google.android.play.layout.PlayTextView android:gravity="center" android:id="@id/post_success_body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/loyalty_signup_post_success_body" style="@style/LoyaltySignupPostSuccessBody" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <include android:id="@id/toolbar" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="@dimen/play_search_toolbar_height" layout="@layout/search_toolbar" />
+    <FrameLayout android:id="@id/close_icon_container" android:layout_width="@dimen/play_search_toolbar_height" android:layout_height="@dimen/play_search_toolbar_height" android:layout_marginTop="@dimen/play_status_bar_height">
+        <com.caverock.androidsvg.SVGImageView android:layout_gravity="center" android:layout_width="@dimen/loyalty_signup_post_success_close_button_size" android:layout_height="@dimen/loyalty_signup_post_success_close_button_size" android:scaleType="fitXY" android:contentDescription="@string/close" finsky:svg="@raw/ic_clear" finsky:svg_fill="@color/play_fg_secondary" finsky:svg_stroke="@color/play_fg_secondary" />
+    </FrameLayout>
+</com.google.android.finsky.loyaltyfragment.view.LoyaltySignupPostSuccessView>

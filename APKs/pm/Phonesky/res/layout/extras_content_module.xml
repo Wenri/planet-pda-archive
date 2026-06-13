@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.extrascontent.view.ExtrasContentModuleView android:orientation="vertical" android:background="@color/play_white" android:paddingTop="@dimen/d30_module_layout_vertical_padding" android:paddingBottom="@dimen/d30_module_layout_vertical_padding" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/header" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:ellipsize="end" android:id="@id/cluster_header_deprecated" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/d30_module_item_horizontal_margin" android:layout_marginRight="@dimen/d30_module_item_horizontal_margin" android:layout_marginBottom="@dimen/d30_module_item_vertical_margin" style="@style/D30ModuleTitle" />
+        <com.google.android.finsky.uicomponents.clusterheader.view.ClusterHeaderViewStub android:id="@id/cluster_header" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <com.google.android.finsky.horizontalrecyclerview.HorizontalClusterRecyclerView android:id="@id/extras_content_recycler_view" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</com.google.android.finsky.detailsmodules.modules.extrascontent.view.ExtrasContentModuleView>

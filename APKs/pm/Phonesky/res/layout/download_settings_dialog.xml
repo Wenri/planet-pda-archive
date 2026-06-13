@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/download_settings_dialog_padding_horizontal" android:paddingTop="@dimen/download_settings_dialog_padding_vertical" android:paddingRight="@dimen/download_settings_dialog_padding_horizontal" android:paddingBottom="@dimen/download_settings_dialog_padding_vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RadioGroup android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/download_settings_dialog_margin_vertical_large">
+        <RadioButton android:id="@id/download_settings_now" android:layout_marginBottom="@dimen/download_settings_dialog_margin_vertical_small" android:text="@string/download_settings_value_download_always" android:lineSpacingExtra="4.0sp" style="@style/SettingsDialogButtonStyle" />
+        <RadioButton android:id="@id/download_settings_wait_for_wifi" android:visibility="gone" android:text="@string/download_settings_value_wifi_only" style="@style/SettingsDialogButtonStyle" />
+        <RadioButton android:id="@id/download_settings_ask_everytime" android:visibility="gone" android:layout_marginBottom="@dimen/download_settings_dialog_margin_vertical_small" android:text="@string/download_settings_value_ask_every_time" style="@style/SettingsDialogButtonStyle" />
+    </RadioGroup>
+</LinearLayout>

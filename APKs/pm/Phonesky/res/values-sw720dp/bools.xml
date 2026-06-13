@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="use_fixed_width_pages">true</bool>
+    <bool name="use_full_width_for_details_page">true</bool>
+</resources>

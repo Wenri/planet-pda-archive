@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.uicomponents.decidebar.view.DecideBadgeView android:orientation="vertical" android:id="@id/decide_badge_view" android:descendantFocusability="blocksDescendants" android:layout_width="wrap_content" android:layout_height="wrap_content" android:foreground="@drawable/focus_overlay" android:minHeight="@dimen/modular_mdp_decidebar_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/decide_badge_icon_container" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/DiscoveryBadgeIconContainer">
+        <com.google.android.play.image.FifeImageView android:layout_gravity="center_vertical" android:id="@id/left_icon_image" android:visibility="gone" android:layout_width="@dimen/d30_decidebar_icon_size" android:layout_height="@dimen/d30_decidebar_icon_size" android:layout_marginLeft="0.0dip" android:layout_marginRight="@dimen/d30_decidebar_badge_padding" />
+        <TextView android:id="@id/title_text" style="@style/D30DecideBarTitleText" />
+        <com.google.android.play.image.FifeImageView android:layout_gravity="center_vertical" android:id="@id/right_icon_image" android:visibility="gone" android:layout_width="@dimen/d30_decidebar_icon_size" android:layout_height="@dimen/d30_decidebar_icon_size" android:layout_marginLeft="@dimen/d30_decidebar_badge_padding" android:layout_marginRight="0.0dip" />
+    </LinearLayout>
+    <TextView android:textColor="?gray_700" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/subtitle_text" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?textAppearanceCaption" />
+</com.google.android.finsky.uicomponents.decidebar.view.DecideBadgeView>

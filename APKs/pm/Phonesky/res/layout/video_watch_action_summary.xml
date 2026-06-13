@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.watchaction.view.WatchActionSummaryView android:orientation="vertical" android:id="@id/watch_action_summary" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.uicomponents.button.view.StandardButtonViewStub android:id="@id/watch_action_button" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <include android:id="@id/download_progress_panel" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/details_download_progress" />
+</com.google.android.finsky.detailsmodules.watchaction.view.WatchActionSummaryView>

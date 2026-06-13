@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:playcommon="http://schemas.android.com/apk/res-auto">
+    <com.google.android.play.layout.PlayCardThumbnail android:id="@id/li_thumbnail_frame" android:layout_width="fill_parent" android:layout_height="0.0dip" playcommon:app_thumbnail_padding="0.0dip">
+        <include android:id="@id/li_thumbnail" layout="@layout/play_card_thumbnail" />
+    </com.google.android.play.layout.PlayCardThumbnail>
+    <ImageView android:id="@id/li_overflow" android:focusable="false" android:layout_marginLeft="0.0dip" android:layout_marginTop="@dimen/flat_mini_card_overflow_top_margin" android:layout_marginRight="-10.0dip" android:layout_marginStart="0.0dip" android:layout_marginEnd="-10.0dip" style="@style/FlatCardOverflow" />
+</merge>

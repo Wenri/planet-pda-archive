@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <objectAnimator android:duration="2000" android:repeatCount="infinite" android:repeatMode="restart" android:valueFrom="-7.0dip" android:valueTo="7.0dip" android:propertyName="translationY" />
+    <objectAnimator android:duration="2000" android:repeatCount="infinite" android:repeatMode="restart" android:valueFrom="0f" android:valueTo="1f" android:propertyName="alpha" />
+</set>

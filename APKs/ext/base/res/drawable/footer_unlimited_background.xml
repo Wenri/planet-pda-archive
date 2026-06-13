@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple android:color="@android:color/transparent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <selector>
+            <item android:state_pressed="true">
+                <shape android:shape="rectangle">
+                    <gradient android:startColor="@color/warp_orange" android:endColor="@color/warp_purple" />
+                </shape>
+            </item>
+        </selector>
+    </item>
+</ripple>

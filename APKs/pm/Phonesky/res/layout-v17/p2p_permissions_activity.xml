@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.frameworkviews.MaxWidthLinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:minWidth="@dimen/update_all_dialog_width" finsky:max_width="@dimen/update_all_dialog_width"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/play_highlight_overlay_light" android:paddingLeft="14.0dip" android:paddingTop="14.0dip" android:paddingRight="14.0dip" android:paddingBottom="@dimen/permissions_header_padding" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="14.0dip" android:paddingEnd="14.0dip">
+        <ImageView android:id="@id/application_icon" android:visibility="gone" android:layout_width="50.0dip" android:layout_height="50.0dip" />
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:paddingLeft="10.0dip" android:paddingRight="0.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="-2.0dip" android:layout_weight="1.0" android:paddingStart="10.0dip" android:paddingEnd="0.0dip">
+            <com.google.android.play.layout.PlayTextView android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/LightPurchase_TitleText" />
+            <TextView android:id="@id/subheader" android:paddingLeft="0.0dip" android:paddingRight="16.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/needs_access_to" android:paddingStart="0.0dip" android:paddingEnd="16.0dip" style="@style/LightPurchase_SubtitleText" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.google.android.finsky.frameworkviews.ObservableScrollView android:paddingLeft="14.0dip" android:paddingRight="14.0dip" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:paddingStart="14.0dip" android:paddingEnd="14.0dip">
+        <com.google.android.finsky.permissionui.AppSecurityPermissions android:orientation="vertical" android:id="@id/app_permissions" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </com.google.android.finsky.frameworkviews.ObservableScrollView>
+    <include android:layout_gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginStart="20.0dip" android:layout_marginEnd="20.0dip" layout="@layout/play_button_bar" />
+    <ImageView android:layout_gravity="start" android:id="@id/play_logo" android:paddingLeft="9.0dip" android:paddingTop="5.0dip" android:paddingRight="0.0dip" android:layout_width="120.0dip" android:layout_height="wrap_content" android:src="@drawable/ic_googleplay" android:scaleType="fitCenter" android:importantForAccessibility="no" android:paddingStart="9.0dip" android:paddingEnd="0.0dip" />
+</com.google.android.finsky.frameworkviews.MaxWidthLinearLayout>

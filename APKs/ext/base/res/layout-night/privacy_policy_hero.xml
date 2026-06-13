@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge>
+    <androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <com.cloudflare.app.presentation.widget.NightSkyView android:id="@id/nightSkyView" android:background="@drawable/onboarding_nightsky_background_gradient" android:layout_width="0.0dip" android:layout_height="160.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:id="@id/privacyPolicyHeroImage" android:layout_width="fill_parent" android:layout_height="wrap_content" android:src="@drawable/privacypolicy_dark_1" app:layout_constraintBottom_toBottomOf="@id/nightSkyView" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/privacypolicy_dark_2" android:translationX="-4.0dip" app:layout_constraintBottom_toBottomOf="@id/privacyPolicyHeroImage" app:layout_constraintEnd_toEndOf="@id/privacyPolicyHeroImage" app:layout_constraintStart_toStartOf="@id/privacyPolicyHeroImage" app:layout_constraintTop_toBottomOf="@id/privacyPolicyHeroImage" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

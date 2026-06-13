@@ -1,0 +1,70 @@
+.class final Laihe;
+.super Laigk;
+.source "SourceFile"
+
+
+# instance fields
+.field private final synthetic a:I
+
+.field private final synthetic b:Laigz;
+
+
+# direct methods
+.method varargs constructor <init>(Laigz;Ljava/lang/String;[Ljava/lang/Object;I)V
+    .locals 0
+
+    iput-object p1, p0, Laihe;->b:Laigz;
+
+    iput p4, p0, Laihe;->a:I
+
+    invoke-direct {p0, p2, p3}, Laigk;-><init>(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Laihe;->b:Laigz;
+
+    .line 2
+    iget-object v0, v0, Laigz;->k:Laiie;
+
+    .line 3
+    invoke-interface {v0}, Laiie;->c()V
+
+    iget-object v0, p0, Laihe;->b:Laigz;
+
+    monitor-enter v0
+
+    :try_start_0
+    iget-object v1, p0, Laihe;->b:Laigz;
+
+    .line 4
+    iget-object v1, v1, Laigz;->r:Ljava/util/Set;
+
+    .line 5
+    iget v2, p0, Laihe;->a:I
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    invoke-interface {v1, v2}, Ljava/util/Set;->remove(Ljava/lang/Object;)Z
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method

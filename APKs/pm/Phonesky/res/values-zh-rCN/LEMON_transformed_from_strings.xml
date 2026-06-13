@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="LEMON_transformed_from_string" name="app_long_name">Google Play 商店</item>
+    <item type="LEMON_transformed_from_string" name="app_name">Google Play</item>
+    <item type="LEMON_transformed_from_string" name="approval_title">需要获得批准</item>
+    <item type="LEMON_transformed_from_string" name="content_filters3_title">家长控制</item>
+    <item type="LEMON_transformed_from_string" name="details_reviews">评价</item>
+    <item type="LEMON_transformed_from_string" name="ephemeral_installer_title">免安装应用</item>
+    <item type="LEMON_transformed_from_string" name="family_member_settings_title">成员设置</item>
+    <item type="LEMON_transformed_from_string" name="instant_apps_excluded_apps_title">管理链接</item>
+    <item type="LEMON_transformed_from_string" name="instant_apps_settings_title">Google Play 免安装体验</item>
+    <item type="LEMON_transformed_from_string" name="launcher_name">Play 商店</item>
+    <item type="LEMON_transformed_from_string" name="menu_play_protect">Play 保护机制</item>
+    <item type="LEMON_transformed_from_string" name="my_downloads_menu">我的应用</item>
+    <item type="LEMON_transformed_from_string" name="notification_settings_title">通知设置</item>
+    <item type="LEMON_transformed_from_string" name="offer_resolution_dialog_title">购买选项</item>
+    <item type="LEMON_transformed_from_string" name="payment_methods">付款方式</item>
+    <item type="LEMON_transformed_from_string" name="perm_access_app_discovery_service_desc">允许用户在此应用内查看可用的应用。</item>
+    <item type="LEMON_transformed_from_string" name="perm_access_app_discovery_service_label">使用 Google Play App Discovery Service</item>
+    <item type="LEMON_transformed_from_string" name="perm_billing_desc">允许用户在此应用中通过 Google Play 购买商品。</item>
+    <item type="LEMON_transformed_from_string" name="perm_billing_label">Google Play 结算服务</item>
+    <item type="LEMON_transformed_from_string" name="perm_check_license_desc">可检查您是否通过 Google Play 购买了此应用的许可。</item>
+    <item type="LEMON_transformed_from_string" name="perm_check_license_label">Google Play 许可检查</item>
+    <item type="LEMON_transformed_from_string" name="perm_p2p_app_install_desc">允许用户安装已经过 Play 验证的点对点应用。</item>
+    <item type="LEMON_transformed_from_string" name="perm_p2p_app_install_label">Google Play Peer To Peer App Install API</item>
+    <item type="LEMON_transformed_from_string" name="perm_play_install_referrer_api_desc">允许应用检索自身的安装引荐来源信息。</item>
+    <item type="LEMON_transformed_from_string" name="perm_play_install_referrer_api_label">Play Install Referrer API</item>
+    <item type="LEMON_transformed_from_string" name="permissions_title">应用访问授权</item>
+    <item type="LEMON_transformed_from_string" name="preferences_license_title">开放源代码许可</item>
+    <item type="LEMON_transformed_from_string" name="purchase_auth_dialog_label">何时需验证身份：</item>
+    <item type="LEMON_transformed_from_string" name="redeem_screen_title">兑换代码</item>
+    <item type="LEMON_transformed_from_string" name="review_acquisition_write_review">撰写评价</item>
+    <item type="LEMON_transformed_from_string" name="review_dialog_title">评分！</item>
+    <item type="LEMON_transformed_from_string" name="send_gift">发送礼物</item>
+    <item type="LEMON_transformed_from_string" name="settings">设置</item>
+    <item type="LEMON_transformed_from_string" name="setup_account_title">完成帐号设置</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_apps_step_summary">应用将在设置完成后安装</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_apps_step_title">查看其他应用</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_step_summary">在各种 Google 产品中畅享快速结帐服务</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_step_title">添加付款方式</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_play_add_fop_title">设置付款信息</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_select_apps_for_device_header">从所选设备恢复应用</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_select_device_header">哪一部设备？</item>
+    <item type="LEMON_transformed_from_string" name="switch_family_instrument">选择家庭付款方式</item>
+    <item type="LEMON_transformed_from_string" name="update_subscription_instrument">更新付款方式</item>
+    <item type="LEMON_transformed_from_string" name="verify_app_chooser_label">验证并安装</item>
+    <item type="LEMON_transformed_from_string" name="verify_app_install_scanning">正在扫描安全问题…</item>
+</resources>

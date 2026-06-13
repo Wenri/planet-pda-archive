@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.loyaltysignupimagecluster.view.LoyaltySignupImageClusterView android:focusable="false" android:layout_width="fill_parent" android:layout_height="@dimen/loyalty_signup_image_cluster_height" android:layout_marginLeft="@dimen/loyalty_signup_image_cluster_margin_horizontal" android:layout_marginRight="@dimen/loyalty_signup_image_cluster_margin_horizontal" android:layout_marginBottom="@dimen/loyalty_signup_image_cluster_bottom_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <com.google.android.finsky.frameworkviews.ThumbnailImageView android:layout_gravity="center" android:id="@id/loyalty_signup_image_cluster_image_banner" android:layout_width="wrap_content" android:layout_height="fill_parent" android:scaleType="center" android:contentDescription="@null" finsky:request_scale_factor="135.99854%" />
+</com.google.android.finsky.stream.controllers.loyaltysignupimagecluster.view.LoyaltySignupImageClusterView>

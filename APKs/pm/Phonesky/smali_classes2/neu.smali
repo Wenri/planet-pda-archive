@@ -1,0 +1,218 @@
+.class public final Lneu;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field private a:Ljava/lang/Boolean;
+
+.field private b:Ljava/lang/Boolean;
+
+.field private c:Ljava/lang/Boolean;
+
+.field private d:Ljava/lang/Boolean;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method constructor <init>(B)V
+    .locals 0
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Z)Lneu;
+    .locals 0
+
+    .line 1
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lneu;->a:Ljava/lang/Boolean;
+
+    return-object p0
+.end method
+
+.method public final a()Lnev;
+    .locals 5
+
+    .line 2
+    iget-object v0, p0, Lneu;->a:Ljava/lang/Boolean;
+
+    const-string v1, ""
+
+    if-nez v0, :cond_0
+
+    const-string v0, " includeInstantApps"
+
+    invoke-virtual {v1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 3
+    :cond_0
+    iget-object v0, p0, Lneu;->b:Ljava/lang/Boolean;
+
+    if-nez v0, :cond_1
+
+    invoke-static {v1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, " includeAndroidModules"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 4
+    :cond_1
+    iget-object v0, p0, Lneu;->c:Ljava/lang/Boolean;
+
+    if-nez v0, :cond_2
+
+    invoke-static {v1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, " includeApps"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 5
+    :cond_2
+    iget-object v0, p0, Lneu;->d:Ljava/lang/Boolean;
+
+    if-nez v0, :cond_3
+
+    invoke-static {v1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, " includeOnlyInstalledApps"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 6
+    :cond_3
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_5
+
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    const-string v2, "Missing required properties:"
+
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    move-result v3
+
+    if-nez v3, :cond_4
+
+    new-instance v1, Ljava/lang/String;
+
+    invoke-direct {v1, v2}, Ljava/lang/String;-><init>(Ljava/lang/String;)V
+
+    goto :goto_0
+
+    .line 12
+    :cond_4
+    invoke-virtual {v2, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 6
+    :goto_0
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    .line 7
+    :cond_5
+    new-instance v0, Lneq;
+
+    iget-object v1, p0, Lneu;->a:Ljava/lang/Boolean;
+
+    invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v1
+
+    iget-object v2, p0, Lneu;->b:Ljava/lang/Boolean;
+
+    invoke-virtual {v2}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v2
+
+    iget-object v3, p0, Lneu;->c:Ljava/lang/Boolean;
+
+    invoke-virtual {v3}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v3
+
+    iget-object v4, p0, Lneu;->d:Ljava/lang/Boolean;
+
+    invoke-virtual {v4}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v4
+
+    invoke-direct {v0, v1, v2, v3, v4}, Lneq;-><init>(ZZZZ)V
+
+    return-object v0
+.end method
+
+.method public final b(Z)Lneu;
+    .locals 0
+
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lneu;->b:Ljava/lang/Boolean;
+
+    return-object p0
+.end method
+
+.method public final c(Z)Lneu;
+    .locals 0
+
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lneu;->c:Ljava/lang/Boolean;
+
+    return-object p0
+.end method
+
+.method public final d(Z)Lneu;
+    .locals 0
+
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lneu;->d:Ljava/lang/Boolean;
+
+    return-object p0
+.end method

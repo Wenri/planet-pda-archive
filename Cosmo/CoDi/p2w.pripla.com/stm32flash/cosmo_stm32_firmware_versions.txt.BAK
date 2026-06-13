@@ -1,0 +1,31 @@
+#this file is located www.planetcom.co.uk/stm32flash/cosmo_stm32_
+#this file is used to track Cosmo Communicator ST32 firmware (code and resource)
+#comments lines start with #
+#L (location) line says which is the root folder for all ST firmware
+
+L:http://www.planetcom.co.uk/stm32flash
+
+#F line shows flash version device, protocol, major version, minor version 
+# followed by internal relative flash path , then 
+F:V1,1,1,0:fw-1110/flash-int0.bin:fw-1110/flash-ext0.bin
+F:V1,1,1,1:fw-1111/flash-int1.bin:fw-1111/flash-ext1.bin
+F:V1,1,1,2:fw-1112/flash-int2.bin:fw-1112/flash-ext2.bin
+F:V1,1,1,3:fw-1113/flash-int3.bin:fw-1113/flash-ext3.bin
+F:V1,1,2,0:fw-1120/flash-int20.bin:fw-1120/flash-ext20.bin
+F:V1,1,2,1:fw-1121/flash-int21.bin:fw-1121/flash-ext21.bin
+
+
+#A lines used to match Android versions with latest flash version
+#comments
+#A:android firmware version:allowedstversion:allowedstversion:allowedstversion....
+
+A:Cosmo-Android-9fw:V1,1,1,0:V1,1,1,1:V1,1,1,2
+A:Cosmo-Android-9fw2:V1,1,1,2:V1,1,1,3
+A:Cosmo-Android-9fw23:V1,1,2,0
+A:Cosmo-Android-9fw24:V1,1,2,1
+
+#end
+E:
+
+
+

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/flat_card_cluster_container" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.uicomponents.clusterheader.view.ClusterHeaderViewStub android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.google.android.finsky.horizontalrecyclerview.HorizontalClusterRecyclerView android:id="@id/cluster_content" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

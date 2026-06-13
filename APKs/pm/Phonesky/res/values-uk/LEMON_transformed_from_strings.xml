@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="LEMON_transformed_from_string" name="app_long_name">Google Play Маркет</item>
+    <item type="LEMON_transformed_from_string" name="app_name">Google Play</item>
+    <item type="LEMON_transformed_from_string" name="approval_title">Потрібне схвалення</item>
+    <item type="LEMON_transformed_from_string" name="content_filters3_title">Батьківський контроль</item>
+    <item type="LEMON_transformed_from_string" name="details_reviews">Відгуки</item>
+    <item type="LEMON_transformed_from_string" name="ephemeral_installer_title">Додаток із миттєвим запуском</item>
+    <item type="LEMON_transformed_from_string" name="family_member_settings_title">Налаштування учасників</item>
+    <item type="LEMON_transformed_from_string" name="instant_apps_excluded_apps_title">Керуйте посиланнями</item>
+    <item type="LEMON_transformed_from_string" name="instant_apps_settings_title">Додаток Google Play із миттєвим запуском</item>
+    <item type="LEMON_transformed_from_string" name="launcher_name">Play Маркет</item>
+    <item type="LEMON_transformed_from_string" name="menu_play_protect">Play Захист</item>
+    <item type="LEMON_transformed_from_string" name="my_downloads_menu">Мої додатки</item>
+    <item type="LEMON_transformed_from_string" name="notification_settings_title">Налаштування сповіщень</item>
+    <item type="LEMON_transformed_from_string" name="offer_resolution_dialog_title">Варіанти покупки</item>
+    <item type="LEMON_transformed_from_string" name="payment_methods">Способи оплати</item>
+    <item type="LEMON_transformed_from_string" name="perm_access_app_discovery_service_desc">Користувач може переглядати доступні додатки в цьому додатку.</item>
+    <item type="LEMON_transformed_from_string" name="perm_access_app_discovery_service_label">Доступ до служби пошуку додатків Google Play</item>
+    <item type="LEMON_transformed_from_string" name="perm_billing_desc">Дозволяє користувачеві купувати товари з Google Play через цю програму.</item>
+    <item type="LEMON_transformed_from_string" name="perm_billing_label">Служба платежів Google Play</item>
+    <item type="LEMON_transformed_from_string" name="perm_check_license_desc">Може перевіряти наявність у вас ліцензії для цієї програми з Google Play.</item>
+    <item type="LEMON_transformed_from_string" name="perm_check_license_label">Перевірка ліцензії Google Play</item>
+    <item type="LEMON_transformed_from_string" name="perm_p2p_app_install_desc">Користувач може встановлювати перевірені додатки з Play на однорангові пристрої.</item>
+    <item type="LEMON_transformed_from_string" name="perm_p2p_app_install_label">API встановлення додатків із Google Play на однорангові пристрої</item>
+    <item type="LEMON_transformed_from_string" name="perm_play_install_referrer_api_desc">Додаток може отримувати інформацію про джерело посилання на своє встановлення.</item>
+    <item type="LEMON_transformed_from_string" name="perm_play_install_referrer_api_label">Play Install Referrer API</item>
+    <item type="LEMON_transformed_from_string" name="permissions_title">Дозволи для додатка</item>
+    <item type="LEMON_transformed_from_string" name="preferences_license_title">Ліцензії відкритого коду</item>
+    <item type="LEMON_transformed_from_string" name="purchase_auth_dialog_label">Автентифікація</item>
+    <item type="LEMON_transformed_from_string" name="redeem_screen_title">Активуйте свій код</item>
+    <item type="LEMON_transformed_from_string" name="review_acquisition_write_review">Напишіть відгук</item>
+    <item type="LEMON_transformed_from_string" name="review_dialog_title">Оцініть!</item>
+    <item type="LEMON_transformed_from_string" name="send_gift">Надіслати подарунок</item>
+    <item type="LEMON_transformed_from_string" name="settings">Налаштування</item>
+    <item type="LEMON_transformed_from_string" name="setup_account_title">Налаштуйте обліковий запис</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_apps_step_summary">Додатки буде встановлено, коли завершиться налаштування</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_apps_step_title">Переглянути інші додатки</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_step_summary">Швидко оплачуйте покупки в продуктах Google</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_step_title">Додати спосіб оплати</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_play_add_fop_title">Укажіть платіжні дані</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_select_apps_for_device_header">Відновлення додатків із пристрою</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_select_device_header">Який пристрій?</item>
+    <item type="LEMON_transformed_from_string" name="switch_family_instrument">Виберіть сімейний спосіб оплати</item>
+    <item type="LEMON_transformed_from_string" name="update_subscription_instrument">Оновити спосіб оплати</item>
+    <item type="LEMON_transformed_from_string" name="verify_app_chooser_label">Перевірити та встановити</item>
+    <item type="LEMON_transformed_from_string" name="verify_app_install_scanning">Перевірка на наявність проблем із безпекою…</item>
+</resources>

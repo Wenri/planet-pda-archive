@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.editorialreview.view.EditorialReviewModuleView android:background="@color/play_white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.frameworkviews.ForegroundLinearLayout android:orientation="vertical" android:id="@id/editorial_review_module" android:foreground="@drawable/play_highlight_overlay_light" style="@style/D30ModuleLayout">
+        <com.google.android.finsky.uicomponents.clusterheader.view.ClusterHeaderViewStub android:id="@id/cluster_header" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <LinearLayout android:orientation="vertical" android:id="@id/key_points_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/d30_module_layout_padding" />
+    </com.google.android.finsky.frameworkviews.ForegroundLinearLayout>
+</com.google.android.finsky.detailsmodules.modules.editorialreview.view.EditorialReviewModuleView>

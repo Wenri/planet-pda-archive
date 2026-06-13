@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="LEMON_transformed_from_string" name="app_long_name">متجر Google Play</item>
+    <item type="LEMON_transformed_from_string" name="app_name">Google Play</item>
+    <item type="LEMON_transformed_from_string" name="approval_title">الموافقة مطلوبة</item>
+    <item type="LEMON_transformed_from_string" name="content_filters3_title">أدوات الرقابة الأبوية</item>
+    <item type="LEMON_transformed_from_string" name="details_reviews">التعليقات</item>
+    <item type="LEMON_transformed_from_string" name="ephemeral_installer_title">تطبيق فوري</item>
+    <item type="LEMON_transformed_from_string" name="family_member_settings_title">إعدادات أفراد العائلة</item>
+    <item type="LEMON_transformed_from_string" name="instant_apps_excluded_apps_title">إدارة الروابط</item>
+    <item type="LEMON_transformed_from_string" name="instant_apps_settings_title">تطبيقات Google Play الفورية</item>
+    <item type="LEMON_transformed_from_string" name="launcher_name">متجر Play</item>
+    <item type="LEMON_transformed_from_string" name="menu_play_protect">Play للحماية</item>
+    <item type="LEMON_transformed_from_string" name="my_downloads_menu">تطبيقاتي</item>
+    <item type="LEMON_transformed_from_string" name="notification_settings_title">إعدادات الإشعارات</item>
+    <item type="LEMON_transformed_from_string" name="offer_resolution_dialog_title">خيارات الشراء</item>
+    <item type="LEMON_transformed_from_string" name="payment_methods">طرق الدفع</item>
+    <item type="LEMON_transformed_from_string" name="perm_access_app_discovery_service_desc">السماح للمستخدم بالاطلاع على التطبيقات المتاحة من داخل هذا التطبيق.</item>
+    <item type="LEMON_transformed_from_string" name="perm_access_app_discovery_service_label">الوصول إلى خدمة Google Play App Discovery</item>
+    <item type="LEMON_transformed_from_string" name="perm_billing_desc">للسماح للمستخدم بشراء العناصر عبر Google Play من داخل هذا التطبيق.</item>
+    <item type="LEMON_transformed_from_string" name="perm_billing_label">خدمة فوترة Google Play</item>
+    <item type="LEMON_transformed_from_string" name="perm_check_license_desc">يمكن التحقق من وجود ترخيص لهذا التطبيق من Google Play.</item>
+    <item type="LEMON_transformed_from_string" name="perm_check_license_label">التحقق من الترخيص في Google Play</item>
+    <item type="LEMON_transformed_from_string" name="perm_p2p_app_install_desc">للسماح للمستخدم بتثبيت تطبيقات P2P التي تم التحقق منها في Play</item>
+    <item type="LEMON_transformed_from_string" name="perm_p2p_app_install_label">واجهة تثبيت تطبيقات مشاركة الموارد في Google Play</item>
+    <item type="LEMON_transformed_from_string" name="perm_play_install_referrer_api_desc">السماح للتطبيق باسترداد معلومات عن مصدر تثبيته.</item>
+    <item type="LEMON_transformed_from_string" name="perm_play_install_referrer_api_label">واجهة برمجة التطبيقات لمُحيل التثبيت في Play</item>
+    <item type="LEMON_transformed_from_string" name="permissions_title">أذونات التطبيق</item>
+    <item type="LEMON_transformed_from_string" name="preferences_license_title">تراخيص البرامج المفتوحة المصدر</item>
+    <item type="LEMON_transformed_from_string" name="purchase_auth_dialog_label">طلب المصادقة</item>
+    <item type="LEMON_transformed_from_string" name="redeem_screen_title">استرداد الرمز</item>
+    <item type="LEMON_transformed_from_string" name="review_acquisition_write_review">كتابة تعليق</item>
+    <item type="LEMON_transformed_from_string" name="review_dialog_title">قيّمه!</item>
+    <item type="LEMON_transformed_from_string" name="send_gift">إرسال هدية</item>
+    <item type="LEMON_transformed_from_string" name="settings">الإعدادات</item>
+    <item type="LEMON_transformed_from_string" name="setup_account_title">إكمال إعداد الحساب</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_apps_step_summary">سيتم تثبيت التطبيقات بعد اكتمال الإعداد</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_apps_step_title">مراجعة تطبيقات إضافية</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_step_summary">الاستمتاع بسداد الرسوم بسرعة عبر منتجات Google</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_step_title">إضافة طريقة دفع</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_play_add_fop_title">إعداد معلومات الدفع</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_select_apps_for_device_header">استعادة التطبيقات من الجهاز</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_select_device_header">أي جهاز؟</item>
+    <item type="LEMON_transformed_from_string" name="switch_family_instrument">تحديد طريقة دفع العائلة</item>
+    <item type="LEMON_transformed_from_string" name="update_subscription_instrument">تحديث طريقة الدفع</item>
+    <item type="LEMON_transformed_from_string" name="verify_app_chooser_label">التحقق والتثبيت</item>
+    <item type="LEMON_transformed_from_string" name="verify_app_install_scanning">جارٍ الفحص بحثًا عن المشكلات الأمنية…</item>
+</resources>

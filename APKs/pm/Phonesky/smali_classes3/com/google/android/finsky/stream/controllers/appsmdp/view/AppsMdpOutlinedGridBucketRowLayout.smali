@@ -1,0 +1,66 @@
+.class public Lcom/google/android/finsky/stream/controllers/appsmdp/view/AppsMdpOutlinedGridBucketRowLayout;
+.super Lcom/google/android/finsky/stream/base/view/OutlinedGridBucketRowLayout;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    invoke-direct {p0, p1, v0}, Lcom/google/android/finsky/stream/controllers/appsmdp/view/AppsMdpOutlinedGridBucketRowLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0, p1, p2}, Lcom/google/android/finsky/stream/base/view/OutlinedGridBucketRowLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method protected final onFinishInflate()V
+    .locals 2
+
+    .line 1
+    invoke-super {p0}, Lcom/google/android/finsky/stream/base/view/OutlinedGridBucketRowLayout;->onFinishInflate()V
+
+    .line 2
+    invoke-static {p0}, Lafba;->b(Landroid/view/View;)V
+
+    const/4 v0, 0x0
+
+    .line 3
+    invoke-virtual {p0, v0}, Lcom/google/android/finsky/frameworkviews/BucketRowLayout;->setContentHorizontalPadding(I)V
+
+    const/4 v1, 0x1
+
+    invoke-virtual {p0, v0, v1}, Lqpt;->a(IZ)V
+
+    invoke-virtual {p0, v0, v0}, Lqpt;->a(IZ)V
+
+    invoke-virtual {p0, v0}, Lqpt;->setBottomPadding(I)V
+
+    .line 4
+    invoke-virtual {p0}, Landroid/widget/LinearLayout;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    const v1, 0x7f07032c
+
+    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v0
+
+    .line 5
+    invoke-virtual {p0, v0}, Lcom/google/android/finsky/stream/base/view/OutlinedGridBucketRowLayout;->setDividerSize(I)V
+
+    return-void
+.end method

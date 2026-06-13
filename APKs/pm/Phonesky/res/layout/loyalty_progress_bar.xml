@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.loyalty.view.LoyaltyProgressBar android:id="@id/progress_bar" android:layout_width="fill_parent" android:layout_height="@dimen/loyalty_progress_bar_height" android:importantForAccessibility="no" style="@android:style/Widget.ProgressBar.Horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

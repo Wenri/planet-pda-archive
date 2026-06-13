@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.view.JpkrFlatMiniTopChartsClusterView android:id="@id/jpkr_flat_mini_top_charts" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/FlatNoBottomPaddingCardCluster"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.uicomponents.clusterheader.view.ClusterHeaderViewStub android:id="@id/cluster_header" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <include android:id="@id/cluster_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/cluster_header" layout="@layout/jpkr_flat_mini_top_charts_cluster_content" />
+    <include android:id="@id/toggle_tooltip" android:visibility="invisible" layout="@layout/jpkr_mini_top_charts_toggle_tooltip" />
+</com.google.android.finsky.stream.controllers.view.JpkrFlatMiniTopChartsClusterView>

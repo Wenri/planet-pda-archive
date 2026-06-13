@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="TextStyle.Replay.Body.1.Scaling" parent="@style/TextStyle.Replay.Body.1">
+        <item name="android:textSize">18.0sp</item>
+        <item name="android:lineSpacingExtra">5.0sp</item>
+    </style>
+    <style name="TextStyle.Replay.Body.2.Scaling" parent="@style/TextStyle.Replay.Body.2">
+        <item name="android:textSize">16.0sp</item>
+        <item name="android:lineSpacingExtra">5.0sp</item>
+    </style>
+    <style name="TextStyle.Replay.Caption.2" parent="@style/TextStyle.Replay.Caption">
+        <item name="android:textSize">14.0sp</item>
+    </style>
+    <style name="TextStyle.Replay.Caption.Scaling" parent="@style/TextStyle.Replay.Caption">
+        <item name="android:textSize">14.0sp</item>
+        <item name="android:lineSpacingExtra">4.0sp</item>
+    </style>
+    <style name="TextStyle.Replay.Display.1.Scaling" parent="@style/TextStyle.Replay.Display.1">
+        <item name="android:textSize">66.0sp</item>
+        <item name="android:lineSpacingExtra">-8.0sp</item>
+    </style>
+    <style name="TextStyle.Replay.Display.2.Scaling" parent="@style/TextStyle.Replay.Display.2">
+        <item name="android:textSize">58.0sp</item>
+        <item name="android:lineSpacingExtra">-10.0sp</item>
+    </style>
+    <style name="TextStyle.Replay.Display.3.Scaling" parent="@style/TextStyle.Replay.Display.3">
+        <item name="android:textSize">46.0sp</item>
+        <item name="android:lineSpacingExtra">-4.0sp</item>
+    </style>
+    <style name="TextStyle.Replay.Headline.1.Scaling" parent="@style/TextStyle.Replay.Headline.1">
+        <item name="android:textSize">38.0sp</item>
+        <item name="android:lineSpacingExtra">-3.0sp</item>
+    </style>
+    <style name="TextStyle.Replay.Headline.2.Scaling" parent="@style/TextStyle.Replay.Headline.2">
+        <item name="android:textSize">34.0sp</item>
+        <item name="android:lineSpacingExtra">-1.0sp</item>
+    </style>
+    <style name="TextStyle.Replay.Headline.3.Scaling" parent="@style/TextStyle.Replay.Headline.3">
+        <item name="android:textSize">30.0sp</item>
+        <item name="android:lineSpacingExtra">0.0sp</item>
+    </style>
+    <style name="TextStyle.Replay.Headline.4.Scaling" parent="@style/TextStyle.Replay.Headline.4">
+        <item name="android:textSize">26.0sp</item>
+        <item name="android:lineSpacingExtra">2.0sp</item>
+    </style>
+    <style name="TextStyle.Replay.Headline.5.Scaling" parent="@style/TextStyle.Replay.Headline.5">
+        <item name="android:textSize">24.0sp</item>
+        <item name="android:lineSpacingExtra">0.0sp</item>
+    </style>
+    <style name="TextStyle.Replay.Headline.6.Scaling" parent="@style/TextStyle.Replay.Headline.6">
+        <item name="android:textSize">20.0sp</item>
+        <item name="android:lineSpacingExtra">1.0sp</item>
+    </style>
+    <style name="TextStyle.Replay.Overline.Scaling" parent="@style/TextStyle.Replay.Overline">
+        <item name="android:textSize">13.0sp</item>
+        <item name="android:lineSpacingExtra">3.0sp</item>
+    </style>
+    <style name="TextStyle.Replay.Subhead.1.Scaling" parent="@style/TextStyle.Replay.Subhead.1">
+        <item name="android:textSize">18.0sp</item>
+        <item name="android:lineSpacingExtra">4.0sp</item>
+    </style>
+    <style name="TextStyle.Replay.Subhead.2.Scaling" parent="@style/TextStyle.Replay.Subhead.2">
+        <item name="android:textSize">16.0sp</item>
+        <item name="android:lineSpacingExtra">2.0sp</item>
+    </style>
+    <style name="TextStyle.Replay.Subtitle.1.Scaling" parent="@style/TextStyle.Replay.Subtitle.1">
+        <item name="android:textSize">18.0sp</item>
+        <item name="android:lineSpacingExtra">5.0sp</item>
+    </style>
+    <style name="TextStyle.Replay.Subtitle.2.Scaling" parent="@style/TextStyle.Replay.Subtitle.2">
+        <item name="android:textSize">16.0sp</item>
+        <item name="android:lineSpacingExtra">3.0sp</item>
+    </style>
+    <style name="Widget.Design.TabLayout" parent="@style/Base.Widget.Design.TabLayout">
+        <item name="tabGravity">center</item>
+        <item name="tabMode">fixed</item>
+    </style>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.refundandflag.view.RefundPolicyAndFlagContentModuleView android:gravity="center_vertical" android:orientation="vertical" android:id="@id/flag_row" android:paddingLeft="@dimen/details_module_xsmall_padding" android:paddingTop="8.0dip" android:paddingRight="0.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/d30_module_layout_padding" android:layout_marginRight="@dimen/d30_module_layout_padding" android:minHeight="48.0dip" android:layout_weight="1.0" android:paddingStart="@dimen/details_module_xsmall_padding" android:paddingEnd="0.0dip" android:layout_marginStart="@dimen/d30_module_layout_padding" android:layout_marginEnd="@dimen/d30_module_layout_padding"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/refund" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="@drawable/focus_overlay">
+        <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/ic_refund_gray_24dp" android:scaleType="fitCenter" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/refund_policy_title" style="@style/RefundAndFlagText" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/flag" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="@drawable/focus_overlay">
+        <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/ic_flagcontent" android:scaleType="fitCenter" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/flagging_title" style="@style/RefundAndFlagText" />
+    </LinearLayout>
+</com.google.android.finsky.detailsmodules.modules.refundandflag.view.RefundPolicyAndFlagContentModuleView>

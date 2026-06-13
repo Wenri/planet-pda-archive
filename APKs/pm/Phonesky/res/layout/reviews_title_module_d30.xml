@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.reviewstitle.view.ReviewsTitleModuleView android:orientation="vertical" android:id="@id/reviews_title_message_module" android:background="@color/play_white" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="@drawable/play_highlight_overlay_light"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:svgimageview="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/review_title_module_font_size" android:ellipsize="end" android:id="@id/reviews_section_title" android:paddingTop="@dimen/review_title_vertical_padding" android:paddingBottom="@dimen/review_title_vertical_padding" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/d30_reviews_section_title" android:layout_toLeftOf="@id/info_icon" style="@style/D30ModuleTitle" />
+            <com.caverock.androidsvg.SVGImageView android:id="@id/info_icon" android:layout_width="@dimen/d30_review_title_info_icon_size" android:layout_height="@dimen/d30_review_title_info_icon_size" android:scaleType="fitXY" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/review_policy_info_icon_description" svgimageview:svg="@raw/ic_info_outline_grey600_24dp" />
+        </RelativeLayout>
+        <include layout="@layout/review_policy_tooltip" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/content_generic_small_size" android:id="@id/no_reviews_label" android:paddingBottom="@dimen/review_consumption_module_footer_vertical_padding" android:focusable="true" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_reviews_label" style="@style/D30ModuleBodyText" />
+</com.google.android.finsky.detailsmodules.modules.reviewstitle.view.ReviewsTitleModuleView>

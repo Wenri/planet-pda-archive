@@ -1,0 +1,225 @@
+.class public final Laava;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static synthetic a(I)Ljava/lang/String;
+    .locals 0
+
+    packed-switch p0, :pswitch_data_0
+
+    const-string p0, "null"
+
+    return-object p0
+
+    :pswitch_0
+    const-string p0, "FLOAT_ARRAY"
+
+    return-object p0
+
+    :pswitch_1
+    const-string p0, "NULL_VALUE"
+
+    return-object p0
+
+    :pswitch_2
+    const-string p0, "ASSET_INDEX"
+
+    return-object p0
+
+    :pswitch_3
+    const-string p0, "LONG_ARRAY"
+
+    return-object p0
+
+    :pswitch_4
+    const-string p0, "STRING_ARRAY"
+
+    return-object p0
+
+    :pswitch_5
+    const-string p0, "ARRAY_LIST"
+
+    return-object p0
+
+    :pswitch_6
+    const-string p0, "DATA_BUNDLE"
+
+    return-object p0
+
+    :pswitch_7
+    const-string p0, "BOOLEAN"
+
+    return-object p0
+
+    :pswitch_8
+    const-string p0, "BYTE"
+
+    return-object p0
+
+    :pswitch_9
+    const-string p0, "INT"
+
+    return-object p0
+
+    :pswitch_a
+    const-string p0, "LONG"
+
+    return-object p0
+
+    :pswitch_b
+    const-string p0, "FLOAT"
+
+    return-object p0
+
+    :pswitch_c
+    const-string p0, "DOUBLE"
+
+    return-object p0
+
+    :pswitch_d
+    const-string p0, "STRING"
+
+    return-object p0
+
+    :pswitch_e
+    const-string p0, "BYTE_ARRAY"
+
+    return-object p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_e
+        :pswitch_d
+        :pswitch_c
+        :pswitch_b
+        :pswitch_a
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public static b(I)I
+    .locals 0
+
+    packed-switch p0, :pswitch_data_0
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :pswitch_0
+    const/16 p0, 0xf
+
+    return p0
+
+    :pswitch_1
+    const/16 p0, 0xe
+
+    return p0
+
+    :pswitch_2
+    const/16 p0, 0xd
+
+    return p0
+
+    :pswitch_3
+    const/16 p0, 0xc
+
+    return p0
+
+    :pswitch_4
+    const/16 p0, 0xb
+
+    return p0
+
+    :pswitch_5
+    const/16 p0, 0xa
+
+    return p0
+
+    :pswitch_6
+    const/16 p0, 0x9
+
+    return p0
+
+    :pswitch_7
+    const/16 p0, 0x8
+
+    return p0
+
+    :pswitch_8
+    const/4 p0, 0x7
+
+    return p0
+
+    :pswitch_9
+    const/4 p0, 0x6
+
+    return p0
+
+    :pswitch_a
+    const/4 p0, 0x5
+
+    return p0
+
+    :pswitch_b
+    const/4 p0, 0x4
+
+    return p0
+
+    :pswitch_c
+    const/4 p0, 0x3
+
+    return p0
+
+    :pswitch_d
+    const/4 p0, 0x2
+
+    return p0
+
+    :pswitch_e
+    const/4 p0, 0x1
+
+    return p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_e
+        :pswitch_d
+        :pswitch_c
+        :pswitch_b
+        :pswitch_a
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method

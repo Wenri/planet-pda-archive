@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.orderhistory.view.OrderHistoryBundleItemRowView android:id="@id/order_history_row" style="@style/OrderHistoryRow"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <com.google.android.play.layout.PlayCardThumbnail android:id="@id/li_thumbnail_frame" android:layout_width="@dimen/lassen_row_thumbnail_size" android:layout_height="@dimen/lassen_row_thumbnail_size" android:layout_marginLeft="0.0dip" android:layout_marginTop="@dimen/order_history_row_spacing" android:layout_marginRight="@dimen/order_history_row_spacing" android:layout_marginStart="0.0dip" android:layout_marginEnd="@dimen/order_history_row_spacing" finsky:app_thumbnail_padding="0.0dip">
+        <include android:id="@id/li_thumbnail" layout="@layout/play_card_thumbnail_view" />
+    </com.google.android.play.layout.PlayCardThumbnail>
+    <TextView android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/order_history_row_spacing" android:layout_toLeftOf="@id/primary_button" android:layout_toRightOf="@id/li_thumbnail_frame" android:layout_toStartOf="@id/primary_button" android:layout_toEndOf="@id/li_thumbnail_frame" style="@style/LassenRowTitle" />
+    <com.google.android.finsky.frameworkviews.LoggingActionButton android:id="@id/primary_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/order_history_row_spacing" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" style="@style/LassenRowButton" />
+</com.google.android.finsky.stream.controllers.orderhistory.view.OrderHistoryBundleItemRowView>

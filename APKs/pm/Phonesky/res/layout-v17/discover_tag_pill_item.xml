@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center" android:id="@id/discover_tag_pill_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/gar_min_touch_target_size" android:minHeight="@dimen/d30_discover_tag_touch_target_min_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.detailsmodules.modules.title3.view.DiscoverTagView android:gravity="center" android:layout_gravity="center" android:id="@id/discover_tag_view" style="@style/D30DiscoverTagPill">
+        <TextView android:textColor="?gray_700" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/tag_title" android:paddingLeft="@dimen/d30_discover_tag_pill_text_horizontal_padding" android:paddingRight="@dimen/d30_discover_tag_pill_text_horizontal_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/d30_discover_tag_max_width" android:maxLines="1" android:singleLine="true" android:paddingStart="@dimen/d30_discover_tag_pill_text_horizontal_padding" android:paddingEnd="@dimen/d30_discover_tag_pill_text_horizontal_padding" style="?textAppearanceCaption" />
+    </com.google.android.finsky.detailsmodules.modules.title3.view.DiscoverTagView>
+</FrameLayout>

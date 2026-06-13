@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.play.layout.PlayTextView android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layoutDirection="locale" finsky:allowsCompactLineSpacing="true" style="@style/PlayLightText"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto" />

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.paymentmethods.view.PaymentMethodsExistingInstrumentRowView android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/PaymentMethodsPageRow"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.play.image.FifeImageView android:id="@id/image_icon" android:layout_width="@dimen/payment_methods_row_icon_width" android:layout_height="@dimen/payment_methods_row_icon_height" />
+    <LinearLayout android:orientation="vertical" android:id="@id/title_container" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/payment_methods_row_text_margin_left" android:layout_marginRight="@dimen/payment_methods_row_text_margin_right" style="@style/PaymentMethodsPageRowTitle" />
+        <TextView android:id="@id/subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/payment_methods_row_text_margin_left" android:layout_marginRight="@dimen/payment_methods_row_text_margin_right" style="@style/PaymentMethodsPageRowSubTitle" />
+        <TextView android:id="@id/byline" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/payment_methods_row_text_margin_left" android:layout_marginRight="@dimen/payment_methods_row_text_margin_right" style="@style/PaymentMethodsPageRowErrorByLine" />
+    </LinearLayout>
+    <TextView android:id="@id/edit_button" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/PaymentMethodsPageRowEditButton" />
+</com.google.android.finsky.paymentmethods.view.PaymentMethodsExistingInstrumentRowView>

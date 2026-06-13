@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.uicomponents.screenshotscarousel.itemview.ScreenshotView android:focusable="true" android:layout_width="wrap_content" android:layout_height="fill_parent" android:foreground="@drawable/focus_overlay" android:adjustViewBounds="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

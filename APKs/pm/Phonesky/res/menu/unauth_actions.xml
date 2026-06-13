@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/auto_update_option" android:title="@string/auto_update_google_apps" android:checkable="true" finsky:showAsAction="never" />
+    <item android:id="@id/play_protect_option" android:visible="false" android:title="@string/menu_play_protect" />
+</menu>

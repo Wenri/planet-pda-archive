@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.frameworkviews.MaxWidthLinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/caption_container" android:layout_width="fill_parent" android:layout_height="wrap_content" finsky:max_width="@dimen/loyalty_reward_package_page_max_width"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <TextView android:gravity="center" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/LoyaltyRewardPackageTitle" />
+    <TextView android:gravity="center" android:id="@id/subtitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/loyalty_reward_package_package_mode_caption_subtitle_top_margin" style="@style/LoyaltyRewardPackageCaptionSubtitle" />
+</com.google.android.finsky.frameworkviews.MaxWidthLinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/SettingsRowTitle" android:id="@id/privacyBtn" android:text="@string/privacy_policy" style="@style/SettingsRow" />
+    <View style="@style/Separator" />
+    <TextView android:textAppearance="@style/SettingsRowTitle" android:id="@id/termsBtn" android:text="@string/terms_of_service" style="@style/SettingsRow" />
+    <View style="@style/Separator" />
+    <TextView android:textAppearance="@style/SettingsRowTitle" android:id="@id/thirdPartyBtn" android:text="@string/third_party_licenses" style="@style/SettingsRow" />
+    <View style="@style/Separator" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/text_dimmed" android:id="@id/versionTv" style="@style/SettingsRow" />
+</LinearLayout>

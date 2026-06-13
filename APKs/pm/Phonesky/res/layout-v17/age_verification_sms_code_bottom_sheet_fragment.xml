@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingStart="16.0dip" android:paddingEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <EditText android:textSize="@dimen/play_purchase_bottom_sheet_edit_text_large_size" android:id="@id/code_entry" android:paddingBottom="17.0dip" android:layout_width="156.0dip" android:layout_height="wrap_content" android:layout_marginTop="48.0dip" android:lines="1" android:inputType="phone|textNoSuggestions" android:textAlignment="center" />
+        <TextView android:textSize="@dimen/play_purchase_bottom_sheet_tertiary_size" android:textColor="@color/bottom_sheet_error_text_color" android:id="@id/error" android:paddingTop="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <Button android:textSize="@dimen/play_purchase_bottom_sheet_secondary_size" android:id="@id/resend_button" android:background="@android:color/transparent" android:paddingTop="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:textAllCaps="false" />
+    </LinearLayout>
+</LinearLayout>

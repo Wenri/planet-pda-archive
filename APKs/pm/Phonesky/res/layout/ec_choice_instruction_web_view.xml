@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.ecchoice.view.EcChoiceInstructionView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/logo_header" android:background="@color/play_transparent" android:paddingTop="@dimen/ec_choice_header_margin" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ec_choice_header_margin" android:layout_marginTop="@dimen/ec_choice_header_play_logo_vertical_margin" android:layout_marginRight="@dimen/ec_choice_header_margin" android:layout_marginBottom="@dimen/ec_choice_header_play_logo_vertical_margin" android:contentDescription="@string/dev_triggered_update_blocking_logo_label"
+      xmlns:android="http://schemas.android.com/apk/res/android">
+        <ImageView android:layout_width="@dimen/play_cluster_header_icon_size" android:layout_height="@dimen/play_cluster_header_icon_size" android:layout_marginLeft="@dimen/ec_choice_header_play_icon_left_margin" android:layout_marginRight="0.0dip" android:src="@drawable/play_store_144px" />
+        <ImageView android:layout_width="wrap_content" android:layout_height="@dimen/play_cluster_header_icon_size" android:layout_marginLeft="@dimen/ec_choice_header_play_logo_left_margin" android:layout_marginRight="0.0dip" android:src="@drawable/logo_googleplay" />
+    </LinearLayout>
+    <android.webkit.WebView android:id="@id/ec_web_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ec_choice_web_view_margin" android:layout_marginRight="@dimen/ec_choice_web_view_margin"
+      xmlns:android="http://schemas.android.com/apk/res/android" />
+</com.google.android.finsky.ecchoice.view.EcChoiceInstructionView>

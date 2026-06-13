@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <com.caverock.androidsvg.SVGImageView android:layout_gravity="center" android:id="@android:id/icon" android:layout_width="@dimen/payment_methods_empty_image_width" android:layout_height="@dimen/payment_methods_empty_image_height" android:layout_marginTop="@dimen/payment_methods_empty_image_margin_top" android:layout_marginBottom="@dimen/payment_methods_empty_image_margin_bottom" android:scaleType="center" finsky:svg="@raw/payment_methods_empty_state" />
+    <TextView android:id="@android:id/text1" android:paddingLeft="@dimen/payment_methods_row_padding_left" android:paddingRight="@dimen/payment_methods_row_padding_right" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/payment_methods_empty_text_margin_bottom" style="@style/PaymentMethodsPageEmptyText" />
+</LinearLayout>

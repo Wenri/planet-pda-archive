@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hint_imei1">IMEI1</string>
+    <string name="hint_imei2">IMEI2</string>
+    <string name="set_imei1">conjunto IMEI1</string>
+    <string name="set_imei2">conjunto IMEI2</string>
+    <string name="written_success_title">Prompt</string>
+    <string name="written_success_msg">El IMEI es escrito con exito, despues del reinicio para tomar efecto.</string>
+    <string name="set_imei_ok">Ok</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="TextStyle.Replay.Caption.2" parent="@style/TextStyle.Replay.Caption">
+        <item name="android:textSize">12.0sp</item>
+    </style>
+</resources>

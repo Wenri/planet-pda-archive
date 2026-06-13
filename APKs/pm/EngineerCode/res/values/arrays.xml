@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calibration_item">
+        <item>Please choose</item>
+        <item>Calibration error 20%</item>
+        <item>Calibration error 30%</item>
+        <item>Calibration error 40%</item>
+        <item>Restore</item>
+    </string-array>
+</resources>

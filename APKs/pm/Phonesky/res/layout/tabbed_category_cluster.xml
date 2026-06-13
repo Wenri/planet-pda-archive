@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.tabbedcategory.view.TabbedCategoryClusterView android:gravity="center" android:orientation="vertical" android:background="@drawable/play_white_with_highlight" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/FlatCardCluster"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/content_data_view" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include android:visibility="gone" layout="@layout/flat_card_cluster_header" />
+        <com.google.android.finsky.peekabletab.PeekableTabLayout android:layout_gravity="top" android:id="@id/all_categories_tab_layout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/default_tab_layout_height" android:minHeight="@dimen/default_tab_layout_min_height" finsky:tabIndicatorHeight="@dimen/default_tab_indicator_height" finsky:tabMinWidth="0.0dip" finsky:tabMode="scrollable" finsky:tabPaddingEnd="@dimen/default_tab_horizontal_padding" finsky:tabPaddingStart="@dimen/default_tab_horizontal_padding" finsky:tabTextAppearance="@style/DefaultTabTextAppearance" />
+        <include android:id="@id/header_layout_divider" android:visibility="gone" layout="@layout/horizontal_divider" />
+        <com.google.android.finsky.viewpager.WrapContentHeightViewPager android:id="@id/all_categories_content_viewpager" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <include android:layout_gravity="center" android:id="@id/loading_indicator" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/loading_indicator" />
+</com.google.android.finsky.stream.controllers.tabbedcategory.view.TabbedCategoryClusterView>

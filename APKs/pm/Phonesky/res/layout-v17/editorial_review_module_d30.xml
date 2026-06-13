@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.editorialreview.view.EditorialReviewModuleView android:background="@color/play_white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.google.android.play.image.FifeImageView android:id="@id/background_image" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        <com.google.android.finsky.frameworkviews.ForegroundLinearLayout android:orientation="vertical" android:id="@id/editorial_review_module" android:layout_marginLeft="@dimen/d30_module_layout_padding" android:layout_marginRight="@dimen/d30_module_layout_padding" android:foreground="@drawable/play_highlight_overlay_light" android:layout_marginStart="@dimen/d30_module_layout_padding" android:layout_marginEnd="@dimen/d30_module_layout_padding" style="@style/D30ModuleLayout">
+            <com.google.android.finsky.uicomponents.clusterheader.view.ClusterHeaderViewStub android:id="@id/cluster_header" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <LinearLayout android:orientation="vertical" android:id="@id/key_points_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/d30_module_layout_padding" />
+            <TextView android:id="@id/footer_message" android:text="@string/d30_read_more" android:contentDescription="@string/read_more_content_description" style="@style/D30ModuleTextButton" />
+        </com.google.android.finsky.frameworkviews.ForegroundLinearLayout>
+    </FrameLayout>
+</com.google.android.finsky.detailsmodules.modules.editorialreview.view.EditorialReviewModuleView>

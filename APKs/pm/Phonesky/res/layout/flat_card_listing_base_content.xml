@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <com.google.android.play.layout.PlayCardThumbnail android:id="@id/li_thumbnail_frame" android:layout_width="@dimen/flat_listing_thumbnail_size" android:layout_height="wrap_content" android:layout_marginLeft="0.0dip" android:layout_marginTop="@dimen/flat_listing_inner_margin" android:layout_marginRight="@dimen/flat_listing_inner_margin" android:layout_marginBottom="@dimen/flat_listing_inner_margin">
+        <include android:id="@id/li_thumbnail" layout="@layout/play_card_thumbnail" />
+    </com.google.android.play.layout.PlayCardThumbnail>
+    <com.google.android.play.layout.PlayTextView android:textColor="?gray_900" android:ellipsize="marquee" android:id="@id/li_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" style="?textAppearanceSubtitle2" />
+    <com.google.android.finsky.playcard.FadingEdgeTextView android:textColor="?gray_700" android:ellipsize="marquee" android:id="@id/li_fading_edge_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" style="?textAppearanceCaption" />
+    <com.google.android.finsky.frameworkviews.DecoratedTextView android:textColor="?gray_700" android:ellipsize="marquee" android:id="@id/li_subtitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" style="?textAppearanceCaption" />
+    <ImageView android:id="@id/li_overflow" android:focusable="false" android:nextFocusLeft="@id/play_card" android:layout_marginLeft="0.0dip" android:layout_marginTop="@dimen/flat_listing_overflow_margin_top" android:layout_marginRight="@dimen/flat_listing_overflow_margin_end" style="@style/FlatCardOverflow" />
+</merge>

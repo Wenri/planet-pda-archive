@@ -1,0 +1,44 @@
+.class public final Lyxg;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Laijx;
+
+
+# instance fields
+.field private final a:Lyxb;
+
+
+# direct methods
+.method public constructor <init>(Lyxb;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lyxg;->a:Lyxb;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic a()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    .line 2
+    iget-object v0, p0, Lyxg;->a:Lyxb;
+
+    .line 3
+    invoke-virtual {v0}, Lyxb;->a()Z
+
+    move-result v0
+
+    .line 4
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    return-object v0
+.end method

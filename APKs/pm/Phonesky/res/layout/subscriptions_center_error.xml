@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:paddingTop="@dimen/subscription_center_background_view_padding_top" android:paddingBottom="@dimen/subscription_center_background_view_padding_bottom" android:layout_width="@dimen/subscription_center_background_view_width" android:layout_height="wrap_content">
+        <com.caverock.androidsvg.SVGImageView android:layout_width="@dimen/subscription_center_background_image_size" android:layout_height="@dimen/subscription_center_background_image_size" android:scaleType="center" android:contentDescription="@null" finsky:svg="@raw/subscriptions_center_error_background" />
+        <TextView android:gravity="center_horizontal" android:id="@id/subscriptions_center_error_description" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/subscription_center_error_message_margin" style="@style/SubscriptionsCenterErrorDescription" />
+        <com.google.android.finsky.frameworkviews.PlayActionButtonV2 android:id="@id/see_current_subscriptions_button" style="@style/Play_Purchase_ActionButton" />
+    </LinearLayout>
+</ScrollView>

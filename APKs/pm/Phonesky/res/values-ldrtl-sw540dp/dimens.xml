@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="dimen" name="overlay_end_margin_percent">0.12</item>
+    <item type="dimen" name="overlay_start_margin_percent">0.88</item>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="?uicFormListStartEndPadding" android:paddingRight="?uicFormListStartEndPadding" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/UicClickableItem"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RadioButton android:id="@id/radio_button" android:background="@null" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/wallet_uic_radio_button_top_bottom_padding" android:layout_marginRight="@dimen/wallet_uic_radio_button_width_to_text" android:layout_marginBottom="@dimen/wallet_uic_radio_button_top_bottom_padding" />
+    <LinearLayout android:orientation="vertical" android:paddingLeft="?internalUicNonFormFieldTextStartMargin" android:paddingRight="?internalUicNonFormFieldTextStartMargin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/wallet_uic_radio_button_text_top_bottom_padding" android:layout_marginBottom="@dimen/wallet_uic_radio_button_text_top_bottom_padding">
+        <TextView android:id="@id/description" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?uicFormInputTextAppearance" />
+        <com.google.android.wallet.ui.common.InfoMessageView android:id="@id/sub_value" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

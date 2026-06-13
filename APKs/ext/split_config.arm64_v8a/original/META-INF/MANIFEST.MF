@@ -1,0 +1,19 @@
+Manifest-Version: 1.0
+Built-By: BundleTool
+Created-By: BundleTool
+
+Name: AndroidManifest.xml
+SHA1-Digest: YWABQU3pW4E54LxOUw4mrHduNWA=
+
+Name: lib/arm64-v8a/libconstant.so
+SHA1-Digest: WQ+7cvG4tjVPv6UEdLlp67s6W+U=
+
+Name: lib/arm64-v8a/libcrashlytics.so
+SHA1-Digest: UJw+IgeymNYqrn4hTQ1SngcBwQs=
+
+Name: lib/arm64-v8a/libnativetunnel.so
+SHA1-Digest: 6+cORe09611H9Ya4Ig81vmAtVLQ=
+
+Name: lib/arm64-v8a/libtun2socks.so
+SHA1-Digest: UpdxGtWEczDiE9kQqRK1rlotDAU=
+

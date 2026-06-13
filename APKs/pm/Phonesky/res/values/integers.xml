@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="abc_config_activityDefaultDur">220</integer>
+    <integer name="abc_config_activityShortDur">150</integer>
+    <integer name="action_button_tooltip_cooldown_minutes">5</integer>
+    <integer name="action_button_tooltip_render_delay_ms">600</integer>
+    <integer name="angle_rtl_180">0</integer>
+    <integer name="app_bar_elevation_anim_duration">150</integer>
+    <integer name="bottom_sheet_slide_duration">150</integer>
+    <integer name="componentized_button_tooltip_render_delay_ms">600</integer>
+    <integer name="config_tooltipAnimTime">150</integer>
+    <integer name="design_snackbar_text_max_lines">2</integer>
+    <integer name="design_tab_indicator_anim_duration_ms">300</integer>
+    <integer name="details_extra_primary_items_per_row">1</integer>
+    <integer name="details_extra_secondary_items_per_row">2</integer>
+    <integer name="details_extra_secondary_items_per_row_d30">1</integer>
+    <integer name="details_text_collapsed_lines">4</integer>
+    <integer name="editorial_bucket_columns">1</integer>
+    <integer name="fhr_single_card_scroll_duration">400</integer>
+    <integer name="flat_grid_column_count">3</integer>
+    <item type="integer" name="flat_grid_column_count_in_details">@integer/flat_grid_column_count</item>
+    <integer name="flat_grid_less_dense_column_count">3</integer>
+    <integer name="flat_grid_pack_cluster_row_count">2</integer>
+    <integer name="flat_leading_gap_cluster_leading_item_gap">2</integer>
+    <integer name="flat_merch_banner_title_text_max_lines">4</integer>
+    <integer name="google_play_services_version">17112000</integer>
+    <integer name="hide_password_duration">320</integer>
+    <integer name="inline_details_weight_fill_remaining_space">1</integer>
+    <integer name="instrument_title_max_rows">3</integer>
+    <integer name="jpkr_flat_deals_and_promos_banner_per_row_default">2</integer>
+    <integer name="jpkr_flat_deals_and_promos_peek_percent_default">17</integer>
+    <integer name="jpkr_highlights_banner_peek_percent">10</integer>
+    <integer name="jpkr_highlights_banner_per_row">2</integer>
+    <integer name="jpkr_mini_top_charts_tooltip_visible_time">7000</integer>
+    <integer name="layout_slide_in_animation_duration_ms">300</integer>
+    <integer name="liveops_compact_event_description_max_lines">4</integer>
+    <integer name="max_num_of_benefits_for_loyalty_tier">4</integer>
+    <integer name="max_review_length">512</integer>
+    <integer name="modular_mdp_description_line_count">2</integer>
+    <integer name="mtrl_btn_anim_delay_ms">100</integer>
+    <integer name="mtrl_btn_anim_duration_ms">100</integer>
+    <integer name="mtrl_chip_anim_duration">100</integer>
+    <integer name="music_merch_banner_title_text_max_lines">4</integer>
+    <integer name="mw_play_featured_grid_width">2</integer>
+    <integer name="num_of_grid_pack_clusters_per_row">1</integer>
+    <integer name="pin_number_scroll_anim_duration">125</integer>
+    <integer name="pin_number_scroll_duration">250</integer>
+    <integer name="placeholder_max_column_count">7</integer>
+    <integer name="play_icon_uniformity_shadow_alpha">204</integer>
+    <integer name="recommended_for_you_cluster_max_column_count">2</integer>
+    <integer name="recommended_for_you_cluster_row_count">2</integer>
+    <integer name="reenter_fullscreen_delay_time_in_millis">5000</integer>
+    <integer name="reinstall_dialog_grid_column_count">1</integer>
+    <integer name="related_items_per_row">3</integer>
+    <integer name="sample_reviews_max_rows">3</integer>
+    <integer name="sample_reviews_per_row">1</integer>
+    <integer name="show_password_duration">200</integer>
+    <integer name="snippets_max_rows">6</integer>
+    <integer name="snippets_per_row">1</integer>
+    <integer name="splash_bubble_duration_ex_long">1200</integer>
+    <integer name="splash_bubble_duration_ex_short">750</integer>
+    <integer name="splash_bubble_duration_long">1100</integer>
+    <integer name="splash_bubble_duration_med_long">1000</integer>
+    <integer name="splash_bubble_duration_med_short">900</integer>
+    <integer name="splash_bubble_duration_short">800</integer>
+    <integer name="sudTransitionDuration">300</integer>
+    <integer name="tabbed_category_cluster_max_column_count">4</integer>
+    <integer name="tooltip_duration">7000</integer>
+    <integer name="vertical_cluster_max_rows">7</integer>
+    <integer name="warm_welcome_card_columns">1</integer>
+    <integer name="write_review_text_max_character_count">500</integer>
+    <integer name="write_review_text_max_character_count_books">1000</integer>
+    <item type="integer" name="APKTOOL_DUMMY_7">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_8">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_9">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_1a">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_1b">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_20">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_2b">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_2e">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_2f">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_31">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_32">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_35">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_37">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_38">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_39">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_3a">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_3b">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_3c">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_3d">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_41">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_42">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_43">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_44">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_45">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_46">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_48">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_49">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_4a">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_4b">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_51">false</item>
+    <item type="integer" name="APKTOOL_DUMMY_5d">false</item>
+</resources>

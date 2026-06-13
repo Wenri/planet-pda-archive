@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.moviebundle.view.MovieBundleModuleView android:orientation="vertical" android:background="@color/play_white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:ellipsize="end" android:id="@id/movie_bundle_title" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/info_icon" android:layout_toStartOf="@id/info_icon" style="@style/D30ModuleTitle" />
+    <com.google.android.finsky.uicomponents.clusterheader.view.ClusterHeaderViewStub android:id="@id/cluster_header" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/movie_bundle_container" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <View android:id="@id/carat_overlay" android:layout_width="fill_parent" android:layout_height="@dimen/base_new_row_height" android:layout_alignBottom="@id/movie_bundle_container" style="@style/EpisodeBundleListModuleCaratOverlay" />
+        <com.caverock.androidsvg.SVGImageView android:id="@id/carat" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/movie_bundle_container" style="@style/EpisodeBundleListModuleCarat" />
+    </RelativeLayout>
+</com.google.android.finsky.detailsmodules.modules.moviebundle.view.MovieBundleModuleView>

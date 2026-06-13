@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/rowTopSeparator" style="@style/Separator" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/WarpSettingsRow">
+        <TextView android:id="@id/rowTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/SettingsRowTitle" />
+        <TextView android:gravity="end|center" android:id="@id/rowValue" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/rowTitle" app:layout_constraintTop_toTopOf="parent" style="@style/SettingsRowValue" />
+        <TextView android:id="@id/rowInnerDescription" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/rowTitle" style="@style/SettingsRowDescription" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View android:id="@id/rowBottomSeparator" style="@style/Separator" />
+    <TextView android:id="@id/rowOuterDescription" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="8.0dip" style="@style/SettingsRowDescription" />
+</LinearLayout>

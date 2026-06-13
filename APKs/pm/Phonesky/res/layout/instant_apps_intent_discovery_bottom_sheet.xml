@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/intentDiscoveryBottomSheet" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:layout_gravity="center" android:id="@id/progressBar" android:padding="100.0dip" android:layout_width="250.0dip" android:layout_height="250.0dip" android:indeterminate="true" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/instant_apps_intent_discovery_dialog_header_text_color" android:layout_gravity="left" android:id="@id/disambiguationHeader" android:padding="16.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="56.0dip" android:text="@string/instant_apps_intent_discovery_header_text" />
+    <android.support.v7.widget.RecyclerView android:id="@id/disambiguationList" android:paddingBottom="10.0dip" android:visibility="gone" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

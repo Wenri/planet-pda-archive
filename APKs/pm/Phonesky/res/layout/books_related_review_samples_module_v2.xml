@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.booksrelatedreviewsamples.view.BooksRelatedReviewSamplesModuleViewV2 android:orientation="vertical" android:id="@id/review_samples_module_container" android:background="@color/play_white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:id="@id/review_samples_module_title" android:paddingTop="@dimen/d30_module_layout_vertical_padding" android:paddingBottom="@dimen/d30_module_layout_vertical_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/audiobook_related_ebook_reviews_section_title" style="@style/D30ModuleTitle" />
+        <com.google.android.finsky.uicomponents.clusterheader.view.ClusterHeaderViewStub android:id="@id/cluster_header" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <androidx.gridlayout.widget.GridLayout android:id="@id/review_samples_container" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <TextView android:textSize="@dimen/content_generic_small_size" android:textColor="@color/phonesky_books_primary" android:id="@id/see_all_reviews_button" android:paddingTop="@dimen/review_consumption_module_footer_vertical_padding" android:paddingBottom="@dimen/review_consumption_module_footer_vertical_padding" android:layout_marginTop="0.0dip" android:layout_marginBottom="0.0dip" android:text="@string/audiobook_related_ebook_reviews" style="@style/D30ModuleTextButton" />
+    <TextView android:textSize="@dimen/content_generic_small_size" android:id="@id/no_reviews_in_current_language_label" android:paddingBottom="@dimen/review_consumption_module_footer_vertical_padding" android:focusable="true" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_reviews_in_current_language" style="@style/D30ModuleBodyText" />
+</com.google.android.finsky.detailsmodules.modules.booksrelatedreviewsamples.view.BooksRelatedReviewSamplesModuleViewV2>

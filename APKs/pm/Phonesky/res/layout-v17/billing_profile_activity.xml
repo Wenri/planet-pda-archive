@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.frameworkviews.MaxWidthLinearLayout android:orientation="vertical" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minWidth="@dimen/light_purchase_dialog_width" android:minHeight="@dimen/light_purchase_dialog_tall_height" finsky:max_width="@dimen/light_purchase_dialog_width"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/light_activity_header" />
+    <FrameLayout android:id="@id/content_frame" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <include android:id="@id/placeholder_loading" android:visibility="gone" layout="@layout/loading_indicator" />
+    </FrameLayout>
+    <ImageView android:id="@id/logo" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/light_purchase_dialog_footer_left_right_padding" android:layout_marginTop="16.0dip" android:layout_marginRight="@dimen/light_purchase_dialog_footer_left_right_padding" android:layout_marginBottom="4.0dip" android:src="@drawable/logo_googleplay" android:layout_marginStart="@dimen/light_purchase_dialog_footer_left_right_padding" android:layout_marginEnd="@dimen/light_purchase_dialog_footer_left_right_padding" />
+</com.google.android.finsky.frameworkviews.MaxWidthLinearLayout>

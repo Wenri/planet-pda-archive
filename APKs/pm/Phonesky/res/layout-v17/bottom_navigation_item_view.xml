@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.bottomnav.view.BottomNavItemView android:gravity="center" android:orientation="vertical" android:background="?selectableItemBackground" android:clickable="true" android:layout_width="0.0dip" android:layout_height="@dimen/primary_nav_item_height" android:layout_weight="1.0" android:paddingStart="@dimen/medium_typography_padding" android:paddingEnd="@dimen/medium_typography_padding"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/icon" android:layout_width="@dimen/primary_nav_item_icon_size" android:layout_height="@dimen/primary_nav_item_icon_size" />
+    <TextView android:textAppearance="?textAppearanceSubhead2Medium" android:ellipsize="end" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" />
+</com.google.android.finsky.bottomnav.view.BottomNavItemView>

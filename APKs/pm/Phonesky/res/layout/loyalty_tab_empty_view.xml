@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.loyaltyfragment.view.LoyaltyTabEmptyView android:id="@id/loyalty_tab_empty_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingBottom="@dimen/loyalty_home_header_height" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/loyalty_tab_empty_view_margin">
+        <com.google.android.finsky.frameworkviews.ThumbnailImageView android:id="@id/loyalty_tab_empty_view_icon" android:layout_width="@dimen/loyalty_tab_empty_view_icon_width" android:layout_height="@dimen/loyalty_tab_empty_view_icon_height" android:scaleType="centerCrop" android:contentDescription="@null" finsky:fixed_bounds="true" />
+        <com.google.android.play.layout.PlayTextView android:gravity="center_horizontal" android:id="@id/loyalty_tab_empty_view_text" android:paddingTop="@dimen/loyalty_tab_empty_view_text_top_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/LoyaltyTabEmptyViewText" />
+        <com.google.android.play.layout.PlayTextView android:gravity="center_horizontal" android:id="@id/loyalty_tab_empty_view_action_text" android:paddingTop="@dimen/loyalty_tab_empty_view_action_text_top_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="@drawable/play_highlight_round_overlay_light" style="@style/LoyaltyTabEmptyViewActionText" />
+    </LinearLayout>
+</com.google.android.finsky.loyaltyfragment.view.LoyaltyTabEmptyView>

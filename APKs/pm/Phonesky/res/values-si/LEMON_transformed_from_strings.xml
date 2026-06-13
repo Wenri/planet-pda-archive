@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="LEMON_transformed_from_string" name="app_long_name">Google Play Store</item>
+    <item type="LEMON_transformed_from_string" name="app_name">Google Play</item>
+    <item type="LEMON_transformed_from_string" name="approval_title">අනුමැතිය අවශ්‍යය</item>
+    <item type="LEMON_transformed_from_string" name="content_filters3_title">මාපිය පාලන</item>
+    <item type="LEMON_transformed_from_string" name="details_reviews">සමාලෝචන</item>
+    <item type="LEMON_transformed_from_string" name="ephemeral_installer_title">ක්ෂණික යෙදුම</item>
+    <item type="LEMON_transformed_from_string" name="family_member_settings_title">සාමාජික සැකසීම්</item>
+    <item type="LEMON_transformed_from_string" name="instant_apps_excluded_apps_title">සබැඳි කළමනා කරන්න</item>
+    <item type="LEMON_transformed_from_string" name="instant_apps_settings_title">Google Play ක්ෂණික</item>
+    <item type="LEMON_transformed_from_string" name="launcher_name">Play Store</item>
+    <item type="LEMON_transformed_from_string" name="menu_play_protect">Play Protect</item>
+    <item type="LEMON_transformed_from_string" name="my_downloads_menu">මාගේ යෙදුම්</item>
+    <item type="LEMON_transformed_from_string" name="notification_settings_title">දැනුම්දීම් සැකසීම්</item>
+    <item type="LEMON_transformed_from_string" name="offer_resolution_dialog_title">විකල්ප මිලදී ගැනීම්</item>
+    <item type="LEMON_transformed_from_string" name="payment_methods">ගෙවීමේ ක්‍රම</item>
+    <item type="LEMON_transformed_from_string" name="perm_access_app_discovery_service_desc">මෙම යෙදුම තුළ සිට තිබෙන යෙදුම් බැලීමට පරිශීලකට ඉඩ දෙයි.</item>
+    <item type="LEMON_transformed_from_string" name="perm_access_app_discovery_service_label">Google Play යෙදුම් සොයා ගැනීමේ සේවාවට ප්‍රවේශය</item>
+    <item type="LEMON_transformed_from_string" name="perm_billing_desc">මෙම යෙදුම තුළදී Google Play හරහා අයිතම මිලදී ගැනීමට, පරිශීලකයාට ඉඩ ලබා දෙයි.</item>
+    <item type="LEMON_transformed_from_string" name="perm_billing_label">Google Play ගෙවීමේ සේවාව</item>
+    <item type="LEMON_transformed_from_string" name="perm_check_license_desc">ඔබට මෙම යෙදුමට බලපත්‍රයක් තිබේදැයි Google Play වෙතින් පරීක්ෂා කළ හැකියි.</item>
+    <item type="LEMON_transformed_from_string" name="perm_check_license_label">Google Play බලපත්‍ර පරීක්ෂාව</item>
+    <item type="LEMON_transformed_from_string" name="perm_p2p_app_install_desc">Play Verified P2P යෙදුම් ස්ථාපනය කිරීමට පරිශීලකයාට ඉඩ දෙන්න.</item>
+    <item type="LEMON_transformed_from_string" name="perm_p2p_app_install_label">Google Play Peer To Peer App Install API</item>
+    <item type="LEMON_transformed_from_string" name="perm_play_install_referrer_api_desc">එහි ස්ථාපන යොමු කරන්නා තොරතුරු ලබා ගැනීමට යෙදුමට ඉඩ සලසයි.</item>
+    <item type="LEMON_transformed_from_string" name="perm_play_install_referrer_api_label">Play ස්ථාපන යොමු කරන්නා API</item>
+    <item type="LEMON_transformed_from_string" name="permissions_title">යෙදුම් අවසර</item>
+    <item type="LEMON_transformed_from_string" name="purchase_auth_dialog_label">සත්‍යාපනය අවශ්‍යයි</item>
+    <item type="LEMON_transformed_from_string" name="redeem_screen_title">ඔබගේ කේතය මුදවා හරින්න</item>
+    <item type="LEMON_transformed_from_string" name="review_acquisition_write_review">සමාලෝචනයක් ලියන්න</item>
+    <item type="LEMON_transformed_from_string" name="review_dialog_title">එය අගයන්න!</item>
+    <item type="LEMON_transformed_from_string" name="send_gift">තෑග්ග යවන්න</item>
+    <item type="LEMON_transformed_from_string" name="settings">සැකසීම්</item>
+    <item type="LEMON_transformed_from_string" name="setup_account_title">ගිණුම ස්ථාපනය සම්පූර්ණ කරන්න</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_apps_step_summary">පිහිටුවීම සම්පූර්ණ වූ පසු යෙදුම් ස්ථාපනය කරනු ඇත</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_apps_step_title">අමතර යෙදුම් සමාලෝචනය</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_step_summary">Google නිෂ්පාදන සමගින් ඉක්මන් ගෙවීම භුක්ති විඳින්න</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_optional_step_title">ගෙවීමේ ක්‍රමයක් එක් කරන්න</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_play_add_fop_title">ගෙවීමේ තොරතුරු සකසන්න</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_select_apps_for_device_header">උපාංගයෙන් යෙදුම් ප්‍රතිසාධනය කරන්න</item>
+    <item type="LEMON_transformed_from_string" name="setup_wizard_select_device_header">කුමන උපාංගයද?</item>
+    <item type="LEMON_transformed_from_string" name="switch_family_instrument">පවුලේ ගෙවීමේ ක්‍රමය තෝරන්න</item>
+    <item type="LEMON_transformed_from_string" name="update_subscription_instrument">ගෙවීම් ක්‍රමය යාවත්කාලීන කරන්න</item>
+    <item type="LEMON_transformed_from_string" name="verify_app_chooser_label">සත්‍යාපනය කර ස්ථාපනය කරන්න</item>
+    <item type="LEMON_transformed_from_string" name="verify_app_install_scanning">ආරක්ෂක ගැටලු සඳහා ස්කෑන් කරමින්...</item>
+</resources>

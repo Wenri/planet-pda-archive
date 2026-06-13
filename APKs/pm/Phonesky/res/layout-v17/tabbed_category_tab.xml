@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.tabbedcategory.view.TabbedCategoryTabView android:paddingLeft="@dimen/tabbed_category_view_padding" android:paddingRight="@dimen/tabbed_category_view_padding" android:paddingBottom="@dimen/tabbed_category_view_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/tabbed_category_view_padding" android:paddingEnd="@dimen/tabbed_category_view_padding" finsky:columnPadding="@dimen/tabbed_category_view_padding" finsky:rowPadding="@dimen/tabbed_category_view_padding"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto" />

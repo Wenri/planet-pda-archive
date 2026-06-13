@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/instant_apps_settings_recent_app_row" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:paddingTop="@dimen/instant_apps_settings_v3_recent_apps_padding" android:paddingBottom="@dimen/instant_apps_settings_v3_recent_apps_padding" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include android:id="@id/badged_icon" android:layout_width="@dimen/icon_wrapper_size" android:layout_height="@dimen/icon_wrapper_size" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" layout="@layout/badged_icon" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/instant_apps_settings_v3_list_icon_title_spacing" android:layout_marginRight="0.0dip" android:layout_toRightOf="@id/badged_icon" android:layout_alignParentTop="true" android:layout_alignParentRight="true">
+            <TextView android:textSize="@dimen/instant_apps_settings_v3_recent_apps_title" android:textColor="@color/instant_apps_settings_v3_recent_apps_title_color" android:ellipsize="end" android:id="@id/app_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            <TextView android:textSize="@dimen/instant_apps_settings_v3_recent_apps_subtitle" android:textColor="@color/instant_apps_settings_v3_recent_apps_subtitle_color" android:ellipsize="end" android:id="@id/developer_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/instant_apps_settings_v3_recent_apps_title_spacing" android:singleLine="true" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

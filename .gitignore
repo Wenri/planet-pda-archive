@@ -1,0 +1,14 @@
+# Files larger than GitHub's 100 MB push limit.
+# These are published as GitHub Release assets instead — see the README.
+/Gemini_Firmware/kali.zip
+/Gemini_Firmware/debian.zip
+/Gemini_Firmware/gemini_x25_x27_base.zip
+/Gemini_Firmware/gemini_WIFI_base.zip
+/Cosmo/cosmo-android-v22.zip
+/Cosmo/cosmo-android-v19.zip
+/Cosmo/cosmo-customos-installer-v2.zip
+/Cosmo/cosmo-customos-installer-beta.zip
+/Cosmo/cosmo-customos-installer-Linux.zip
+
+# macOS junk
+.DS_Store

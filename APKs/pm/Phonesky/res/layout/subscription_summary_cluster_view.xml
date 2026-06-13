@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.subscriptionsummary.view.SubscriptionSummaryClusterView android:paddingBottom="@dimen/subscription_cluster_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/subscription_summary_cluster_min_height" style="@style/SubscriptionCluster"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.play.image.FifeImageView android:id="@id/thumbnail" android:layout_width="@dimen/subscription_thumbnail_size" android:layout_height="@dimen/subscription_thumbnail_size" android:layout_alignParentRight="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/text_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/thumbnail" android:layout_alignParentLeft="true" android:layout_alignParentTop="true">
+        <TextView android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/subscription_title_bottom_margin" style="@style/SubscriptionTitleText" />
+        <TextView android:id="@id/message" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/SubscriptionText" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/icon_message_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/subscription_summary_cluster_message_vertical_gap">
+            <com.google.android.play.image.FifeImageView android:id="@id/icon" android:layout_width="@dimen/subscription_text_icon_size" android:layout_height="@dimen/subscription_text_icon_size" android:layout_marginLeft="0.0dip" android:layout_marginRight="@dimen/subscription_summary_cluster_icon_message_horizontal_gap" android:tint="@color/subscriptions_icon_color" />
+            <TextView android:id="@id/icon_message" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/SubscriptionText" />
+        </LinearLayout>
+        <TextView android:id="@id/error_message" android:layout_marginTop="@dimen/subscription_summary_cluster_message_vertical_gap" style="@style/SubscriptionAlertText" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/text_container">
+        <com.google.android.finsky.frameworkviews.LoggingActionButton android:id="@id/primary_button" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/SubscriptionButton" />
+        <com.google.android.finsky.frameworkviews.LoggingActionButton android:id="@id/secondary_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/subscription_button_margin_top" android:layout_marginRight="0.0dip" style="@style/SubscriptionButton" />
+    </LinearLayout>
+</com.google.android.finsky.stream.controllers.subscriptionsummary.view.SubscriptionSummaryClusterView>

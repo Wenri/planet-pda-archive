@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.stream.controllers.appcontent.view.AppContentClusterView android:orientation="vertical" android:id="@id/app_content_cluster_container" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/FlatCardCluster"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.uicomponents.clusterheader.view.ClusterHeaderViewStub android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.google.android.finsky.uicomponents.screenshotscarousel.ScreenshotsCarouselViewStub android:id="@id/screenshots_carousel" android:layout_width="fill_parent" android:layout_height="@dimen/screenshot_carousel_height" />
+    <com.google.android.finsky.uicomponents.installbar.view.InstallBarViewStub android:id="@id/install_bar" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</com.google.android.finsky.stream.controllers.appcontent.view.AppContentClusterView>

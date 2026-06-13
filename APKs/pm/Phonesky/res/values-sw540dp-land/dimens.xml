@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="flat_grid_horizontal_margin">44.0dip</dimen>
+    <item type="dimen" name="floating_highlight_banner_multi_banners_image_scale_factor">1.3</item>
+    <dimen name="inline_app_dialog_fullscreen_loading_height">250.0dip</dimen>
+    <dimen name="inline_app_dialog_fullscreen_loading_width">400.0dip</dimen>
+    <dimen name="inline_details_fixed_width">540.0dip</dimen>
+    <dimen name="interstitial_dialog_vertical_margin">32.0dip</dimen>
+    <dimen name="loyalty_signup_image_cluster_margin_horizontal">67.0dip</dimen>
+    <dimen name="loyalty_signup_landing_cluster_arrow_margin_bottom">16.0dip</dimen>
+    <dimen name="loyalty_signup_landing_cluster_descriptions_top_margin">0.0dip</dimen>
+    <dimen name="loyalty_signup_landing_cluster_join_button_margin_top">24.0dip</dimen>
+    <dimen name="loyalty_signup_landing_cluster_learn_more_margin_top">24.0dip</dimen>
+    <dimen name="loyalty_signup_landing_cluster_margin_top">-16.0dip</dimen>
+    <dimen name="loyalty_signup_landing_cluster_text_horizontal_margin">200.0dip</dimen>
+    <dimen name="loyalty_signup_post_success_button_right_margin">32.0dip</dimen>
+    <dimen name="loyalty_signup_post_success_text_container_horizontal_margin">200.0dip</dimen>
+    <dimen name="loyalty_signup_post_success_text_container_top_margin">100.0dip</dimen>
+    <dimen name="loyalty_signup_preregister_cluster_join_button_margin_top">24.0dip</dimen>
+    <dimen name="loyalty_signup_preregister_cluster_margin_bottom">30.0dip</dimen>
+    <dimen name="loyalty_signup_preregister_cluster_margin_top">-32.0dip</dimen>
+    <dimen name="loyalty_signup_preregister_cluster_status_line_margin_top">36.0dip</dimen>
+    <dimen name="loyalty_signup_preregister_cluster_text_horizontal_margin">196.0dip</dimen>
+    <dimen name="loyalty_signup_preregister_title_margin_top">12.0dip</dimen>
+    <dimen name="loyalty_signup_text_cluster_left_padding">200.0dip</dimen>
+    <dimen name="loyalty_signup_text_cluster_right_padding">200.0dip</dimen>
+    <dimen name="loyalty_signup_tiers_cluster_content_horizontal_padding">32.0dip</dimen>
+    <dimen name="loyalty_signup_toolbar_join_button_height">36.0sp</dimen>
+    <item type="dimen" name="mini_categories_base_width_multiplier">0.9</item>
+    <dimen name="mini_categories_card_horizontal_padding">16.0dip</dimen>
+    <dimen name="mini_categories_card_width">124.0dip</dimen>
+    <dimen name="play_collection_edge_padding">80.0dip</dimen>
+    <dimen name="play_header_list_tab_floating_padding">36.0dip</dimen>
+    <dimen name="play_header_list_tab_padding_side">24.0dip</dimen>
+    <dimen name="setup_wizard_im_form_start_end_margin">96.0dip</dimen>
+    <dimen name="setup_wizard_im_title_text_end_margin">96.0dip</dimen>
+    <dimen name="setup_wizard_im_title_text_start_margin">96.0dip</dimen>
+    <dimen name="setup_wizard_im_title_text_top_margin">24.0dip</dimen>
+    <dimen name="testing_program_card_inset">0.0dip</dimen>
+    <dimen name="inline_details_screenshots_row_height_landscape">270.0dip</dimen>
+</resources>

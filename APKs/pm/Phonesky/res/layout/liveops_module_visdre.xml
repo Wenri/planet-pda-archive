@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.liveops.view.LiveOpsModuleView android:orientation="vertical" android:id="@id/liveops_module" android:background="@color/play_white" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="@drawable/play_highlight_overlay_light"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:gravity="center_vertical" android:id="@id/deprecated_cluster_header" android:paddingLeft="@dimen/d30_module_layout_padding" android:paddingRight="@dimen/d30_module_layout_padding" android:layout_width="fill_parent" android:layout_height="@dimen/liveops_details_module_header_height">
+            <TextView android:ellipsize="end" android:id="@id/liveops_section_title" android:focusable="true" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" style="@style/D30ModuleTitle" />
+            <TextView android:id="@id/liveops_header_more" android:layout_alignParentRight="true" style="@style/LiveOpsModuleHeader" />
+        </RelativeLayout>
+        <com.google.android.finsky.uicomponents.clusterheader.view.ClusterHeaderViewStub android:id="@id/cluster_header" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <com.google.android.finsky.horizontalrecyclerview.HorizontalClusterRecyclerView android:id="@id/liveops_recycler_view" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <FrameLayout android:id="@id/loading_indicator" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content"
+      xmlns:android="http://schemas.android.com/apk/res/android">
+        <ProgressBar android:layout_gravity="center" android:id="@id/loading_progress_bar" android:layout_width="40.0dip" android:layout_height="40.0dip" android:indeterminate="true" android:layout_centerInParent="true" android:layout_centerHorizontal="true" />
+    </FrameLayout>
+</com.google.android.finsky.detailsmodules.modules.liveops.view.LiveOpsModuleView>

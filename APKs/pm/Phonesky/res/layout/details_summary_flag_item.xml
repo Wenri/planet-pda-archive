@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.deprecatedtitle.view.DetailsSummary android:id="@id/item_details_panel" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/details_summary_thumbnail" />
+    <include layout="@layout/details_title" />
+    <com.google.android.finsky.frameworkviews.FlexBoxBulletSeparatorFlowLayout android:orientation="horizontal" android:id="@id/title_creator_panel" android:background="@drawable/play_highlight_overlay_light" android:layout_width="fill_parent" android:layout_height="wrap_content" finsky:separator_gap_size="8.0dip">
+        <com.google.android.finsky.frameworkviews.DecoratedTextView android:textColor="@color/d30_details_subtitle_default_color" android:ellipsize="marquee" android:id="@id/title_creator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:drawablePadding="4.0dip" style="?textAppearanceSubtitle2Medium" />
+        <FrameLayout android:paddingTop="3.0dip" android:paddingBottom="3.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.google.android.finsky.detailsmodules.modules.title.view.DetailsTitleTipperStickerView android:textSize="10.0sp" android:ellipsize="end" android:gravity="bottom" android:id="@id/title_tipper_sticker_in_flag_item" android:paddingLeft="4.0dip" android:paddingRight="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+        </FrameLayout>
+    </com.google.android.finsky.frameworkviews.FlexBoxBulletSeparatorFlowLayout>
+</com.google.android.finsky.detailsmodules.modules.deprecatedtitle.view.DetailsSummary>

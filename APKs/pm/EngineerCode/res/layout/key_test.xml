@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout style="@style/info_relative_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="20.0sp" android:textStyle="bold" android:gravity="center" android:id="@id/s_key_volume_up" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dip" android:text="@string/key_volume_up" />
+    <TextView android:textSize="20.0sp" android:textStyle="bold" android:gravity="center" android:id="@id/s_key_volume_down" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/key_volume_down" android:layout_below="@id/s_key_volume_up" />
+    <TextView android:textSize="20.0sp" android:textStyle="bold" android:gravity="center" android:id="@id/s_key_menu_or_recent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/key_menu_or_recent" android:layout_below="@id/s_key_volume_down" />
+    <TextView android:textSize="20.0sp" android:textStyle="bold" android:gravity="center" android:id="@id/s_key_home" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/key_home" android:layout_below="@id/s_key_menu_or_recent" />
+    <TextView android:textSize="20.0sp" android:textStyle="bold" android:gravity="center" android:id="@id/s_key_back" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/key_back" android:layout_below="@id/s_key_home" />
+    <TextView android:textSize="20.0dip" android:textStyle="bold" android:gravity="center" android:id="@id/s_key_search1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/search1" android:layout_below="@id/s_key_back" />
+    <TextView android:textSize="20.0dip" android:textStyle="bold" android:gravity="center" android:id="@id/s_key_search2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/search2" android:layout_below="@id/s_key_search1" />
+    <include layout="@layout/normal_bottom_bar" />
+</RelativeLayout>

@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="29" android:compileSdkVersionCodename="10" package="com.cloudflare.onedotonedotonedotone" platformBuildVersionCode="29" platformBuildVersionName="10">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:maxSdkVersion="28" android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission-sdk-23 android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="com.android.vending.BILLING"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <application android:allowBackup="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:backupAgent="com.cloudflare.app.domain.backup.AppBackupAgent" android:extractNativeLibs="false" android:icon="@mipmap/ic_launcher" android:isSplitRequired="true" android:label="@string/app_name" android:name="com.cloudflare.app.App" android:requestLegacyExternalStorage="true" android:roundIcon="@mipmap/ic_launcher_round" android:supportsRtl="true" android:theme="@style/AppTheme.NoActionBar" android:usesCleartextTraffic="true">
+        <activity android:launchMode="singleTop" android:name="com.cloudflare.app.presentation.main.MainActivity" android:theme="@style/SplashTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="warp.plus" android:scheme="http"/>
+                <data android:host="warp.plus" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/manage_blocked_apps" android:name="com.cloudflare.app.presentation.excludeapps.ManageBlockedAppsActivity" android:parentActivityName="com.cloudflare.app.presentation.main.MainActivity" android:theme="@style/AppTheme"/>
+        <activity android:name="com.cloudflare.app.presentation.onboarding.OnboardingActivity" android:theme="@style/OnboardingTheme"/>
+        <activity android:label="@string/more_settings" android:name="com.cloudflare.app.presentation.settings.SettingsActivity" android:parentActivityName="com.cloudflare.app.presentation.main.MainActivity" android:theme="@style/AppTheme"/>
+        <activity android:label="@string/settings" android:name="com.cloudflare.app.presentation.settings.WarpSettingsActivity" android:parentActivityName="com.cloudflare.app.presentation.settings.SettingsActivity" android:theme="@style/AppTheme.Settings"/>
+        <activity android:label="@string/protocol_options" android:name="com.cloudflare.app.presentation.settings.encryptiontype.EncryptionTypeActivity" android:parentActivityName="com.cloudflare.app.presentation.settings.dnssettings.DNSSettingsActivity" android:theme="@style/AppTheme"/>
+        <activity android:label="@string/families_settings" android:name="com.cloudflare.app.presentation.settings.dnssettings.FamiliesSettingsActivity" android:parentActivityName="com.cloudflare.app.presentation.settings.dnssettings.DNSSettingsActivity" android:theme="@style/AppTheme"/>
+        <activity android:label="@string/dns_settings" android:name="com.cloudflare.app.presentation.settings.dnssettings.DNSSettingsActivity" android:parentActivityName="com.cloudflare.app.presentation.settings.ConnectionOptionsActivity" android:theme="@style/AppTheme"/>
+        <activity android:label="@string/tunnel_mode" android:name="com.cloudflare.app.presentation.settings.tunneltype.TunnelTypeActivity" android:parentActivityName="com.cloudflare.app.presentation.settings.ConnectionOptionsActivity" android:theme="@style/AppTheme"/>
+        <activity android:label="@string/warp_settings_legal" android:name="com.cloudflare.app.presentation.settings.LegalSettingsActivity" android:parentActivityName="com.cloudflare.app.presentation.settings.SettingsActivity" android:theme="@style/AppTheme"/>
+        <activity android:label="@string/account" android:name="com.cloudflare.app.presentation.settings.account.AccountActivity" android:parentActivityName="com.cloudflare.app.presentation.settings.WarpSettingsActivity" android:theme="@style/AppTheme.Settings"/>
+        <activity android:label="@string/license_key" android:name="com.cloudflare.app.presentation.settings.account.LicenseKeyActivity" android:parentActivityName="com.cloudflare.app.presentation.settings.account.AccountActivity" android:theme="@style/AppTheme.Settings"/>
+        <activity android:label="@string/manage_devices" android:name="com.cloudflare.app.presentation.settings.account.managedevices.ManageDevicesActivity" android:parentActivityName="com.cloudflare.app.presentation.settings.account.AccountActivity" android:theme="@style/AppTheme.Settings"/>
+        <activity android:label="@string/logger" android:name="com.cloudflare.app.presentation.logs.consolelogs.ConsoleLogActivity" android:parentActivityName="com.cloudflare.app.presentation.settings.diagnostics.DiagnosticsActivity" android:theme="@style/AppTheme"/>
+        <activity android:label="@string/dns_logs" android:name="com.cloudflare.app.presentation.logs.dnslogs.DnsLogActivity" android:parentActivityName="com.cloudflare.app.presentation.settings.diagnostics.DiagnosticsActivity" android:theme="@style/AppTheme.NoActionBar"/>
+        <activity android:label="@string/dns_logs" android:name="com.cloudflare.app.presentation.logs.dnslogs.DnsLogDetailsActivity" android:parentActivityName="com.cloudflare.app.presentation.logs.dnslogs.DnsLogActivity" android:theme="@style/AppTheme"/>
+        <activity android:label="@string/third_party_licenses" android:name="com.cloudflare.app.presentation.settings.thirdparty.ThirdPartyActivity" android:parentActivityName="com.cloudflare.app.presentation.settings.LegalSettingsActivity" android:theme="@style/AppTheme"/>
+        <activity android:label="@string/privacy_policy" android:name="com.cloudflare.app.presentation.onboarding.privacypolicy.PrivacyPolicyActivity" android:parentActivityName="com.cloudflare.app.presentation.settings.LegalSettingsActivity" android:theme="@style/AppTheme.NoActionBar"/>
+        <activity android:name="com.cloudflare.app.presentation.warp.invite.WarpInviteActivity" android:parentActivityName="com.cloudflare.app.presentation.settings.SettingsActivity" android:theme="@style/WarpInviteTheme"/>
+        <service android:name="com.cloudflare.app.domain.fcm.CloudflareMessagingService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <activity android:label="@string/connection_options" android:name="com.cloudflare.app.presentation.settings.ConnectionOptionsActivity" android:parentActivityName="com.cloudflare.app.presentation.settings.SettingsActivity" android:theme="@style/AppTheme"/>
+        <activity android:label="@string/diagnostics" android:name="com.cloudflare.app.presentation.settings.diagnostics.DiagnosticsActivity" android:parentActivityName="com.cloudflare.app.presentation.settings.SettingsActivity" android:theme="@style/AppTheme"/>
+        <activity android:label="@string/onboarding_title_2" android:name="com.cloudflare.app.presentation.onboarding.vpnprofile.InstallVPNProfileActivity" android:parentActivityName="com.cloudflare.app.presentation.main.MainActivity" android:theme="@style/AppTheme.NoActionBar"/>
+        <service android:enabled="true" android:exported="true" android:name="com.cloudflare.app.vpnservice.CloudflareVpnService" android:permission="android.permission.BIND_VPN_SERVICE">
+            <intent-filter>
+                <action android:name="android.net.VpnService"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_icon" android:resource="@drawable/ic_foreground_notification"/>
+        <meta-data android:name="android.content.APP_RESTRICTIONS" android:resource="@xml/app_restrictions"/>
+        <activity android:exported="false" android:label="@string/app_name" android:name="com.cloudflare.app.presentation.tasker.TaskerEditSettingsActivity" android:theme="@style/AppTheme" android:uiOptions="splitActionBarWhenNarrow" android:windowSoftInputMode="adjustResize"/>
+        <activity-alias android:exported="true" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:name="com.cloudflare.app.ui.activity.PluginActivity" android:targetActivity="com.cloudflare.app.presentation.tasker.TaskerEditSettingsActivity" android:theme="@style/AppTheme">
+            <intent-filter>
+                <action android:name="com.twofortyfouram.locale.intent.action.EDIT_SETTING"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:name="com.cloudflare.app.presentation.settings.WarpUnlimitedInterstitialActivity" android:theme="@style/AppTheme.NoActionBar"/>
+        <receiver android:exported="true" android:name="com.cloudflare.app.presentation.tasker.TaskerSettingsReceiver">
+            <intent-filter>
+                <action android:name="com.twofortyfouram.locale.intent.action.FIRE_SETTING"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.cloudflare.app.vpnservice.autostart.BootCompletedReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <service android:name="com.cloudflare.app.vpnservice.autostart.AutostartService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:foregroundServiceType="location" android:name="com.cloudflare.app.vpnservice.servicepause.WifiPauseService"/>
+        <provider android:authorities="com.cloudflare.onedotonedotonedotone" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_provider_paths"/>
+        </provider>
+        <meta-data android:name="io.fabric.ApiKey" android:value="00ca9e57e2ed5e9918735683f3577dd346fda1ee"/>
+        <service android:icon="@drawable/ic_foreground_notification" android:label="@string/four_ones" android:name="com.cloudflare.app.domain.quicksettingstile.QuickSettingsTileService" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="com.google.android.backup.api_key" android:value="AEdPqrEAAAAIK91dusTIioUyh-AqwHadoukRb-Ub60dQy3tPfQ"/>
+        <activity android:configChanges="orientation|screenSize" android:launchMode="singleTask" android:name="com.instabug.survey.ui.SurveyActivity" android:theme="@style/InstabugTranslucentSdkTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="orientation|screenSize" android:launchMode="singleTop" android:name="com.instabug.survey.announcements.ui.activity.AnnouncementActivity" android:theme="@style/InstabugTranslucentSdkTheme" android:windowSoftInputMode="adjustResize"/>
+        <service android:name="com.instabug.survey.network.service.InstabugSurveysSubmitterService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:name="com.instabug.survey.announcements.network.InstabugAnnouncementSubmitterService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:name="com.instabug.crash.network.InstabugCrashesUploaderService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="singleTask" android:name="com.instabug.bug.view.reporting.ReportingContainerActivity" android:theme="@style/InstabugSdkTheme" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <data android:host="instabug-disclaimer.com" android:scheme="instabug-bug"/>
+                <data android:host="instabug-disclaimer.com" android:scheme="repro-steps-disclaimer"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <service android:name="com.instabug.bug.network.InstabugBugsUploaderService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:name="com.instabug.bug.view.actionList.service.ReportCategoriesService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity android:configChanges="orientation|screenSize" android:launchMode="singleTop" android:name="com.instabug.chat.ui.ChatActivity" android:theme="@style/InstabugSdkTheme" android:windowSoftInputMode="adjustResize"/>
+        <service android:name="com.instabug.chat.network.InstabugMessageUploaderService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:name="com.instabug.chat.network.InstabugPushNotificationTokenService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity android:configChanges="orientation|screenSize" android:launchMode="singleTop" android:name="com.instabug.featuresrequest.ui.FeaturesRequestActivity" android:theme="@style/Theme.AppCompat" android:windowSoftInputMode="adjustResize"/>
+        <service android:name="com.instabug.featuresrequest.network.service.FeaturesRequestVoteService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:name="com.instabug.library.network.worker.uploader.InstabugSessionUploaderService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:name="com.instabug.library.analytics.network.InstabugAnalyticsUploaderService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.instabug.library.internal.video.RequestPermissionActivity" android:theme="@style/InstabugTranslucentSdkTheme"/>
+        <activity android:launchMode="singleTask" android:name="com.instabug.library.invocation.invocationdialog.InstabugDialogActivity" android:theme="@style/InstabugTranslucentSdkTheme"/>
+        <activity android:launchMode="singleTask" android:name="com.instabug.library.ui.onboarding.OnboardingActivity" android:theme="@style/InstabugTranslucentSdkTheme"/>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="mediaProjection" android:name="com.instabug.library.internal.video.ScreenRecordingService"/>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="mediaProjection" android:name="com.instabug.library.screenshot.ScreenshotCaptureService"/>
+        <activity android:name="zendesk.support.request.RequestActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="orientation|screenSize" android:label="@string/zs_view_article_loading_title" android:name="zendesk.support.guide.ViewArticleActivity"/>
+        <activity android:label="@string/support_activity_title" android:name="zendesk.support.guide.HelpCenterActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:label="@string/request_list_activity_title" android:name="zendesk.support.requestlist.RequestListActivity"/>
+        <receiver android:exported="false" android:name="zendesk.support.DeepLinkingBroadcastReceiver">
+            <intent-filter>
+                <action android:name="zendesk.support"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="com.cloudflare.onedotonedotonedotone.zendesk.support.SupportSdkStartupProvider" android:enabled="true" android:exported="false" android:name="zendesk.support.SupportSdkStartupProvider"/>
+        <provider android:authorities="com.cloudflare.onedotonedotonedotone.workmanager-init" android:directBootAware="false" android:exported="false" android:multiprocess="true" android:name="androidx.work.impl.WorkManagerInitializer"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver">
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.dynamiclinks.internal.FirebaseDynamicLinkRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.iid.Registrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <activity android:enabled="false" android:exported="false" android:launchMode="singleInstance" android:name="com.google.android.play.core.missingsplits.PlayCoreMissingSplitsActivity" android:process=":playcore_missing_splits_activity" android:stateNotNeeded="true"/>
+        <activity android:enabled="false" android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+        <service android:enabled="false" android:exported="true" android:name="com.google.android.play.core.assetpacks.AssetPackExtractionService"/>
+        <provider android:authorities="com.cloudflare.onedotonedotonedotone.crashlyticsinitprovider" android:exported="false" android:initOrder="90" android:name="com.crashlytics.android.CrashlyticsInitProvider"/>
+        <meta-data android:name="firebase_crashlytics_ndk_enabled" android:value="true"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:name="com.android.billingclient.api.ProxyBillingActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <provider android:authorities="com.cloudflare.onedotonedotonedotone.firebaseinitprovider" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <receiver android:enabled="true" android:exported="true" android:name="com.google.android.gms.measurement.AppMeasurementInstallReferrerReceiver" android:permission="android.permission.INSTALL_PACKAGES">
+            <intent-filter>
+                <action android:name="com.android.vending.INSTALL_REFERRER"/>
+            </intent-filter>
+        </receiver>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <provider android:authorities="com.cloudflare.onedotonedotonedotone.belvedere2.attachments" android:exported="false" android:grantUriPermissions="true" android:name="zendesk.belvedere.BelvedereFileProvider" android:readPermission="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/belvedere_attachment_storage_v2"/>
+        </provider>
+        <provider android:authorities="com.cloudflare.onedotonedotonedotone.lifecycle-process" android:exported="false" android:multiprocess="true" android:name="androidx.lifecycle.ProcessLifecycleOwnerInitializer"/>
+        <meta-data android:name="com.android.vending.splits.required" android:value="true"/>
+        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="2"/>
+    </application>
+</manifest>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:finsky="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/content_generic_small_size" android:textColor="@color/play_secondary_text" android:id="@id/feature_title" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/PlayPlainText" />
+    <TextView android:textColor="?gray_900" android:id="@id/feature_rating" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/vetted_game_feature_rating_redesign_margin" android:layout_marginRight="0.0dip" android:layout_marginStart="@dimen/vetted_game_feature_rating_redesign_margin" android:layout_marginEnd="0.0dip" style="?textAppearanceSubtitle2Medium" />
+    <com.caverock.androidsvg.SVGImageView android:id="@id/star_icon" android:paddingTop="2.0sp" android:layout_width="@dimen/content_generic_small_size" android:layout_height="@dimen/content_generic_small_size" finsky:svg="@raw/ic_star_rate_black_18dp" finsky:svg_fill="@color/play_primary_text" />
+</LinearLayout>

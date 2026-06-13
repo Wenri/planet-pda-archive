@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="28" android:compileSdkVersionCodename="9" android:sharedUserId="android.uid.phone" package="com.zte.engineer" platformBuildVersionCode="28" platformBuildVersionName="9">
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_LOCATION_EXTRA_COMMANDS"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.READ_SETTINGS"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_MEDIA_STORAGE"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.DIAGNOSTIC"/>
+    <uses-permission android:name="android.permission.HARDWARE_TEST"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_BLUETOOTH_SHARE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.DEVICE_POWER"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.RAISED_THREAD_PRIORITY"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.TRANSMIT_IR"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.PEERS_MAC_ADDRESS"/>
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS_FULL"/>
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+    <uses-permission android:name="android.permission.MANAGE_FINGERPRINT"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS"/>
+    <uses-permission android:name="android.permission.NFC"/>
+    <uses-permission android:name="android.permission.CONTROL_DISPLAY_BRIGHTNESS"/>
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"/>
+    <uses-feature android:name="android.hardware.nfc" android:required="true"/>
+    <uses-feature android:name="com.eastaeon.scancodetest" android:required="true"/>
+    <application android:allowBackup="true" android:icon="@drawable/icon" android:label="@string/app_name" android:name=".MyApplication" android:theme="@style/EngcodeStyle">
+        <activity android:label="@string/app_name" android:name=".EngineerCode" android:screenOrientation="landscape">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <action android:name="com.zte.engineer.action.TEST_LIST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <receiver android:name=".PhoneStateReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.PHONE_STATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name=".AmoledisonBroadcastReceiver">
+            <intent-filter>
+                <action android:name="android.net.wifi.WIFI_AP_STATE_CHANGED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.location.PROVIDERS_CHANGED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.TIME_SET"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.DATE_CHANGED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.pripla.amoledison.callevent"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.app.action.NEXT_ALARM_CLOCK_CHANGED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.location.MODE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <service android:name="com.zte.engineer.NotificationsListenerService" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService"/>
+            </intent-filter>
+        </service>
+        <receiver android:enabled="true" android:exported="false" android:label="GyroscopeCalibrationReceiver" android:name="com.zte.engineer.GyroscopeCalibrationReceiver">
+            <intent-filter>
+                <action android:name="send_gyroscope_calibration_value"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="false" android:label="BootReceiver" android:name="com.zte.engineer.BootReceiver">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="com.zte.engineer.action.LAUNCHER_TEST"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="AutoTest" android:process="com.android.phone" android:screenOrientation="unspecified">
+            <intent-filter>
+                <action android:name="com.zte.engineer.action.SELF_TEST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="NotSupportNotification" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="BatteryLog" android:screenOrientation="unspecified">
+            <intent-filter>
+                <action android:name="com.zte.engineer.action.BATTERY_LOG"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="LcdTestActivity" android:screenOrientation="unspecified"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="BacklightTest" android:screenOrientation="unspecified"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="VibratorTest" android:screenOrientation="unspecified"/>
+        <activity android:name="LedTest" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="WifiActivity" android:screenOrientation="unspecified">
+            <intent-filter>
+                <action android:name="com.zte.engineer.action.WIFI_ADDRESS_TEST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="RingerTest" android:screenOrientation="unspecified"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:name="KeyTest" android:screenOrientation="unspecified"/>
+        <activity android:name="GyroscopeTest" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="LcdOffTest" android:screenOrientation="unspecified"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="SDcardTest" android:screenOrientation="unspecified"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="MemoryTest" android:screenOrientation="unspecified"/>
+        <activity android:name="FingerPrintTest" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="BTAddressTest" android:screenOrientation="unspecified"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="WifiAddressTest" android:screenOrientation="unspecified"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="AudioLoopTest" android:screenOrientation="unspecified"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="AudioRefMicLoopTest" android:screenOrientation="unspecified"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="ReciverTest" android:screenOrientation="unspecified"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="ReciverTest1" android:screenOrientation="unspecified"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="ImeiTest" android:screenOrientation="unspecified"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="ImsiTest" android:screenOrientation="unspecified"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="SensorTest" android:screenOrientation="portrait"/>
+        <activity android:name="TouchScreenTest" android:screenOrientation="landscape"/>
+        <activity android:name="KeyboardTest" android:screenOrientation="landscape"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="SIMTest" android:process="com.android.phone" android:screenOrientation="unspecified"/>
+        <activity android:name="EngineerCodeListView">
+            <intent-filter>
+                <action android:name="com.zte.engineer.action.EngineerCodeListView"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="ProduceInfoListView" android:process="com.android.phone" android:screenOrientation="unspecified">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="TestFlag" android:screenOrientation="portrait">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="EarPhoneAudioLoopTest" android:screenOrientation="unspecified">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="BoardCode" android:process="com.android.phone" android:screenOrientation="unspecified">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="NetlockInfo">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="FlashLightTest" android:screenOrientation="unspecified"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="KeyLedTest" android:screenOrientation="unspecified"/>
+        <activity android:name="IrTestActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="TPFirmwareVerTest" android:screenOrientation="unspecified"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation" android:name="STVersion" android:screenOrientation="unspecified"/>
+        <activity android:name="NfcTest">
+            <meta-data android:name="android.nfc.action.TECH_DISCOVERED" android:resource="@xml/nfc_tech_filter"/>
+        </activity>
+        <activity android:name=".AgingTestActivity" android:process="com.android.phone" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action."/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="ResultList" android:process="com.android.phone" android:screenOrientation="portrait"/>
+        <activity android:label="@string/devinfo_name" android:name=".DevInfoActivity" android:process="com.android.phone" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="ImeiWriter" android:process="com.android.phone" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <receiver android:name=".NetworkInfoReceiver">
+            <intent-filter>
+                <action android:name="com.shunfeng.action.GETNETINFO"/>
+                <action android:name="com.shunfeng.action.WIFI"/>
+                <action android:name="com.shunfeng.action.WIFI_MAC"/>
+            </intent-filter>
+        </receiver>
+        <activity android:name="TeeInfoTest" android:screenOrientation="landscape">&gt;
+</activity>
+        <activity android:name="AccelerometerCalibration" android:screenOrientation="landscape">&gt;
+</activity>
+    </application>
+</manifest>

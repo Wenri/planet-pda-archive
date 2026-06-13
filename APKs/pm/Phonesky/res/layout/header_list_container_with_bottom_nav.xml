@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.headerlistlayout.FinskyHeaderListWithBottomNavLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.finsky.headerlistlayout.FinskyHeaderListLayout android:id="@id/finsky_header_list_layout" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/bottom_nav_container" />
+    <FrameLayout android:id="@id/bottom_nav_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+</com.google.android.finsky.headerlistlayout.FinskyHeaderListWithBottomNavLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.reviewsstatistics.view.ReviewsStatisticsModuleViewEbooksV2 android:orientation="vertical" android:id="@id/reviews_statistics_module_container" android:background="@color/play_white" android:paddingLeft="@dimen/d30_module_layout_padding" android:paddingRight="@dimen/d30_module_layout_padding" android:paddingBottom="@dimen/review_consumption_module_vertical_padding" android:focusable="true" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="@drawable/play_highlight_overlay_light"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/reviews_statistics_panel" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/review_rating_font_size" android:textColor="?gray_900" android:id="@id/average_value" android:paddingLeft="@dimen/review_rating_horizontal_padding" android:paddingTop="@dimen/review_ebooks_rating_top_padding" android:paddingRight="@dimen/review_ebooks_rating_right_padding" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" style="?textAppearanceHeadline6" />
+        <include android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/ratings_summary_v2" />
+    </LinearLayout>
+</com.google.android.finsky.detailsmodules.modules.reviewsstatistics.view.ReviewsStatisticsModuleViewEbooksV2>

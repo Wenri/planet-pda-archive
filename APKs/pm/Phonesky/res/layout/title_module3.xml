@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.title3.view.TitleModuleLayout3 android:id="@id/item_details_panel" android:focusable="true" android:focusableInTouchMode="true" android:clipToPadding="false" android:descendantFocusability="afterDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/title_background" android:background="@color/play_white" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <include layout="@layout/details_summary_thumbnail3" />
+    <include layout="@layout/details_summary_content3" />
+</com.google.android.finsky.detailsmodules.modules.title3.view.TitleModuleLayout3>

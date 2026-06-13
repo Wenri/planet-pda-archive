@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="flat_grid_horizontal_margin">-28.0dip</dimen>
+    <dimen name="flat_mini_card_overflow_top_margin">-4.0dip</dimen>
+    <dimen name="flat_mini_card_title_top_margin">12.0dip</dimen>
+    <dimen name="flat_quicklinks_pill_title_vpadding">10.0dip</dimen>
+    <dimen name="flat_quicklinks_pill_title_xpadding">24.0dip</dimen>
+    <dimen name="floating_highlight_banner_button_vpadding">6.0dip</dimen>
+    <dimen name="floating_highlight_banner_button_xpadding">20.0dip</dimen>
+    <dimen name="floating_highlight_banner_card_min_height">240.0dip</dimen>
+    <dimen name="floating_highlight_banner_single_banner_content_width">1000.0dip</dimen>
+    <dimen name="floating_highlight_banner_subtitle_top_padding">12.0dip</dimen>
+    <dimen name="floating_highlight_banner_thumbnail_size">112.0dip</dimen>
+    <dimen name="floating_highlight_banner_title_button_vpadding">58.0dip</dimen>
+    <dimen name="floating_highlight_banner_title_subtitle_vpadding">64.0dip</dimen>
+    <dimen name="floating_highlight_banner_title_width">274.0dip</dimen>
+    <dimen name="floating_highlight_banner_titlegroup_left_padding">40.0dip</dimen>
+    <dimen name="inline_mini_top_charts_header_height">68.0dip</dimen>
+    <dimen name="play_cluster_header_height">68.0dip</dimen>
+</resources>

@@ -1,0 +1,416 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA-256-Digest-Manifest: ToNn3kMNJgGOlQtfNkHLJH53Q33lOhd/nCXB775z8aM=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA-256-Digest: Mr0VXDdRadDF/1tadHwsEcQLuliFxG9ocKM5NhYsKGY=
+
+Name: classes.dex
+SHA-256-Digest: 6cKTd6+xF2AEd8plIFnAoxGHu4Lcdm3xT3l4Osvbg1M=
+
+Name: res/drawable-hdpi-v4/btn_normal.png
+SHA-256-Digest: lo2tu6GLt0620/PzlTO3LJHJ4fzqcl2wmkZ8lr1n3HY=
+
+Name: res/drawable-hdpi-v4/ic_qs_wifi_0.png
+SHA-256-Digest: 761jedtAyqIcqg1VpbZbyyIX0kFp03TNeboWk7tbiZI=
+
+Name: res/drawable-hdpi-v4/ic_qs_wifi_1.png
+SHA-256-Digest: /vICMpJshF9+OmyGd+NXEBQKBJHrFAGK1lw21DAyVnI=
+
+Name: res/drawable-hdpi-v4/ic_qs_wifi_2.png
+SHA-256-Digest: MgnLbqbtabmeAu6mIZFrIU6HwRShcrydz6G+oLvb2bk=
+
+Name: res/drawable-hdpi-v4/ic_qs_wifi_3.png
+SHA-256-Digest: dH7AiSaDUvxWWkQ+QkD/w3YF57Vd4zKjuD+909upgqQ=
+
+Name: res/drawable-hdpi-v4/ic_qs_wifi_4.png
+SHA-256-Digest: 8SNwZ+mnwf9GWPlvTg0S9dp6COJR5Ie8yyWVYS8EQao=
+
+Name: res/drawable-hdpi-v4/icon.png
+SHA-256-Digest: YDNqNbr9Ehu/oUuO6Nu4iTYWTy7IeeA52+848Gywa4Y=
+
+Name: res/drawable-hdpi-v4/jiantou.png
+SHA-256-Digest: Y3I9KPWr4du8jyMXunTOI5cR7917ykLYHNUQjZFEsAE=
+
+Name: res/drawable-hdpi-v4/jiantou1.png
+SHA-256-Digest: yux0h+Z+Qt8rUdII1yJlNMb0gDB2/LupvQNjOo4qrp0=
+
+Name: res/drawable-hdpi-v4/jiantou10.png
+SHA-256-Digest: 4OIH6DlV7kbPYOq5IQYW0Xxq33mbeC9rrdCEGbw0XUg=
+
+Name: res/drawable-hdpi-v4/jiantou2.png
+SHA-256-Digest: dA07PE/3y1dN4ycoSm/20JPPywyMseOjnzNKE1lGn1c=
+
+Name: res/drawable-hdpi-v4/jiantou3.png
+SHA-256-Digest: /5PjCXdDV2A2pfOqHJqZ/F/6KcTMHwRVbRzn3LwEYAM=
+
+Name: res/drawable-hdpi-v4/jiantou3_d.png
+SHA-256-Digest: ZNrTMKc1T8EXCLsbNojmyO7Z8pX5czS6E4OjmbuvwMk=
+
+Name: res/drawable-hdpi-v4/jiantou4.png
+SHA-256-Digest: entXlKIm/A3cpcqLTVaMz8PpfRz2HVM3ojeU6uMLo6A=
+
+Name: res/drawable-hdpi-v4/jiantou4_d.png
+SHA-256-Digest: CZvVRbK5V/hLLYa4ApkwEvTPMS+FaP2hIztT4kuZeL4=
+
+Name: res/drawable-hdpi-v4/jiantou5.png
+SHA-256-Digest: TYP1+YEiJye1IRT0Lqfus/wJ59ibmLLXK3QlbdSaVMI=
+
+Name: res/drawable-hdpi-v4/jiantou5_d.png
+SHA-256-Digest: edIPGSuQh+Z4hQ30pRI5LvioCrvKFnqZI4EfBWrsMDE=
+
+Name: res/drawable-hdpi-v4/jiantou6.png
+SHA-256-Digest: mNTYUKMKP1rx1kIDVc+2hoef4fX7Z/UrtT+nKIKL06g=
+
+Name: res/drawable-hdpi-v4/jiantou6_d.png
+SHA-256-Digest: nESW1ATdamim9DsS/QnWNapUmK55sMYev73uwuOnEKc=
+
+Name: res/drawable-hdpi-v4/jiantou7.png
+SHA-256-Digest: CwuzBrJxlbN+ZlrM+9Chr99QiE9ND6AxSHmzYS70Klk=
+
+Name: res/drawable-hdpi-v4/jiantou7_d.png
+SHA-256-Digest: SFoxAlkMbAYrxi5qX3cQfaVoq5lk4d5CK9A01Eh2j1U=
+
+Name: res/drawable-hdpi-v4/jiantou8.png
+SHA-256-Digest: EuQo6FYm27FIHIKYQT8JJyIWVzyrsxpRUV3NoaWudmA=
+
+Name: res/drawable-hdpi-v4/jiantou9.png
+SHA-256-Digest: QAUJeadoXp3QJcyO1ZoM52SWwskganqZjTo3Y1FQNsA=
+
+Name: res/drawable-hdpi-v4/miaomiao.png
+SHA-256-Digest: z6FqmRSqgoICT8ZSwFxxRa3AuWnFkD9Qurj1tpqUUiM=
+
+Name: res/drawable-hdpi-v4/n_audio_loop.png
+SHA-256-Digest: 3XC00zp+GV4CvjICmewRijbDJTEn2sknX7764bzsAeU=
+
+Name: res/drawable-hdpi-v4/n_audio_refmic_loop.png
+SHA-256-Digest: 9HLptADAe50bMS8nmcJ8gb4orh4kmr8RF4Nzg+jDZJo=
+
+Name: res/drawable-hdpi-v4/n_backlight.png
+SHA-256-Digest: 8F/84hie9jRJaPEjuB10zoqPqPV2udM9KUsvECdtwvY=
+
+Name: res/drawable-hdpi-v4/n_battery.png
+SHA-256-Digest: Px0HoFRgESdH1ok2se4k056cTrbUVk0bu41aE0Aq1sE=
+
+Name: res/drawable-hdpi-v4/n_bluetooth.png
+SHA-256-Digest: XyAeb9kkhDn5WKIWwdouDa3gBeoXYFY4D4q0rKgjWCQ=
+
+Name: res/drawable-hdpi-v4/n_call.png
+SHA-256-Digest: UBEYi0N7iRPvPfaIJNOwoEWj0lSjtG/z6K0R1YkIVFM=
+
+Name: res/drawable-hdpi-v4/n_camera.png
+SHA-256-Digest: pdPHoNjQroDQyRVzMm3sf6opFfwwoKddqfuVdWl3xbM=
+
+Name: res/drawable-hdpi-v4/n_d22.png
+SHA-256-Digest: zUgzRgyW52oyPWUc9+X+kZIEtrFffP/QD29sLaFUi7M=
+
+Name: res/drawable-hdpi-v4/n_earphone_audio_loop.png
+SHA-256-Digest: QJaQ7jeUmvamv5nJa0Z8RR8LQfN3nFUmWhIHSf80Y0c=
+
+Name: res/drawable-hdpi-v4/n_fingerprint.png
+SHA-256-Digest: 6S8XxPYfzgLJYWOB+GpQIklGLz+e01eo7xIrKNB1OZE=
+
+Name: res/drawable-hdpi-v4/n_flashlight.png
+SHA-256-Digest: i1nIHOWdTOoZ7WAni1LA8H6fxe4M23QXb/z6867XtPo=
+
+Name: res/drawable-hdpi-v4/n_fm.png
+SHA-256-Digest: VOLd5ChSsuFJuhj09Uho0WHgFk7bKD0gYPVvltUdlwc=
+
+Name: res/drawable-hdpi-v4/n_gps.png
+SHA-256-Digest: YGzGTXe4mLbspyjmj85oBQuOki+azyc+MOty0QXoPq0=
+
+Name: res/drawable-hdpi-v4/n_gyroscope.png
+SHA-256-Digest: fOlN7m42v0mrmCw93O4zmGTEX+mJ4zld8gr81B8tbeg=
+
+Name: res/drawable-hdpi-v4/n_imsi.png
+SHA-256-Digest: sRg+vah1qKWsC8Aw10WZyh4Vn8+RJ7miZNqNwn3X2Ww=
+
+Name: res/drawable-hdpi-v4/n_keyboard.png
+SHA-256-Digest: 9CdE24O5W+eW1spg7xGwNnqiDysVHutD95jBJNoPp3w=
+
+Name: res/drawable-hdpi-v4/n_lcd.png
+SHA-256-Digest: 6AfT/ir6ELf/aD0LqpZs1hSS7lFalw6O5zPpmmrW+PQ=
+
+Name: res/drawable-hdpi-v4/n_memory.png
+SHA-256-Digest: QAsAIFogq6aNZTVi87T45/GpimYpsdsZmsGNyZDHK8k=
+
+Name: res/drawable-hdpi-v4/n_network.png
+SHA-256-Digest: WWuCtRAuEme5Qiwj1Isq6v0bHMxWEb7mIqdW+7BOWMw=
+
+Name: res/drawable-hdpi-v4/n_nfc.png
+SHA-256-Digest: yoJVWx0xw7BynOZ0qo1X2SUz2PSajvCypX44QsB8J8o=
+
+Name: res/drawable-hdpi-v4/n_psam.png
+SHA-256-Digest: tZ0DGA+aVJcTVonG4QtkeGlhJEvppYJG5YbyJV622Mo=
+
+Name: res/drawable-hdpi-v4/n_receiver.png
+SHA-256-Digest: 3xdA8icTBV6UieDaUYPEpKkocsvmecGrcIp8P15DmkM=
+
+Name: res/drawable-hdpi-v4/n_ringer.png
+SHA-256-Digest: Jc2vco1UdnbQiYMRS7OfTQDYg0otRSkkcsUKbPL5Beg=
+
+Name: res/drawable-hdpi-v4/n_sd.png
+SHA-256-Digest: EmixKUPxPOrOXpWG/kl0oi7YxSGOfFKyNq8yvp0vwmc=
+
+Name: res/drawable-hdpi-v4/n_sensor.png
+SHA-256-Digest: 0W5FMGzmTFBae4X7TYJaRlkz1j97qR1urs9utUa3UPY=
+
+Name: res/drawable-hdpi-v4/n_touchpanel.png
+SHA-256-Digest: SupnJ+GRkA7+Bquuqi4n+Qp1Mr+GrxBWpHPjPO5lL3A=
+
+Name: res/drawable-hdpi-v4/n_vibrator.png
+SHA-256-Digest: QaykaMNfF29UCPD0mkUdQ5Zr+1knic3Jd+q7gd2njRY=
+
+Name: res/drawable-hdpi-v4/rf.png
+SHA-256-Digest: elclhZI1PX13htp+B6HBTm8ufupNh3V9VPX0iAtKqFs=
+
+Name: res/drawable-mdpi-v4/icon.png
+SHA-256-Digest: vgIM2RVfkgtTwecAKqTdGESq1cQCRH9S8DU7x5xZ6Jw=
+
+Name: res/drawable-mdpi-v4/n_battery.png
+SHA-256-Digest: OrWD9Tn55iysSuKHnQgtwREBb66FNAM6nezaNgHOUn8=
+
+Name: res/drawable-mdpi-v4/n_bluetooth.png
+SHA-256-Digest: xhWeS1mBr46BVkv+zeKb7gOXE5q/l8TIhpXS+GqSukQ=
+
+Name: res/drawable-mdpi-v4/n_call.png
+SHA-256-Digest: iljQSrdJNminmrJBToJiLkeLk6cIQ62g135E9r4ATTE=
+
+Name: res/drawable-mdpi-v4/n_camera.png
+SHA-256-Digest: RftfiQlUrF95J04IJpuBnMwNjcdMqmnqoGj3RGbyXbc=
+
+Name: res/drawable-mdpi-v4/n_d22.png
+SHA-256-Digest: WRe6oZA548NqxIoqP+pkkgdvhdsQM3LCgQ00CBJwhKY=
+
+Name: res/drawable-mdpi-v4/n_fingerprint.png
+SHA-256-Digest: e0WQ+sKOTHFnPYuxC2UxHacRbE3s222ZWdsZm/IddVs=
+
+Name: res/drawable-mdpi-v4/n_fm.png
+SHA-256-Digest: b2Oj+kYxDng6OQwiemxdZ0haSvaXTGGRo372/As9rZo=
+
+Name: res/drawable-mdpi-v4/n_gps.png
+SHA-256-Digest: 65UBxA3K8PsNaLku1xtyB40wZIFZSek5xSdKYMRcOk4=
+
+Name: res/drawable-mdpi-v4/n_keyboard.png
+SHA-256-Digest: PXLUXjHWe5Fsp0XmSJrTT4KvHD+RzMntSAG7u9lUAS0=
+
+Name: res/drawable-mdpi-v4/n_lcd.png
+SHA-256-Digest: e8qCK49RGKa6QeV1Df3j6v+8r8w/BaQzSnqKA8kJohQ=
+
+Name: res/drawable-mdpi-v4/n_memory.png
+SHA-256-Digest: JLxuTWKMPK6TxTOMffKhym4GZcbIVQrE94Am+0Co6dY=
+
+Name: res/drawable-mdpi-v4/n_network.png
+SHA-256-Digest: 038r7xlIZ3ptgteDsTiZqpZP10/Otbux8rCMd533unM=
+
+Name: res/drawable-mdpi-v4/n_nfc.png
+SHA-256-Digest: TexpE9k08Gu0aQYvv+sFnCw8DsoMxEIOCpt1ZAs+XSc=
+
+Name: res/drawable-mdpi-v4/n_psam.png
+SHA-256-Digest: q4VX3BQWNrpn7nppCV2jLnBPdVHS9xlqcX1IoOxZ+N0=
+
+Name: res/drawable-mdpi-v4/n_receiver.png
+SHA-256-Digest: 9MfCm3R02tDVa+byC9KVrIGYqxpcveCFFoOAD7eYIac=
+
+Name: res/drawable-mdpi-v4/n_ringer.png
+SHA-256-Digest: fzM7y5Ca4MK+Hd/uhDfP0+/NuuPUiPlqJPKF1ciX+H0=
+
+Name: res/drawable-mdpi-v4/n_sd.png
+SHA-256-Digest: Q575N4G1WolS7UoA3l+QraKLiviMFfxaEAyGhWelXKM=
+
+Name: res/drawable-mdpi-v4/n_sensor.png
+SHA-256-Digest: 6+eX3RVvswaShp2xWL3VqihIpm+TbJvtSMjcmqBcgIc=
+
+Name: res/drawable-mdpi-v4/n_vibrator.png
+SHA-256-Digest: 1ByuCJFuIp9AFnq/59QvzQ5SzV5cxTFoGcYRACiNoS4=
+
+Name: res/drawable-mdpi-v4/rf.png
+SHA-256-Digest: Jief3UezztJmR+Tauj4VYlYphCU+H4cymV9RxZGwCgc=
+
+Name: res/drawable-xhdpi-v4/icon.png
+SHA-256-Digest: ExG5NRCfaRsJHO+FIevesrUe5ZslNKHXNyQ5hpQXc8g=
+
+Name: res/drawable-xhdpi-v4/n_battery.png
+SHA-256-Digest: 6OlGRZaKvkeAfN0jHFgnowuyjzQ2+9frXpRLpsscmYY=
+
+Name: res/drawable-xhdpi-v4/n_bluetooth.png
+SHA-256-Digest: 0VP6+t4suwcmi/afcFFaNN6zjLXpor9ecXFPqXMx3go=
+
+Name: res/drawable-xhdpi-v4/n_call.png
+SHA-256-Digest: 70qpFbhj9cei6bVbbl1RoGuZTNCmnt2w0IjeLsyLpbw=
+
+Name: res/drawable-xhdpi-v4/n_camera.png
+SHA-256-Digest: nJTtRq5KIhPq0I38EaW9zCUOt+Mk3ojBHOkbnA9fu0k=
+
+Name: res/drawable-xhdpi-v4/n_d22.png
+SHA-256-Digest: qE+WDcdRQGhW73j/6OGeXHRCnNJKe0yiXOiiu7aEs+U=
+
+Name: res/drawable-xhdpi-v4/n_fingerprint.png
+SHA-256-Digest: jHDecnGxsJlfC9mLk1GAu7zVZnSX74pQe1dJK1UO1ow=
+
+Name: res/drawable-xhdpi-v4/n_fm.png
+SHA-256-Digest: nlPfzlFv/4Zx5i0amSUlCwxJDTqMziZzPD8PNlm8kBI=
+
+Name: res/drawable-xhdpi-v4/n_gps.png
+SHA-256-Digest: Sevz2AxIGUgAqJ+f8isa4/Jy1irizyP6xKlMd08kCq8=
+
+Name: res/drawable-xhdpi-v4/n_keyboard.png
+SHA-256-Digest: ZhWCmaFrWNd2eiSnV4skJqS9wkFechXoGQ3aXPjuqeU=
+
+Name: res/drawable-xhdpi-v4/n_lcd.png
+SHA-256-Digest: 32qBqNuJwoBHaF9wG6B2SrGAmhk04hSfM0pZrlRnVVc=
+
+Name: res/drawable-xhdpi-v4/n_memory.png
+SHA-256-Digest: yv2QkapeopGtmfY0h5tmzEoKGYw0JS5a9ek5twuVp5M=
+
+Name: res/drawable-xhdpi-v4/n_network.png
+SHA-256-Digest: zOgtRx7dV19XZA9BStZM0jIwt95sCxfRqfxco/N8h3g=
+
+Name: res/drawable-xhdpi-v4/n_nfc.png
+SHA-256-Digest: Y3/xLmJsVq1iD2Ya1ShUkXXIqXw/780LgmIPOwAYcPI=
+
+Name: res/drawable-xhdpi-v4/n_psam.png
+SHA-256-Digest: h1Dbqf4pM0zG1sg5RnCx71U7AR/x0+FueFPrI0Bmmxk=
+
+Name: res/drawable-xhdpi-v4/n_receiver.png
+SHA-256-Digest: hCJGF3l1SCi8QVQry4eK5EJnls3mv4CLr9mWdGZlOg8=
+
+Name: res/drawable-xhdpi-v4/n_ringer.png
+SHA-256-Digest: OV1K1JR7SZsxE9OxZ+SawgpPkHvSLVOJwcMmq8NuBI0=
+
+Name: res/drawable-xhdpi-v4/n_sd.png
+SHA-256-Digest: +SHM0YlBYSGOxxTxOXuZnbMuA6h3ELnXQlcV2oJDDzU=
+
+Name: res/drawable-xhdpi-v4/n_sensor.png
+SHA-256-Digest: TQWu40G+j9BCbjC5yaLjqMGU3YGPKn43dcQs+SnL2wM=
+
+Name: res/drawable-xhdpi-v4/n_vibrator.png
+SHA-256-Digest: jvolCK4lYMVqxCCggnA4kpJwlsZgqGWQ0PYnqewajBA=
+
+Name: res/drawable-xhdpi-v4/rf.png
+SHA-256-Digest: HaeLWwq74RGFjWEHnZFl7nMLOjjD31I+EyJoIG0Zlpw=
+
+Name: res/layout/battery_info.xml
+SHA-256-Digest: HSmK2FAAqQh+Fg+65D8mNRG0dJrV/YxPpiF12QFEdA8=
+
+Name: res/layout/board_info.xml
+SHA-256-Digest: vgKkxxdKWDYvSnWjp3ZN4rWkZgNvvJkQBeBIf2NpWXc=
+
+Name: res/layout/buttonview.xml
+SHA-256-Digest: Inb3LSDkxV8+fDhZTmXROkVYHzL4pXmXRVvTXwa0LyI=
+
+Name: res/layout/checkmark_list.xml
+SHA-256-Digest: NbVITHFaaCH6S/9XXSZkHiGCa7g2N2Rf+5iwihZXxV4=
+
+Name: res/layout/devinfo_layout.xml
+SHA-256-Digest: wSXl/c5onhPuxKw16gOotbtOHEpbXeRvi3+KE/GOSe8=
+
+Name: res/layout/fingerprint_test.xml
+SHA-256-Digest: dqitIXHtDL5Pu4B+lqItbolPVQlH3E/vHKaTUI25xko=
+
+Name: res/layout/flash_test.xml
+SHA-256-Digest: 1fc8rWeGv3VR6nM3BIaws8rvsZDLNi5vQgr50yFClvw=
+
+Name: res/layout/gyroscope_test.xml
+SHA-256-Digest: 6bTdqzDwWJUsXk4/hoindhE1Ibf++OLAD0sEeq78X3w=
+
+Name: res/layout/imei_test.xml
+SHA-256-Digest: 0vHC6T7rf3B1lRbF+kkySgTCyMwFOgFnBM+gPtwG+x0=
+
+Name: res/layout/ir_test.xml
+SHA-256-Digest: PAoeh9NkK9rJlk+qub2gYOJo9A9cOlgTnpQYyk6fS88=
+
+Name: res/layout/key_test.xml
+SHA-256-Digest: xnqeAVvNoC2uVFlNmizQoVJUSozafuxxDeAX/NEL5us=
+
+Name: res/layout/keyboard_test.xml
+SHA-256-Digest: Nw4E4qjU65xUtVeiNmkcH9oRgDQnEkiHVa0bAOu/+xA=
+
+Name: res/layout/lcd_test_view.xml
+SHA-256-Digest: 2JBf7AuBEoE+fSYVJkA765gL4hV6PyqzWo5um8OGZoM=
+
+Name: res/layout/led_test.xml
+SHA-256-Digest: uMJjuuCdFfb/ork+RYOA9M7+2xbr3SsB9ZA2WF3uY7o=
+
+Name: res/layout/list_text.xml
+SHA-256-Digest: 4J4xZH300hzf5XnLaVMkZTy3mgKbDh8wfUivGu8ERT8=
+
+Name: res/layout/main.xml
+SHA-256-Digest: /c5FXqbkt5QCN9rt/XMSYUEJ6UBowjnIIgm7LHXG5bw=
+
+Name: res/layout/main_grid.xml
+SHA-256-Digest: HdMzaoo+YM4YW3RArHI7CsKQnpFuT8OJpsf5rqz29vs=
+
+Name: res/layout/netlock.xml
+SHA-256-Digest: DtN8Y7iovRAlLxmPrtgji97r2B4WJaQ1byUy14z9AVE=
+
+Name: res/layout/normal.xml
+SHA-256-Digest: hYOFaNlbz/iH+XE+mZ4N8gaBvUm9ArXhb5fkYYSUjvQ=
+
+Name: res/layout/normal_bottom_bar.xml
+SHA-256-Digest: KCpi9YYlOmjQWXvah/maQLCfgIXA23i/dnBK2NPhv1E=
+
+Name: res/layout/produce_info.xml
+SHA-256-Digest: OP1BR2XsfCesRU8DCzM3EhsD3Q5/pO63RgnEAR3X2Ys=
+
+Name: res/layout/result_list.xml
+SHA-256-Digest: QPibB4TGBGt67Fe5zVcHsR8ahszuL7E/3Z+wiLm367k=
+
+Name: res/layout/result_list_item.xml
+SHA-256-Digest: k+/h7L2xFjFsuXEcIW88vlnyfnxC1avjzcix7aaSmtY=
+
+Name: res/layout/sensor_cali_new.xml
+SHA-256-Digest: QY2R+2XiPvgCrmy/QZQLDOewAZMIQGgcYxFNZfuorJs=
+
+Name: res/layout/sensortest.xml
+SHA-256-Digest: V24R5MuxZtMx9CFoSJAczaW3S6Ef42KgS9hAz0SzbRc=
+
+Name: res/layout/sim_test.xml
+SHA-256-Digest: bHICcj518QdN7cAo/8e6gDUT0ZFXX2y8004r5wDRiJI=
+
+Name: res/layout/simple_item.xml
+SHA-256-Digest: Ra3fZdWkdLTe9C/XmSmonZaeG2VlZA2G/fJnOSwqnqo=
+
+Name: res/layout/singlebuttonview.xml
+SHA-256-Digest: iOmZmCLI/l0a36AnCB4LqZlNCSIRihRTFIMkSI+FrIw=
+
+Name: res/layout/singlebuttonview_audio.xml
+SHA-256-Digest: Je+h8VIi6COW0ReHftdjPSOAtOUSuwTt/6Oq0tKZuNU=
+
+Name: res/layout/test_flag.xml
+SHA-256-Digest: +PUYO/Qj8DyNYQWJ20KXS6OunU7TgjCrSlUdBgiWm+w=
+
+Name: res/layout/tp_test.xml
+SHA-256-Digest: xnuRPwsLSahgm2PLixr/E10VRfTKDnEF9I2TlsndrhY=
+
+Name: res/layout/version_test.xml
+SHA-256-Digest: pC+1f5BUPp1eVPYT0d+zVr/vYIENMahcq64N88wHoFM=
+
+Name: res/layout/vibratorsinglebuttonview.xml
+SHA-256-Digest: W+3LrAt0NvKBfDxK9DskG1fiw21VCbbhLwrZ/Nelvbw=
+
+Name: res/layout/video_surface.xml
+SHA-256-Digest: DtrkY1Y+DNH2e0/nYG7/g8qNRZgT+LI9+isGmqfKtX4=
+
+Name: res/layout/wifi_input_password.xml
+SHA-256-Digest: mnOvcYV6be3rb+VzG2+bFzGbs3VuSoOfm+6Mf4yyASI=
+
+Name: res/layout/wifi_test_new.xml
+SHA-256-Digest: LTfhKth+Og3CGAqXt0Kezwco2cZkXz1q6mGnXZ4HHds=
+
+Name: res/layout/write_imei.xml
+SHA-256-Digest: nOeCfQsKBw32Oju5p8q0JetP8Bb8x4GH8nRwA0SSTBo=
+
+Name: res/raw/backroad.ogg
+SHA-256-Digest: pNpcAOUAlEusj6/+aQr7GCvsKXUkDJZgYgQajiYopLY=
+
+Name: res/raw/test_video.avi
+SHA-256-Digest: wEFEKzfP4tIc+tM1Cneo4+Y3SCYUSGFfJSrQdqkk3oY=
+
+Name: res/xml/nfc_tech_filter.xml
+SHA-256-Digest: XDV4BH9FVroSA8g9q1FDDXfiJquduewwnopNgksiPEo=
+
+Name: resources.arsc
+SHA-256-Digest: 5KqnmsXTPh9EheuVw8F52JERXku1vpoa1MjPgv9Ffek=
+

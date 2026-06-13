@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.finsky.detailsmodules.modules.subscriptionpromotion.view.SubscriptionPromotionView style="@style/SubscriptionPromotionView"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout style="@style/SubscriptionPromotionBox">
+        <LinearLayout android:id="@id/layout_subs_promo_icon_text" style="@style/SubscriptionPromotionIconTextLayout">
+            <TextView android:textColor="@color/subscription_promotion_deal_icon_text" android:layout_gravity="center_vertical" android:id="@id/subs_promo_deal_icon" android:background="@drawable/rounded_pill_background" android:paddingLeft="@dimen/details_module_small_padding" android:paddingTop="3.0dip" android:paddingRight="@dimen/details_module_small_padding" android:paddingBottom="3.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="0.0dip" android:layout_marginRight="6.0dip" android:text="@string/subscription_promotion_deal_icon_text" style="?textAppearanceCaption" />
+            <TextView android:textColor="?gray_900" android:layout_gravity="center_vertical" android:id="@id/subs_promo_title" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?textAppearanceSubtitle2Medium" />
+        </LinearLayout>
+        <TextView android:textColorLink="@color/phonesky_apps_primary" android:id="@id/subs_promo_description_html" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/details_module_medium_padding" android:layout_marginTop="@dimen/subscription_promotion_text_vertical_padding" android:layout_marginRight="@dimen/details_module_medium_padding" android:layout_marginBottom="6.0dip" style="?textAppearanceCaption" />
+        <TextView android:id="@id/subs_promo_additional_text" style="@style/SubscriptionPromotionAdditionalText" />
+        <com.google.android.finsky.uicomponents.button.view.LinkButtonViewStub android:id="@id/subs_promo_primary_action_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/details_module_medium_padding" android:layout_marginTop="@dimen/details_module_small_padding" android:layout_marginRight="@dimen/details_module_medium_padding" android:layout_marginBottom="@dimen/details_module_small_padding" />
+    </LinearLayout>
+</com.google.android.finsky.detailsmodules.modules.subscriptionpromotion.view.SubscriptionPromotionView>
